@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-11-06T09:04:21",
+  "generated_at": "2026-12-04T07:09:15",
   "start_date": "2025-01-01",
-  "end_date": "2026-10-31",
-  "current_month_note": "Data through 2026-10-31; the final listed month is complete when its last calendar day is used.",
+  "end_date": "2026-11-30",
+  "current_month_note": "Data through 2026-11-30; the final listed month is complete when its last calendar day is used.",
   "ga4_property": "387610456",
   "pages": [
     {
@@ -24,6 +24,15 @@
       "modified": "2026-08-09"
     },
     {
+      "pageKey": "preparing-your-outdoor-living-space-for-winter-in-northern-virginia",
+      "title": "Preparing Your Outdoor Living Space for Winter in Northern Virginia",
+      "type": "Blog Post",
+      "path": "/preparing-your-outdoor-living-space-for-winter-in-northern-virginia/",
+      "url": "https://colaopeter.com/preparing-your-outdoor-living-space-for-winter-in-northern-virginia/",
+      "published": "2026-11-06",
+      "modified": "2026-11-12"
+    },
+    {
       "pageKey": "signature-care-property-maintenance-what-a-property-walk-reveals",
       "title": "Signature Care Property Maintenance: What a Property Walk Reveals",
       "type": "Blog Post",
@@ -40,15 +49,6 @@
       "url": "https://colaopeter.com/luxury-pool-renovations-reimagining-what-you-already-have/",
       "published": "2026-06-28",
       "modified": "2026-09-25"
-    },
-    {
-      "pageKey": "motorized-track-mounted-outdoor-screens-northern-virginia",
-      "title": "What You Need to Know About Motorized Track-Mounted Outdoor Screens",
-      "type": "Blog Post",
-      "path": "/motorized-track-mounted-outdoor-screens-northern-virginia/",
-      "url": "https://colaopeter.com/motorized-track-mounted-outdoor-screens-northern-virginia/",
-      "published": "2026-04-19",
-      "modified": "2026-05-29"
     }
   ],
   "sources": [
@@ -93,7 +93,8 @@
     "2026-07",
     "2026-08",
     "2026-09",
-    "2026-10"
+    "2026-10",
+    "2026-11"
   ],
   "monthly_rows": [
     {
@@ -1549,6 +1550,83 @@
       "keyEvents": 0.0
     },
     {
+      "pageKey": "home",
+      "month": "2026-11",
+      "source": "Organic Search",
+      "sessions": 154,
+      "engagedSessions": 125,
+      "engagementRate": 0.8117,
+      "totalUsers": 107,
+      "eventCount": 1434,
+      "keyEvents": 2.0
+    },
+    {
+      "pageKey": "home",
+      "month": "2026-11",
+      "source": "AI Assistants",
+      "sessions": 4,
+      "engagedSessions": 4,
+      "engagementRate": 1.0,
+      "totalUsers": 2,
+      "eventCount": 50,
+      "keyEvents": 0.0
+    },
+    {
+      "pageKey": "home",
+      "month": "2026-11",
+      "source": "Paid Search",
+      "sessions": 1,
+      "engagedSessions": 0,
+      "engagementRate": 0.0,
+      "totalUsers": 1,
+      "eventCount": 2,
+      "keyEvents": 0.0
+    },
+    {
+      "pageKey": "home",
+      "month": "2026-11",
+      "source": "Direct",
+      "sessions": 329,
+      "engagedSessions": 104,
+      "engagementRate": 0.3161,
+      "totalUsers": 297,
+      "eventCount": 1564,
+      "keyEvents": 0.0
+    },
+    {
+      "pageKey": "home",
+      "month": "2026-11",
+      "source": "Referral",
+      "sessions": 12,
+      "engagedSessions": 7,
+      "engagementRate": 0.5833,
+      "totalUsers": 11,
+      "eventCount": 75,
+      "keyEvents": 0.0
+    },
+    {
+      "pageKey": "home",
+      "month": "2026-11",
+      "source": "Organic Social",
+      "sessions": 10,
+      "engagedSessions": 3,
+      "engagementRate": 0.3,
+      "totalUsers": 10,
+      "eventCount": 40,
+      "keyEvents": 0.0
+    },
+    {
+      "pageKey": "home",
+      "month": "2026-11",
+      "source": "Other",
+      "sessions": 1,
+      "engagedSessions": 0,
+      "engagementRate": 0.0,
+      "totalUsers": 1,
+      "eventCount": 3,
+      "keyEvents": 0.0
+    },
+    {
       "pageKey": "signature-care",
       "month": "2025-01",
       "source": "Organic Search",
@@ -2088,6 +2166,94 @@
       "keyEvents": 0.0
     },
     {
+      "pageKey": "signature-care",
+      "month": "2026-11",
+      "source": "Organic Search",
+      "sessions": 4,
+      "engagedSessions": 2,
+      "engagementRate": 0.5,
+      "totalUsers": 3,
+      "eventCount": 15,
+      "keyEvents": 0.0
+    },
+    {
+      "pageKey": "signature-care",
+      "month": "2026-11",
+      "source": "Paid Search",
+      "sessions": 47,
+      "engagedSessions": 13,
+      "engagementRate": 0.2766,
+      "totalUsers": 46,
+      "eventCount": 171,
+      "keyEvents": 0.0
+    },
+    {
+      "pageKey": "signature-care",
+      "month": "2026-11",
+      "source": "Direct",
+      "sessions": 18,
+      "engagedSessions": 3,
+      "engagementRate": 0.1667,
+      "totalUsers": 18,
+      "eventCount": 111,
+      "keyEvents": 0.0
+    },
+    {
+      "pageKey": "preparing-your-outdoor-living-space-for-winter-in-northern-virginia",
+      "month": "2026-11",
+      "source": "Organic Search",
+      "sessions": 4,
+      "engagedSessions": 3,
+      "engagementRate": 0.75,
+      "totalUsers": 4,
+      "eventCount": 34,
+      "keyEvents": 0.0
+    },
+    {
+      "pageKey": "preparing-your-outdoor-living-space-for-winter-in-northern-virginia",
+      "month": "2026-11",
+      "source": "AI Assistants",
+      "sessions": 2,
+      "engagedSessions": 1,
+      "engagementRate": 0.5,
+      "totalUsers": 1,
+      "eventCount": 7,
+      "keyEvents": 0.0
+    },
+    {
+      "pageKey": "preparing-your-outdoor-living-space-for-winter-in-northern-virginia",
+      "month": "2026-11",
+      "source": "Direct",
+      "sessions": 18,
+      "engagedSessions": 5,
+      "engagementRate": 0.2778,
+      "totalUsers": 16,
+      "eventCount": 66,
+      "keyEvents": 0.0
+    },
+    {
+      "pageKey": "preparing-your-outdoor-living-space-for-winter-in-northern-virginia",
+      "month": "2026-11",
+      "source": "Referral",
+      "sessions": 3,
+      "engagedSessions": 1,
+      "engagementRate": 0.3333,
+      "totalUsers": 3,
+      "eventCount": 10,
+      "keyEvents": 0.0
+    },
+    {
+      "pageKey": "preparing-your-outdoor-living-space-for-winter-in-northern-virginia",
+      "month": "2026-11",
+      "source": "Organic Social",
+      "sessions": 16,
+      "engagedSessions": 1,
+      "engagementRate": 0.0625,
+      "totalUsers": 16,
+      "eventCount": 49,
+      "keyEvents": 0.0
+    },
+    {
       "pageKey": "signature-care-property-maintenance-what-a-property-walk-reveals",
       "month": "2026-09",
       "source": "Organic Search",
@@ -2118,6 +2284,17 @@
       "engagementRate": 0.0,
       "totalUsers": 4,
       "eventCount": 15,
+      "keyEvents": 0.0
+    },
+    {
+      "pageKey": "signature-care-property-maintenance-what-a-property-walk-reveals",
+      "month": "2026-11",
+      "source": "Direct",
+      "sessions": 1,
+      "engagedSessions": 1,
+      "engagementRate": 1.0,
+      "totalUsers": 1,
+      "eventCount": 9,
       "keyEvents": 0.0
     },
     {
@@ -2330,42 +2507,9 @@
       "keyEvents": 0.0
     },
     {
-      "pageKey": "motorized-track-mounted-outdoor-screens-northern-virginia",
-      "month": "2026-04",
-      "source": "Direct",
-      "sessions": 9,
-      "engagedSessions": 8,
-      "engagementRate": 0.8889,
-      "totalUsers": 4,
-      "eventCount": 66,
-      "keyEvents": 0.0
-    },
-    {
-      "pageKey": "motorized-track-mounted-outdoor-screens-northern-virginia",
-      "month": "2026-05",
+      "pageKey": "luxury-pool-renovations-reimagining-what-you-already-have",
+      "month": "2026-11",
       "source": "Organic Search",
-      "sessions": 1,
-      "engagedSessions": 1,
-      "engagementRate": 1.0,
-      "totalUsers": 1,
-      "eventCount": 5,
-      "keyEvents": 0.0
-    },
-    {
-      "pageKey": "motorized-track-mounted-outdoor-screens-northern-virginia",
-      "month": "2026-05",
-      "source": "Direct",
-      "sessions": 30,
-      "engagedSessions": 20,
-      "engagementRate": 0.6667,
-      "totalUsers": 25,
-      "eventCount": 297,
-      "keyEvents": 0.0
-    },
-    {
-      "pageKey": "motorized-track-mounted-outdoor-screens-northern-virginia",
-      "month": "2026-05",
-      "source": "Referral",
       "sessions": 2,
       "engagedSessions": 1,
       "engagementRate": 0.5,
@@ -2374,135 +2518,25 @@
       "keyEvents": 0.0
     },
     {
-      "pageKey": "motorized-track-mounted-outdoor-screens-northern-virginia",
-      "month": "2026-06",
-      "source": "Organic Search",
-      "sessions": 2,
-      "engagedSessions": 0,
-      "engagementRate": 0.0,
-      "totalUsers": 1,
-      "eventCount": 5,
-      "keyEvents": 0.0
-    },
-    {
-      "pageKey": "motorized-track-mounted-outdoor-screens-northern-virginia",
-      "month": "2026-06",
+      "pageKey": "luxury-pool-renovations-reimagining-what-you-already-have",
+      "month": "2026-11",
       "source": "Direct",
-      "sessions": 4,
-      "engagedSessions": 1,
-      "engagementRate": 0.25,
-      "totalUsers": 4,
-      "eventCount": 17,
-      "keyEvents": 0.0
-    },
-    {
-      "pageKey": "motorized-track-mounted-outdoor-screens-northern-virginia",
-      "month": "2026-06",
-      "source": "Referral",
-      "sessions": 1,
-      "engagedSessions": 1,
-      "engagementRate": 1.0,
-      "totalUsers": 1,
-      "eventCount": 5,
-      "keyEvents": 0.0
-    },
-    {
-      "pageKey": "motorized-track-mounted-outdoor-screens-northern-virginia",
-      "month": "2026-07",
-      "source": "Direct",
-      "sessions": 5,
-      "engagedSessions": 1,
-      "engagementRate": 0.2,
+      "sessions": 9,
+      "engagedSessions": 2,
+      "engagementRate": 0.2222,
       "totalUsers": 5,
-      "eventCount": 15,
+      "eventCount": 23,
       "keyEvents": 0.0
     },
     {
-      "pageKey": "motorized-track-mounted-outdoor-screens-northern-virginia",
-      "month": "2026-07",
-      "source": "Referral",
-      "sessions": 1,
-      "engagedSessions": 0,
-      "engagementRate": 0.0,
-      "totalUsers": 1,
-      "eventCount": 2,
-      "keyEvents": 0.0
-    },
-    {
-      "pageKey": "motorized-track-mounted-outdoor-screens-northern-virginia",
-      "month": "2026-07",
+      "pageKey": "luxury-pool-renovations-reimagining-what-you-already-have",
+      "month": "2026-11",
       "source": "Organic Social",
-      "sessions": 4,
-      "engagedSessions": 2,
-      "engagementRate": 0.5,
-      "totalUsers": 4,
-      "eventCount": 13,
-      "keyEvents": 0.0
-    },
-    {
-      "pageKey": "motorized-track-mounted-outdoor-screens-northern-virginia",
-      "month": "2026-08",
-      "source": "Organic Social",
-      "sessions": 3,
-      "engagedSessions": 3,
-      "engagementRate": 1.0,
-      "totalUsers": 3,
-      "eventCount": 12,
-      "keyEvents": 0.0
-    },
-    {
-      "pageKey": "motorized-track-mounted-outdoor-screens-northern-virginia",
-      "month": "2026-09",
-      "source": "Organic Search",
-      "sessions": 1,
-      "engagedSessions": 1,
-      "engagementRate": 1.0,
-      "totalUsers": 1,
-      "eventCount": 5,
-      "keyEvents": 0.0
-    },
-    {
-      "pageKey": "motorized-track-mounted-outdoor-screens-northern-virginia",
-      "month": "2026-09",
-      "source": "Direct",
-      "sessions": 3,
-      "engagedSessions": 1,
-      "engagementRate": 0.3333,
-      "totalUsers": 3,
-      "eventCount": 44,
-      "keyEvents": 0.0
-    },
-    {
-      "pageKey": "motorized-track-mounted-outdoor-screens-northern-virginia",
-      "month": "2026-09",
-      "source": "Organic Social",
-      "sessions": 2,
-      "engagedSessions": 1,
-      "engagementRate": 0.5,
-      "totalUsers": 2,
-      "eventCount": 13,
-      "keyEvents": 0.0
-    },
-    {
-      "pageKey": "motorized-track-mounted-outdoor-screens-northern-virginia",
-      "month": "2026-10",
-      "source": "Direct",
-      "sessions": 4,
-      "engagedSessions": 0,
-      "engagementRate": 0.0,
-      "totalUsers": 4,
-      "eventCount": 12,
-      "keyEvents": 0.0
-    },
-    {
-      "pageKey": "motorized-track-mounted-outdoor-screens-northern-virginia",
-      "month": "2026-10",
-      "source": "Organic Social",
-      "sessions": 3,
-      "engagedSessions": 2,
-      "engagementRate": 0.6667,
-      "totalUsers": 3,
-      "eventCount": 11,
+      "sessions": 16,
+      "engagedSessions": 4,
+      "engagementRate": 0.25,
+      "totalUsers": 16,
+      "eventCount": 53,
       "keyEvents": 0.0
     }
   ],
@@ -2515,16 +2549,16 @@
       "url": "https://colaopeter.com/",
       "published": null,
       "modified": null,
-      "sessions": 23665,
-      "engagedSessions": 6842,
-      "engagementRate": 0.2891,
-      "totalUsers": 21840,
-      "eventCount": 116674,
-      "keyEvents": 333.0,
-      "organicSessions": 4481,
-      "aiSessions": 93,
-      "paidSessions": 6,
-      "organicAiSessions": 4574
+      "sessions": 24176,
+      "engagedSessions": 7085,
+      "engagementRate": 0.2931,
+      "totalUsers": 22269,
+      "eventCount": 119842,
+      "keyEvents": 335.0,
+      "organicSessions": 4635,
+      "aiSessions": 97,
+      "paidSessions": 7,
+      "organicAiSessions": 4732
     },
     {
       "pageKey": "signature-care",
@@ -2534,16 +2568,35 @@
       "url": "https://colaopeter.com/lawn-maintenance-great-falls-mclean-sterling-leesburg-arlington-va-washington-dc/",
       "published": "2026-08-09",
       "modified": "2026-08-09",
-      "sessions": 1061,
-      "engagedSessions": 358,
-      "engagementRate": 0.3374,
-      "totalUsers": 1000,
-      "eventCount": 4541,
+      "sessions": 1130,
+      "engagedSessions": 376,
+      "engagementRate": 0.3327,
+      "totalUsers": 1067,
+      "eventCount": 4838,
       "keyEvents": 4.0,
-      "organicSessions": 49,
+      "organicSessions": 53,
       "aiSessions": 0,
-      "paidSessions": 880,
-      "organicAiSessions": 49
+      "paidSessions": 927,
+      "organicAiSessions": 53
+    },
+    {
+      "pageKey": "preparing-your-outdoor-living-space-for-winter-in-northern-virginia",
+      "title": "Preparing Your Outdoor Living Space for Winter in Northern Virginia",
+      "type": "Blog Post",
+      "path": "/preparing-your-outdoor-living-space-for-winter-in-northern-virginia/",
+      "url": "https://colaopeter.com/preparing-your-outdoor-living-space-for-winter-in-northern-virginia/",
+      "published": "2026-11-06",
+      "modified": "2026-11-12",
+      "sessions": 43,
+      "engagedSessions": 11,
+      "engagementRate": 0.2558,
+      "totalUsers": 40,
+      "eventCount": 166,
+      "keyEvents": 0.0,
+      "organicSessions": 4,
+      "aiSessions": 2,
+      "paidSessions": 0,
+      "organicAiSessions": 6
     },
     {
       "pageKey": "signature-care-property-maintenance-what-a-property-walk-reveals",
@@ -2553,11 +2606,11 @@
       "url": "https://colaopeter.com/signature-care-property-maintenance-what-a-property-walk-reveals/",
       "published": "2026-09-12",
       "modified": "2026-09-25",
-      "sessions": 22,
-      "engagedSessions": 9,
-      "engagementRate": 0.4091,
-      "totalUsers": 17,
-      "eventCount": 250,
+      "sessions": 23,
+      "engagedSessions": 10,
+      "engagementRate": 0.4348,
+      "totalUsers": 18,
+      "eventCount": 259,
       "keyEvents": 0.0,
       "organicSessions": 6,
       "aiSessions": 0,
@@ -2572,117 +2625,98 @@
       "url": "https://colaopeter.com/luxury-pool-renovations-reimagining-what-you-already-have/",
       "published": "2026-06-28",
       "modified": "2026-09-25",
-      "sessions": 82,
-      "engagedSessions": 53,
-      "engagementRate": 0.6463,
-      "totalUsers": 66,
-      "eventCount": 844,
+      "sessions": 109,
+      "engagedSessions": 60,
+      "engagementRate": 0.5505,
+      "totalUsers": 88,
+      "eventCount": 926,
       "keyEvents": 38.0,
-      "organicSessions": 7,
+      "organicSessions": 9,
       "aiSessions": 4,
       "paidSessions": 0,
-      "organicAiSessions": 11
-    },
-    {
-      "pageKey": "motorized-track-mounted-outdoor-screens-northern-virginia",
-      "title": "What You Need to Know About Motorized Track-Mounted Outdoor Screens",
-      "type": "Blog Post",
-      "path": "/motorized-track-mounted-outdoor-screens-northern-virginia/",
-      "url": "https://colaopeter.com/motorized-track-mounted-outdoor-screens-northern-virginia/",
-      "published": "2026-04-19",
-      "modified": "2026-05-29",
-      "sessions": 75,
-      "engagedSessions": 43,
-      "engagementRate": 0.5733,
-      "totalUsers": 63,
-      "eventCount": 528,
-      "keyEvents": 0.0,
-      "organicSessions": 4,
-      "aiSessions": 0,
-      "paidSessions": 0,
-      "organicAiSessions": 4
+      "organicAiSessions": 13
     }
   ],
   "newest_content_spotlight": {
-    "pageKey": "signature-care-property-maintenance-what-a-property-walk-reveals",
-    "title": "Signature Care Property Maintenance: What a Property Walk Reveals",
+    "pageKey": "preparing-your-outdoor-living-space-for-winter-in-northern-virginia",
+    "title": "Preparing Your Outdoor Living Space for Winter in Northern Virginia",
     "type": "Blog Post",
-    "path": "/signature-care-property-maintenance-what-a-property-walk-reveals/",
-    "url": "https://colaopeter.com/signature-care-property-maintenance-what-a-property-walk-reveals/",
-    "published": "2026-09-12",
-    "modified": "2026-09-25",
-    "sessions": 22,
-    "engagedSessions": 9,
-    "engagementRate": 0.4091,
-    "totalUsers": 17,
-    "eventCount": 250,
+    "path": "/preparing-your-outdoor-living-space-for-winter-in-northern-virginia/",
+    "url": "https://colaopeter.com/preparing-your-outdoor-living-space-for-winter-in-northern-virginia/",
+    "published": "2026-11-06",
+    "modified": "2026-11-12",
+    "sessions": 43,
+    "engagedSessions": 11,
+    "engagementRate": 0.2558,
+    "totalUsers": 40,
+    "eventCount": 166,
     "keyEvents": 0.0,
-    "organicSessions": 6,
-    "aiSessions": 0,
+    "organicSessions": 4,
+    "aiSessions": 2,
     "paidSessions": 0,
     "organicAiSessions": 6,
-    "latestMonth": "2026-10",
-    "latestMonthOrganicSessions": 0
+    "latestMonth": "2026-11",
+    "latestMonthOrganicSessions": 4
   },
   "source_rows": [
     {
       "pageKey": "home",
       "source": "Organic Search",
-      "sessions": 4481,
-      "engagedSessions": 3441,
-      "engagementRate": 0.7679,
-      "totalUsers": 3411,
-      "eventCount": 39938,
-      "keyEvents": 103.0
+      "sessions": 4635,
+      "engagedSessions": 3566,
+      "engagementRate": 0.7694,
+      "totalUsers": 3518,
+      "eventCount": 41372,
+      "keyEvents": 105.0
     },
     {
       "pageKey": "home",
       "source": "AI Assistants",
-      "sessions": 93,
-      "engagedSessions": 66,
-      "engagementRate": 0.7097,
-      "totalUsers": 83,
-      "eventCount": 748,
+      "sessions": 97,
+      "engagedSessions": 70,
+      "engagementRate": 0.7216,
+      "totalUsers": 85,
+      "eventCount": 798,
       "keyEvents": 2.0
     },
     {
       "pageKey": "home",
       "source": "Paid Search",
-      "sessions": 6,
+      "sessions": 7,
       "engagedSessions": 1,
-      "engagementRate": 0.1667,
-      "totalUsers": 6,
-      "eventCount": 20,
+      "engagementRate": 0.1429,
+      "totalUsers": 7,
+      "eventCount": 22,
       "keyEvents": 0.0
     },
     {
       "pageKey": "home",
       "source": "Direct",
-      "sessions": 6635,
-      "engagedSessions": 2149,
-      "engagementRate": 0.3239,
-      "totalUsers": 6068,
-      "eventCount": 34644,
+      "sessions": 6964,
+      "engagedSessions": 2253,
+      "engagementRate": 0.3235,
+      "totalUsers": 6365,
+      "eventCount": 36208,
       "keyEvents": 146.0
     },
     {
       "pageKey": "home",
       "source": "Referral",
-      "sessions": 341,
-      "engagedSessions": 249,
-      "engagementRate": 0.7302,
-      "totalUsers": 269,
-      "eventCount": 2602,
+      "sessions": 353,
+      "engagedSessions": 256,
+      "engagementRate": 0.7252,
+      "totalUsers": 280,
+      "eventCount": 2677,
       "keyEvents": 49.0
     },
     {
       "pageKey": "home",
       "source": "Organic Social",
-      "sessions": 2790,
-      "engagedSessions": 298,
-      "engagementRate": 0.1068,
-      "totalUsers": 2728,
-      "eventCount": 9333,
+      "sessions": 2800,
+      "engagedSessions": 301,
+      "engagementRate": 0.1075,
+      "totalUsers": 2738,
+      "eventCount": 9373,
       "keyEvents": 15.0
     },
     {
@@ -2698,41 +2732,41 @@
     {
       "pageKey": "home",
       "source": "Other",
-      "sessions": 9318,
+      "sessions": 9319,
       "engagedSessions": 637,
       "engagementRate": 0.0684,
-      "totalUsers": 9274,
-      "eventCount": 29385,
+      "totalUsers": 9275,
+      "eventCount": 29388,
       "keyEvents": 18.0
     },
     {
       "pageKey": "signature-care",
       "source": "Organic Search",
-      "sessions": 49,
-      "engagedSessions": 26,
-      "engagementRate": 0.5306,
-      "totalUsers": 43,
-      "eventCount": 260,
+      "sessions": 53,
+      "engagedSessions": 28,
+      "engagementRate": 0.5283,
+      "totalUsers": 46,
+      "eventCount": 275,
       "keyEvents": 0.0
     },
     {
       "pageKey": "signature-care",
       "source": "Paid Search",
-      "sessions": 880,
-      "engagedSessions": 279,
-      "engagementRate": 0.317,
-      "totalUsers": 839,
-      "eventCount": 3560,
+      "sessions": 927,
+      "engagedSessions": 292,
+      "engagementRate": 0.315,
+      "totalUsers": 885,
+      "eventCount": 3731,
       "keyEvents": 2.0
     },
     {
       "pageKey": "signature-care",
       "source": "Direct",
-      "sessions": 119,
-      "engagedSessions": 44,
-      "engagementRate": 0.3697,
-      "totalUsers": 105,
-      "eventCount": 654,
+      "sessions": 137,
+      "engagedSessions": 47,
+      "engagementRate": 0.3431,
+      "totalUsers": 123,
+      "eventCount": 765,
       "keyEvents": 2.0
     },
     {
@@ -2766,6 +2800,56 @@
       "keyEvents": 0.0
     },
     {
+      "pageKey": "preparing-your-outdoor-living-space-for-winter-in-northern-virginia",
+      "source": "Organic Search",
+      "sessions": 4,
+      "engagedSessions": 3,
+      "engagementRate": 0.75,
+      "totalUsers": 4,
+      "eventCount": 34,
+      "keyEvents": 0.0
+    },
+    {
+      "pageKey": "preparing-your-outdoor-living-space-for-winter-in-northern-virginia",
+      "source": "AI Assistants",
+      "sessions": 2,
+      "engagedSessions": 1,
+      "engagementRate": 0.5,
+      "totalUsers": 1,
+      "eventCount": 7,
+      "keyEvents": 0.0
+    },
+    {
+      "pageKey": "preparing-your-outdoor-living-space-for-winter-in-northern-virginia",
+      "source": "Direct",
+      "sessions": 18,
+      "engagedSessions": 5,
+      "engagementRate": 0.2778,
+      "totalUsers": 16,
+      "eventCount": 66,
+      "keyEvents": 0.0
+    },
+    {
+      "pageKey": "preparing-your-outdoor-living-space-for-winter-in-northern-virginia",
+      "source": "Referral",
+      "sessions": 3,
+      "engagedSessions": 1,
+      "engagementRate": 0.3333,
+      "totalUsers": 3,
+      "eventCount": 10,
+      "keyEvents": 0.0
+    },
+    {
+      "pageKey": "preparing-your-outdoor-living-space-for-winter-in-northern-virginia",
+      "source": "Organic Social",
+      "sessions": 16,
+      "engagedSessions": 1,
+      "engagementRate": 0.0625,
+      "totalUsers": 16,
+      "eventCount": 49,
+      "keyEvents": 0.0
+    },
+    {
       "pageKey": "signature-care-property-maintenance-what-a-property-walk-reveals",
       "source": "Organic Search",
       "sessions": 6,
@@ -2778,21 +2862,21 @@
     {
       "pageKey": "signature-care-property-maintenance-what-a-property-walk-reveals",
       "source": "Direct",
-      "sessions": 16,
-      "engagedSessions": 6,
-      "engagementRate": 0.375,
-      "totalUsers": 11,
-      "eventCount": 229,
+      "sessions": 17,
+      "engagedSessions": 7,
+      "engagementRate": 0.4118,
+      "totalUsers": 12,
+      "eventCount": 238,
       "keyEvents": 0.0
     },
     {
       "pageKey": "luxury-pool-renovations-reimagining-what-you-already-have",
       "source": "Organic Search",
-      "sessions": 7,
-      "engagedSessions": 4,
-      "engagementRate": 0.5714,
-      "totalUsers": 5,
-      "eventCount": 42,
+      "sessions": 9,
+      "engagedSessions": 5,
+      "engagementRate": 0.5556,
+      "totalUsers": 6,
+      "eventCount": 48,
       "keyEvents": 4.0
     },
     {
@@ -2808,11 +2892,11 @@
     {
       "pageKey": "luxury-pool-renovations-reimagining-what-you-already-have",
       "source": "Direct",
-      "sessions": 54,
-      "engagedSessions": 32,
-      "engagementRate": 0.5926,
-      "totalUsers": 40,
-      "eventCount": 556,
+      "sessions": 63,
+      "engagedSessions": 34,
+      "engagementRate": 0.5397,
+      "totalUsers": 45,
+      "eventCount": 579,
       "keyEvents": 18.0
     },
     {
@@ -2828,11 +2912,11 @@
     {
       "pageKey": "luxury-pool-renovations-reimagining-what-you-already-have",
       "source": "Organic Social",
-      "sessions": 11,
-      "engagedSessions": 8,
-      "engagementRate": 0.7273,
-      "totalUsers": 11,
-      "eventCount": 39,
+      "sessions": 27,
+      "engagedSessions": 12,
+      "engagementRate": 0.4444,
+      "totalUsers": 27,
+      "eventCount": 92,
       "keyEvents": 0.0
     },
     {
@@ -2843,46 +2927,6 @@
       "engagementRate": 1.0,
       "totalUsers": 1,
       "eventCount": 6,
-      "keyEvents": 0.0
-    },
-    {
-      "pageKey": "motorized-track-mounted-outdoor-screens-northern-virginia",
-      "source": "Organic Search",
-      "sessions": 4,
-      "engagedSessions": 2,
-      "engagementRate": 0.5,
-      "totalUsers": 3,
-      "eventCount": 15,
-      "keyEvents": 0.0
-    },
-    {
-      "pageKey": "motorized-track-mounted-outdoor-screens-northern-virginia",
-      "source": "Direct",
-      "sessions": 55,
-      "engagedSessions": 31,
-      "engagementRate": 0.5636,
-      "totalUsers": 45,
-      "eventCount": 451,
-      "keyEvents": 0.0
-    },
-    {
-      "pageKey": "motorized-track-mounted-outdoor-screens-northern-virginia",
-      "source": "Referral",
-      "sessions": 4,
-      "engagedSessions": 2,
-      "engagementRate": 0.5,
-      "totalUsers": 3,
-      "eventCount": 13,
-      "keyEvents": 0.0
-    },
-    {
-      "pageKey": "motorized-track-mounted-outdoor-screens-northern-virginia",
-      "source": "Organic Social",
-      "sessions": 12,
-      "engagedSessions": 8,
-      "engagementRate": 0.6667,
-      "totalUsers": 12,
-      "eventCount": 49,
       "keyEvents": 0.0
     }
   ],
@@ -2907,11 +2951,11 @@
     },
     {
       "sourceMedium": "chatgpt.com / ai-assistant",
-      "sessions": 19,
-      "engagedSessions": 15,
-      "engagementRate": 0.7895,
-      "totalUsers": 17,
-      "eventCount": 138,
+      "sessions": 25,
+      "engagedSessions": 20,
+      "engagementRate": 0.8,
+      "totalUsers": 20,
+      "eventCount": 195,
       "keyEvents": 0.0
     },
     {
@@ -2982,6 +3026,16 @@
   "source_medium_rows": [
     {
       "pageKey": "home",
+      "sourceMedium": "(direct) / (none)",
+      "sessions": 6964,
+      "engagedSessions": 2253,
+      "engagementRate": 0.3235,
+      "totalUsers": 6365,
+      "eventCount": 36208,
+      "keyEvents": 146.0
+    },
+    {
+      "pageKey": "home",
       "sourceMedium": "fb / paid",
       "sessions": 6957,
       "engagedSessions": 333,
@@ -2992,23 +3046,13 @@
     },
     {
       "pageKey": "home",
-      "sourceMedium": "(direct) / (none)",
-      "sessions": 6635,
-      "engagedSessions": 2149,
-      "engagementRate": 0.3239,
-      "totalUsers": 6068,
-      "eventCount": 34644,
-      "keyEvents": 146.0
-    },
-    {
-      "pageKey": "home",
       "sourceMedium": "google / organic",
-      "sessions": 4033,
-      "engagedSessions": 3077,
-      "engagementRate": 0.763,
-      "totalUsers": 3052,
-      "eventCount": 35480,
-      "keyEvents": 77.0
+      "sessions": 4164,
+      "engagedSessions": 3180,
+      "engagementRate": 0.7637,
+      "totalUsers": 3141,
+      "eventCount": 36668,
+      "keyEvents": 79.0
     },
     {
       "pageKey": "home",
@@ -3033,21 +3077,21 @@
     {
       "pageKey": "home",
       "sourceMedium": "m.facebook.com / referral",
-      "sessions": 767,
+      "sessions": 771,
       "engagedSessions": 86,
-      "engagementRate": 0.1121,
-      "totalUsers": 751,
-      "eventCount": 2476,
+      "engagementRate": 0.1115,
+      "totalUsers": 755,
+      "eventCount": 2488,
       "keyEvents": 2.0
     },
     {
       "pageKey": "home",
       "sourceMedium": "facebook.com / referral",
-      "sessions": 587,
-      "engagedSessions": 64,
-      "engagementRate": 0.109,
-      "totalUsers": 580,
-      "eventCount": 1857,
+      "sessions": 590,
+      "engagedSessions": 65,
+      "engagementRate": 0.1102,
+      "totalUsers": 583,
+      "eventCount": 1867,
       "keyEvents": 2.0
     },
     {
@@ -3063,41 +3107,41 @@
     {
       "pageKey": "home",
       "sourceMedium": "bing / organic",
-      "sessions": 297,
-      "engagedSessions": 248,
-      "engagementRate": 0.835,
-      "totalUsers": 243,
-      "eventCount": 3002,
+      "sessions": 317,
+      "engagedSessions": 268,
+      "engagementRate": 0.8454,
+      "totalUsers": 258,
+      "eventCount": 3230,
       "keyEvents": 0.0
     },
     {
       "pageKey": "home",
       "sourceMedium": "yahoo / organic",
-      "sessions": 75,
-      "engagedSessions": 58,
-      "engagementRate": 0.7733,
-      "totalUsers": 55,
-      "eventCount": 733,
+      "sessions": 76,
+      "engagedSessions": 59,
+      "engagementRate": 0.7763,
+      "totalUsers": 56,
+      "eventCount": 740,
       "keyEvents": 26.0
     },
     {
       "pageKey": "home",
       "sourceMedium": "duckduckgo / organic",
-      "sessions": 62,
-      "engagedSessions": 48,
-      "engagementRate": 0.7742,
-      "totalUsers": 49,
-      "eventCount": 571,
+      "sessions": 63,
+      "engagedSessions": 49,
+      "engagementRate": 0.7778,
+      "totalUsers": 50,
+      "eventCount": 579,
       "keyEvents": 0.0
     },
     {
       "pageKey": "home",
       "sourceMedium": "rappahannock.co / referral",
-      "sessions": 33,
-      "engagedSessions": 33,
+      "sessions": 34,
+      "engagedSessions": 34,
       "engagementRate": 1.0,
-      "totalUsers": 33,
-      "eventCount": 310,
+      "totalUsers": 34,
+      "eventCount": 321,
       "keyEvents": 1.0
     },
     {
@@ -3172,6 +3216,26 @@
     },
     {
       "pageKey": "home",
+      "sourceMedium": "chatgpt.com / ai-assistant",
+      "sessions": 19,
+      "engagedSessions": 15,
+      "engagementRate": 0.7895,
+      "totalUsers": 15,
+      "eventCount": 161,
+      "keyEvents": 0.0
+    },
+    {
+      "pageKey": "home",
+      "sourceMedium": "us14.admin.mailchimp.com / referral",
+      "sessions": 19,
+      "engagedSessions": 15,
+      "engagementRate": 0.7895,
+      "totalUsers": 5,
+      "eventCount": 126,
+      "keyEvents": 0.0
+    },
+    {
+      "pageKey": "home",
       "sourceMedium": "colaopeter1stg.wpenginepowered.com / referral",
       "sessions": 18,
       "engagedSessions": 13,
@@ -3212,16 +3276,6 @@
     },
     {
       "pageKey": "home",
-      "sourceMedium": "us14.admin.mailchimp.com / referral",
-      "sessions": 17,
-      "engagedSessions": 14,
-      "engagementRate": 0.8235,
-      "totalUsers": 4,
-      "eventCount": 118,
-      "keyEvents": 0.0
-    },
-    {
-      "pageKey": "home",
       "sourceMedium": "tagassistant.google.com / referral",
       "sessions": 16,
       "engagedSessions": 13,
@@ -3232,12 +3286,12 @@
     },
     {
       "pageKey": "home",
-      "sourceMedium": "chatgpt.com / ai-assistant",
-      "sessions": 15,
-      "engagedSessions": 11,
-      "engagementRate": 0.7333,
-      "totalUsers": 13,
-      "eventCount": 111,
+      "sourceMedium": "l.instagram.com / referral",
+      "sessions": 14,
+      "engagedSessions": 5,
+      "engagementRate": 0.3571,
+      "totalUsers": 14,
+      "eventCount": 57,
       "keyEvents": 0.0
     },
     {
@@ -3252,12 +3306,12 @@
     },
     {
       "pageKey": "home",
-      "sourceMedium": "l.instagram.com / referral",
+      "sourceMedium": "homeservicebase.com / referral",
       "sessions": 11,
-      "engagedSessions": 3,
-      "engagementRate": 0.2727,
+      "engagedSessions": 9,
+      "engagementRate": 0.8182,
       "totalUsers": 11,
-      "eventCount": 39,
+      "eventCount": 88,
       "keyEvents": 0.0
     },
     {
@@ -3282,16 +3336,6 @@
     },
     {
       "pageKey": "home",
-      "sourceMedium": "homeservicebase.com / referral",
-      "sessions": 9,
-      "engagedSessions": 7,
-      "engagementRate": 0.7778,
-      "totalUsers": 9,
-      "eventCount": 72,
-      "keyEvents": 0.0
-    },
-    {
-      "pageKey": "home",
       "sourceMedium": "lm.facebook.com / referral",
       "sessions": 9,
       "engagedSessions": 4,
@@ -3303,11 +3347,41 @@
     {
       "pageKey": "home",
       "sourceMedium": "search.google.com / referral",
-      "sessions": 8,
+      "sessions": 9,
       "engagedSessions": 6,
-      "engagementRate": 0.75,
+      "engagementRate": 0.6667,
+      "totalUsers": 8,
+      "eventCount": 110,
+      "keyEvents": 0.0
+    },
+    {
+      "pageKey": "home",
+      "sourceMedium": "2.0heads.com / referral",
+      "sessions": 7,
+      "engagedSessions": 7,
+      "engagementRate": 1.0,
+      "totalUsers": 4,
+      "eventCount": 79,
+      "keyEvents": 0.0
+    },
+    {
+      "pageKey": "home",
+      "sourceMedium": "digital.modernluxury.com / referral",
+      "sessions": 7,
+      "engagedSessions": 5,
+      "engagementRate": 0.7143,
       "totalUsers": 7,
-      "eventCount": 107,
+      "eventCount": 57,
+      "keyEvents": 0.0
+    },
+    {
+      "pageKey": "home",
+      "sourceMedium": "google / cpc",
+      "sessions": 7,
+      "engagedSessions": 1,
+      "engagementRate": 0.1429,
+      "totalUsers": 7,
+      "eventCount": 22,
       "keyEvents": 0.0
     },
     {
@@ -3342,42 +3416,12 @@
     },
     {
       "pageKey": "home",
-      "sourceMedium": "2.0heads.com / referral",
-      "sessions": 6,
-      "engagedSessions": 6,
-      "engagementRate": 1.0,
-      "totalUsers": 3,
-      "eventCount": 61,
-      "keyEvents": 0.0
-    },
-    {
-      "pageKey": "home",
-      "sourceMedium": "digital.modernluxury.com / referral",
-      "sessions": 6,
-      "engagedSessions": 4,
-      "engagementRate": 0.6667,
-      "totalUsers": 6,
-      "eventCount": 51,
-      "keyEvents": 0.0
-    },
-    {
-      "pageKey": "home",
       "sourceMedium": "docs.google.com / referral",
       "sessions": 6,
       "engagedSessions": 5,
       "engagementRate": 0.8333,
       "totalUsers": 6,
       "eventCount": 61,
-      "keyEvents": 0.0
-    },
-    {
-      "pageKey": "home",
-      "sourceMedium": "google / cpc",
-      "sessions": 6,
-      "engagedSessions": 1,
-      "engagementRate": 0.1667,
-      "totalUsers": 6,
-      "eventCount": 20,
       "keyEvents": 0.0
     },
     {
@@ -3673,6 +3717,26 @@
     {
       "pageKey": "home",
       "sourceMedium": "fiuagts.online / referral",
+      "sessions": 2,
+      "engagedSessions": 0,
+      "engagementRate": 0.0,
+      "totalUsers": 2,
+      "eventCount": 6,
+      "keyEvents": 0.0
+    },
+    {
+      "pageKey": "home",
+      "sourceMedium": "gipkd.com / referral",
+      "sessions": 2,
+      "engagedSessions": 0,
+      "engagementRate": 0.0,
+      "totalUsers": 2,
+      "eventCount": 6,
+      "keyEvents": 0.0
+    },
+    {
+      "pageKey": "home",
+      "sourceMedium": "lawnager / directory",
       "sessions": 2,
       "engagedSessions": 0,
       "engagementRate": 0.0,
@@ -4152,6 +4216,16 @@
     },
     {
       "pageKey": "home",
+      "sourceMedium": "l.meta.ai / referral",
+      "sessions": 1,
+      "engagedSessions": 1,
+      "engagementRate": 1.0,
+      "totalUsers": 1,
+      "eventCount": 4,
+      "keyEvents": 0.0
+    },
+    {
+      "pageKey": "home",
       "sourceMedium": "l.workplace.com / referral",
       "sessions": 1,
       "engagedSessions": 1,
@@ -4172,7 +4246,7 @@
     },
     {
       "pageKey": "home",
-      "sourceMedium": "lawnager / directory",
+      "sourceMedium": "lucxspace.com / referral",
       "sessions": 1,
       "engagedSessions": 0,
       "engagementRate": 0.0,
@@ -4182,7 +4256,7 @@
     },
     {
       "pageKey": "home",
-      "sourceMedium": "lucxspace.com / referral",
+      "sourceMedium": "m365.eu.vadesecure.com / referral",
       "sessions": 1,
       "engagedSessions": 0,
       "engagementRate": 0.0,
@@ -4342,6 +4416,16 @@
     },
     {
       "pageKey": "home",
+      "sourceMedium": "serpcraft.online / referral",
+      "sessions": 1,
+      "engagedSessions": 0,
+      "engagementRate": 0.0,
+      "totalUsers": 1,
+      "eventCount": 3,
+      "keyEvents": 0.0
+    },
+    {
+      "pageKey": "home",
       "sourceMedium": "sidebar.outreach.io / referral",
       "sessions": 1,
       "engagedSessions": 1,
@@ -4483,31 +4567,41 @@
     {
       "pageKey": "luxury-pool-renovations-reimagining-what-you-already-have",
       "sourceMedium": "(direct) / (none)",
-      "sessions": 54,
-      "engagedSessions": 32,
-      "engagementRate": 0.5926,
-      "totalUsers": 40,
-      "eventCount": 556,
+      "sessions": 63,
+      "engagedSessions": 34,
+      "engagementRate": 0.5397,
+      "totalUsers": 45,
+      "eventCount": 579,
       "keyEvents": 18.0
     },
     {
       "pageKey": "luxury-pool-renovations-reimagining-what-you-already-have",
+      "sourceMedium": "linkedin.com / referral",
+      "sessions": 12,
+      "engagedSessions": 4,
+      "engagementRate": 0.3333,
+      "totalUsers": 12,
+      "eventCount": 40,
+      "keyEvents": 0.0
+    },
+    {
+      "pageKey": "luxury-pool-renovations-reimagining-what-you-already-have",
       "sourceMedium": "facebook.com / referral",
-      "sessions": 8,
+      "sessions": 9,
       "engagedSessions": 7,
-      "engagementRate": 0.875,
-      "totalUsers": 8,
-      "eventCount": 31,
+      "engagementRate": 0.7778,
+      "totalUsers": 9,
+      "eventCount": 34,
       "keyEvents": 0.0
     },
     {
       "pageKey": "luxury-pool-renovations-reimagining-what-you-already-have",
       "sourceMedium": "google / organic",
-      "sessions": 5,
-      "engagedSessions": 3,
-      "engagementRate": 0.6,
-      "totalUsers": 3,
-      "eventCount": 37,
+      "sessions": 7,
+      "engagedSessions": 4,
+      "engagementRate": 0.5714,
+      "totalUsers": 4,
+      "eventCount": 43,
       "keyEvents": 4.0
     },
     {
@@ -4522,6 +4616,16 @@
     },
     {
       "pageKey": "luxury-pool-renovations-reimagining-what-you-already-have",
+      "sourceMedium": "m.facebook.com / referral",
+      "sessions": 3,
+      "engagedSessions": 1,
+      "engagementRate": 0.3333,
+      "totalUsers": 3,
+      "eventCount": 10,
+      "keyEvents": 0.0
+    },
+    {
+      "pageKey": "luxury-pool-renovations-reimagining-what-you-already-have",
       "sourceMedium": "colaopeter.com / referral",
       "sessions": 2,
       "engagedSessions": 2,
@@ -4529,6 +4633,16 @@
       "totalUsers": 2,
       "eventCount": 122,
       "keyEvents": 16.0
+    },
+    {
+      "pageKey": "luxury-pool-renovations-reimagining-what-you-already-have",
+      "sourceMedium": "ig / social",
+      "sessions": 2,
+      "engagedSessions": 0,
+      "engagementRate": 0.0,
+      "totalUsers": 2,
+      "eventCount": 6,
+      "keyEvents": 0.0
     },
     {
       "pageKey": "luxury-pool-renovations-reimagining-what-you-already-have",
@@ -4562,16 +4676,6 @@
     },
     {
       "pageKey": "luxury-pool-renovations-reimagining-what-you-already-have",
-      "sourceMedium": "ig / social",
-      "sessions": 1,
-      "engagedSessions": 0,
-      "engagementRate": 0.0,
-      "totalUsers": 1,
-      "eventCount": 3,
-      "keyEvents": 0.0
-    },
-    {
-      "pageKey": "luxury-pool-renovations-reimagining-what-you-already-have",
       "sourceMedium": "l.instagram.com / referral",
       "sessions": 1,
       "engagedSessions": 0,
@@ -4582,7 +4686,97 @@
     },
     {
       "pageKey": "luxury-pool-renovations-reimagining-what-you-already-have",
-      "sourceMedium": "linkedin.com / referral",
+      "sourceMedium": "us14.admin.mailchimp.com / referral",
+      "sessions": 1,
+      "engagedSessions": 1,
+      "engagementRate": 1.0,
+      "totalUsers": 1,
+      "eventCount": 4,
+      "keyEvents": 0.0
+    },
+    {
+      "pageKey": "preparing-your-outdoor-living-space-for-winter-in-northern-virginia",
+      "sourceMedium": "(direct) / (none)",
+      "sessions": 18,
+      "engagedSessions": 5,
+      "engagementRate": 0.2778,
+      "totalUsers": 16,
+      "eventCount": 66,
+      "keyEvents": 0.0
+    },
+    {
+      "pageKey": "preparing-your-outdoor-living-space-for-winter-in-northern-virginia",
+      "sourceMedium": "m.facebook.com / referral",
+      "sessions": 7,
+      "engagedSessions": 0,
+      "engagementRate": 0.0,
+      "totalUsers": 7,
+      "eventCount": 21,
+      "keyEvents": 0.0
+    },
+    {
+      "pageKey": "preparing-your-outdoor-living-space-for-winter-in-northern-virginia",
+      "sourceMedium": "facebook.com / referral",
+      "sessions": 3,
+      "engagedSessions": 1,
+      "engagementRate": 0.3333,
+      "totalUsers": 3,
+      "eventCount": 10,
+      "keyEvents": 0.0
+    },
+    {
+      "pageKey": "preparing-your-outdoor-living-space-for-winter-in-northern-virginia",
+      "sourceMedium": "ig / social",
+      "sessions": 3,
+      "engagedSessions": 0,
+      "engagementRate": 0.0,
+      "totalUsers": 3,
+      "eventCount": 10,
+      "keyEvents": 0.0
+    },
+    {
+      "pageKey": "preparing-your-outdoor-living-space-for-winter-in-northern-virginia",
+      "sourceMedium": "l.instagram.com / referral",
+      "sessions": 3,
+      "engagedSessions": 0,
+      "engagementRate": 0.0,
+      "totalUsers": 3,
+      "eventCount": 8,
+      "keyEvents": 0.0
+    },
+    {
+      "pageKey": "preparing-your-outdoor-living-space-for-winter-in-northern-virginia",
+      "sourceMedium": "search.google.com / referral",
+      "sessions": 3,
+      "engagedSessions": 2,
+      "engagementRate": 0.6667,
+      "totalUsers": 3,
+      "eventCount": 31,
+      "keyEvents": 0.0
+    },
+    {
+      "pageKey": "preparing-your-outdoor-living-space-for-winter-in-northern-virginia",
+      "sourceMedium": "2.0heads.com / referral",
+      "sessions": 2,
+      "engagedSessions": 1,
+      "engagementRate": 0.5,
+      "totalUsers": 2,
+      "eventCount": 7,
+      "keyEvents": 0.0
+    },
+    {
+      "pageKey": "preparing-your-outdoor-living-space-for-winter-in-northern-virginia",
+      "sourceMedium": "chatgpt.com / ai-assistant",
+      "sessions": 2,
+      "engagedSessions": 1,
+      "engagementRate": 0.5,
+      "totalUsers": 1,
+      "eventCount": 7,
+      "keyEvents": 0.0
+    },
+    {
+      "pageKey": "preparing-your-outdoor-living-space-for-winter-in-northern-virginia",
+      "sourceMedium": "google / organic",
       "sessions": 1,
       "engagedSessions": 1,
       "engagementRate": 1.0,
@@ -4591,133 +4785,43 @@
       "keyEvents": 0.0
     },
     {
-      "pageKey": "luxury-pool-renovations-reimagining-what-you-already-have",
-      "sourceMedium": "us14.admin.mailchimp.com / referral",
+      "pageKey": "preparing-your-outdoor-living-space-for-winter-in-northern-virginia",
+      "sourceMedium": "mail.google.com / referral",
       "sessions": 1,
-      "engagedSessions": 1,
-      "engagementRate": 1.0,
+      "engagedSessions": 0,
+      "engagementRate": 0.0,
       "totalUsers": 1,
-      "eventCount": 4,
-      "keyEvents": 0.0
-    },
-    {
-      "pageKey": "motorized-track-mounted-outdoor-screens-northern-virginia",
-      "sourceMedium": "(direct) / (none)",
-      "sessions": 55,
-      "engagedSessions": 31,
-      "engagementRate": 0.5636,
-      "totalUsers": 45,
-      "eventCount": 451,
-      "keyEvents": 0.0
-    },
-    {
-      "pageKey": "motorized-track-mounted-outdoor-screens-northern-virginia",
-      "sourceMedium": "facebook.com / referral",
-      "sessions": 6,
-      "engagedSessions": 4,
-      "engagementRate": 0.6667,
-      "totalUsers": 6,
-      "eventCount": 22,
-      "keyEvents": 0.0
-    },
-    {
-      "pageKey": "motorized-track-mounted-outdoor-screens-northern-virginia",
-      "sourceMedium": "google / organic",
-      "sessions": 4,
-      "engagedSessions": 2,
-      "engagementRate": 0.5,
-      "totalUsers": 3,
-      "eventCount": 15,
-      "keyEvents": 0.0
-    },
-    {
-      "pageKey": "motorized-track-mounted-outdoor-screens-northern-virginia",
-      "sourceMedium": "ig / social",
-      "sessions": 3,
-      "engagedSessions": 1,
-      "engagementRate": 0.3333,
-      "totalUsers": 3,
-      "eventCount": 15,
-      "keyEvents": 0.0
-    },
-    {
-      "pageKey": "motorized-track-mounted-outdoor-screens-northern-virginia",
-      "sourceMedium": "us14.admin.mailchimp.com / referral",
-      "sessions": 3,
-      "engagedSessions": 1,
-      "engagementRate": 0.3333,
-      "totalUsers": 2,
-      "eventCount": 8,
-      "keyEvents": 0.0
-    },
-    {
-      "pageKey": "motorized-track-mounted-outdoor-screens-northern-virginia",
-      "sourceMedium": "l.facebook.com / referral",
-      "sessions": 1,
-      "engagedSessions": 1,
-      "engagementRate": 1.0,
-      "totalUsers": 1,
-      "eventCount": 4,
-      "keyEvents": 0.0
-    },
-    {
-      "pageKey": "motorized-track-mounted-outdoor-screens-northern-virginia",
-      "sourceMedium": "l.instagram.com / referral",
-      "sessions": 1,
-      "engagedSessions": 1,
-      "engagementRate": 1.0,
-      "totalUsers": 1,
-      "eventCount": 4,
-      "keyEvents": 0.0
-    },
-    {
-      "pageKey": "motorized-track-mounted-outdoor-screens-northern-virginia",
-      "sourceMedium": "linkedin.com / referral",
-      "sessions": 1,
-      "engagedSessions": 1,
-      "engagementRate": 1.0,
-      "totalUsers": 1,
-      "eventCount": 4,
-      "keyEvents": 0.0
-    },
-    {
-      "pageKey": "motorized-track-mounted-outdoor-screens-northern-virginia",
-      "sourceMedium": "tagassistant.google.com / referral",
-      "sessions": 1,
-      "engagedSessions": 1,
-      "engagementRate": 1.0,
-      "totalUsers": 1,
-      "eventCount": 5,
+      "eventCount": 3,
       "keyEvents": 0.0
     },
     {
       "pageKey": "signature-care",
       "sourceMedium": "google / cpc",
-      "sessions": 880,
-      "engagedSessions": 279,
-      "engagementRate": 0.317,
-      "totalUsers": 839,
-      "eventCount": 3560,
+      "sessions": 927,
+      "engagedSessions": 292,
+      "engagementRate": 0.315,
+      "totalUsers": 885,
+      "eventCount": 3731,
       "keyEvents": 2.0
     },
     {
       "pageKey": "signature-care",
       "sourceMedium": "(direct) / (none)",
-      "sessions": 119,
-      "engagedSessions": 44,
-      "engagementRate": 0.3697,
-      "totalUsers": 105,
-      "eventCount": 654,
+      "sessions": 137,
+      "engagedSessions": 47,
+      "engagementRate": 0.3431,
+      "totalUsers": 123,
+      "eventCount": 765,
       "keyEvents": 2.0
     },
     {
       "pageKey": "signature-care",
       "sourceMedium": "google / organic",
-      "sessions": 42,
-      "engagedSessions": 19,
-      "engagementRate": 0.4524,
-      "totalUsers": 37,
-      "eventCount": 208,
+      "sessions": 46,
+      "engagedSessions": 21,
+      "engagementRate": 0.4565,
+      "totalUsers": 40,
+      "eventCount": 223,
       "keyEvents": 0.0
     },
     {
@@ -4833,11 +4937,11 @@
     {
       "pageKey": "signature-care-property-maintenance-what-a-property-walk-reveals",
       "sourceMedium": "(direct) / (none)",
-      "sessions": 16,
-      "engagedSessions": 6,
-      "engagementRate": 0.375,
-      "totalUsers": 11,
-      "eventCount": 229,
+      "sessions": 17,
+      "engagedSessions": 7,
+      "engagementRate": 0.4118,
+      "totalUsers": 12,
+      "eventCount": 238,
       "keyEvents": 0.0
     },
     {

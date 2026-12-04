@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-11-06 09:04 CST",
-  "start_date": "2026-10-01",
-  "end_date": "2026-10-31",
+  "generated_at": "2026-12-04 07:09 CST",
+  "start_date": "2026-11-01",
+  "end_date": "2026-11-30",
   "ga4_property": "387610456",
   "events": [
     "contact_page_view",
@@ -11,59 +11,37 @@
   ],
   "totals": {
     "contact_page_view": {
-      "events": 197,
-      "users": 88
+      "events": 165,
+      "users": 73
     },
     "phone_click": {
-      "events": 30,
-      "users": 11
+      "events": 0,
+      "users": 0
     },
     "form_start": {
-      "events": 39,
+      "events": 29,
       "users": 25
     },
     "form_submitted": {
-      "events": 3,
-      "users": 3
+      "events": 0,
+      "users": 0
     }
   },
   "source_rows": [
     {
       "sessionSourceMedium": "(direct) / (none)",
-      "actions": 137,
+      "actions": 116,
       "events": {
-        "contact_page_view": 105,
-        "form_start": 29,
-        "phone_click": 2,
-        "form_submitted": 1
+        "contact_page_view": 99,
+        "form_start": 17
       }
     },
     {
       "sessionSourceMedium": "google / organic",
-      "actions": 67,
+      "actions": 55,
       "events": {
-        "contact_page_view": 58,
-        "form_start": 6,
-        "phone_click": 2,
-        "form_submitted": 1
-      }
-    },
-    {
-      "sessionSourceMedium": "google / cpc",
-      "actions": 38,
-      "events": {
-        "phone_click": 26,
-        "contact_page_view": 10,
-        "form_start": 1,
-        "form_submitted": 1
-      }
-    },
-    {
-      "sessionSourceMedium": "houzz.com / referral",
-      "actions": 10,
-      "events": {
-        "contact_page_view": 8,
-        "form_start": 2
+        "contact_page_view": 46,
+        "form_start": 9
       }
     },
     {
@@ -74,28 +52,36 @@
       }
     },
     {
-      "sessionSourceMedium": "search.google.com / referral",
+      "sessionSourceMedium": "(not set)",
       "actions": 4,
       "events": {
         "contact_page_view": 4
       }
     },
     {
-      "sessionSourceMedium": "elmblue.lightning.force.com / referral",
-      "actions": 2,
+      "sessionSourceMedium": "chatgpt.com / ai-assistant",
+      "actions": 4,
       "events": {
-        "contact_page_view": 2
+        "contact_page_view": 2,
+        "form_start": 2
       }
     },
     {
       "sessionSourceMedium": "homeservicebase.com / referral",
+      "actions": 4,
+      "events": {
+        "contact_page_view": 4
+      }
+    },
+    {
+      "sessionSourceMedium": "yahoo / organic",
       "actions": 2,
       "events": {
         "contact_page_view": 2
       }
     },
     {
-      "sessionSourceMedium": "(not set)",
+      "sessionSourceMedium": "l.instagram.com / referral",
       "actions": 1,
       "events": {
         "form_start": 1
@@ -105,57 +91,59 @@
   "landing_rows": [
     {
       "landingPagePlusQueryString": "/",
-      "actions": 127,
+      "actions": 94,
       "events": {
-        "contact_page_view": 113,
-        "form_start": 13,
-        "form_submitted": 1
+        "contact_page_view": 79,
+        "form_start": 15
       }
     },
     {
       "landingPagePlusQueryString": "/contact-outdoor-design-luxury-landscaping-washington-dc-sterling-mclean-leesburg-great-falls-arlington-va/",
-      "actions": 71,
+      "actions": 67,
       "events": {
         "contact_page_view": 58,
-        "form_start": 11,
-        "phone_click": 2
+        "form_start": 9
       }
     },
     {
-      "landingPagePlusQueryString": "/lawn-maintenance-great-falls-mclean-sterling-leesburg-arlington-va-washington-dc/",
-      "actions": 46,
+      "landingPagePlusQueryString": "/custom-deck-builder-washington-dc-sterling-arlington-leesburg-mclean-great-falls-va/",
+      "actions": 10,
       "events": {
-        "phone_click": 26,
-        "contact_page_view": 14,
-        "form_start": 5,
-        "form_submitted": 1
+        "contact_page_view": 8,
+        "form_start": 2
       }
     },
     {
-      "landingPagePlusQueryString": "/cp-address-autocomplete-qa/?nocache=1",
-      "actions": 7,
+      "landingPagePlusQueryString": "/custom-pool-design-renovations-sterling-washington-dc-leesburg-great-falls-mclean-arlington-va/",
+      "actions": 6,
       "events": {
-        "form_start": 7
+        "contact_page_view": 4,
+        "form_start": 2
       }
     },
     {
-      "landingPagePlusQueryString": "/contact-us/?cp_health=20261008",
+      "landingPagePlusQueryString": "/about-outdoor-living-landscaping-company-sterling-great-falls-leesburg-arlington-mclean-va-washington-dc/",
       "actions": 4,
       "events": {
         "contact_page_view": 4
       }
     },
     {
-      "landingPagePlusQueryString": "/mclean-stone-manor/",
+      "landingPagePlusQueryString": "/blog/",
       "actions": 4,
       "events": {
-        "contact_page_view": 2,
-        "form_start": 1,
-        "form_submitted": 1
+        "contact_page_view": 4
       }
     },
     {
-      "landingPagePlusQueryString": "/landscape-design-custom-landscaping/",
+      "landingPagePlusQueryString": "/lawn-maintenance-great-falls-mclean-sterling-leesburg-arlington-va-washington-dc/",
+      "actions": 4,
+      "events": {
+        "contact_page_view": 4
+      }
+    },
+    {
+      "landingPagePlusQueryString": "/pool-installation-pool-renovations-mclean-va/",
       "actions": 3,
       "events": {
         "contact_page_view": 2,
@@ -163,31 +151,10 @@
       }
     },
     {
-      "landingPagePlusQueryString": "/cold-weather-start-dreaming-of-building-your-pool-with-colao-peter-luxury-outdoor-living/",
+      "landingPagePlusQueryString": "/pool-builder-luxury-landscaping-deck-builder-loudoun-county-va/",
       "actions": 2,
       "events": {
         "contact_page_view": 2
-      }
-    },
-    {
-      "landingPagePlusQueryString": "/landscape-design-mclean-va/",
-      "actions": 2,
-      "events": {
-        "contact_page_view": 2
-      }
-    },
-    {
-      "landingPagePlusQueryString": "/luxury-custom-landscaping-landscape-design-architect-custom-deck-builder-ashburn-va/",
-      "actions": 2,
-      "events": {
-        "phone_click": 2
-      }
-    },
-    {
-      "landingPagePlusQueryString": "/sport-courts-putting-greens/?nocache=",
-      "actions": 1,
-      "events": {
-        "form_start": 1
       }
     }
   ]
