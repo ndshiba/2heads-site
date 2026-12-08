@@ -678,7 +678,7 @@
       <h1>Mr. Floor Shipping Labels Plugin Runbook</h1>
       <p class="lede">Use one WooCommerce tool to compare Spee Dee with Veeqo rates, deliberately create the chosen carrier label, then download or batch the stored PDFs. The dashboard builds the current carton plan from the order. A rate shop is free. A label purchase is not.</p>
       <div class="meta">
-        <span class="pill good">Plugin version: v0.1.50</span>
+        <span class="pill good">Plugin version: v0.1.51</span>
         <span class="pill good">Current carton-aware rate shopping</span>
         <span class="pill good">Spee Dee and Veeqo purchase enabled</span>
         <span class="pill good">Default label: 4x6 Label</span>
@@ -808,7 +808,7 @@
           <li><strong>Change an unpurchased shipping method from Queue.</strong> Use <code>Change shipping method</code>. It opens that exact order in Ready without changing the Queue record, where you can select a stored choice or use <code>Get fresh rates / change option</code>. A created/printed label must be canceled or voided successfully before requoting.</li>
           <li><strong>Select up to five approved quoted rows.</strong> Click <code>Create Spee Dee shipments for selected</code> once. The plugin prepares them one at a time.</li>
           <li><strong>Wait for completion.</strong> Do not refresh or click again while the page shows <code>Preparing order</code>.</li>
-          <li><strong>Confirm each row becomes label-ready.</strong> A completed row has a shipment or tracking value and <code>Download label</code>. If the shipment exists but the PDF is missing, use <code>Fetch label</code>. That does not create a second shipment.</li>
+          <li><strong>Confirm each row becomes label-ready.</strong> A label-ready queue row has a shipment or tracking value and <code>Download label</code>. If the shipment exists but the PDF is missing, use <code>Fetch label</code>. That does not create a second shipment. Spee Dee continues to record tracking on the WooCommerce order when it creates the shipment.</li>
         </ol>
         <div class="danger">
           This is a real Dispatch Science and Spee Dee creation call. It may create a billable shipment. Do not use it to reprint an older label.
@@ -831,9 +831,10 @@
           <li><strong>Click <code>Purchase selected Veeqo label</code> on Ready only when the selected details are correct.</strong> The button may say plural labels for a multi-carton shipment. Confirm the browser prompt only if the displayed carrier, service, carton count, and amount are correct.</li>
           <li><strong>Wait for the recorded result.</strong> Do not double-click or refresh while purchase is in progress. The plugin locks the row against duplicate purchase clicks.</li>
           <li><strong>Confirm <code>Veeqo label ready to batch</code> and stored PDFs.</strong> Every physical carton receives its own purchased label. This status appears only after every carton PDF has been stored and is readable. The queue then allows individual download or 2-up batching.</li>
+          <li><strong>Check Shipment Tracking on the WooCommerce order.</strong> Only after every purchased carton has a valid stored label PDF and a confirmed carrier and tracking number does the plugin copy one tracking entry per carton to the order. Look for the booked carrier, such as UPS, rather than Veeqo as the carrier. Recovering missing PDFs with <code>Fetch label</code> can finish this step without buying again. Matching entries are not duplicated. The WooCommerce order status stays unchanged, and no customer email is sent.</li>
         </ol>
         <div class="danger">
-          <strong>Do not expect a label from selection alone.</strong> Veeqo purchase creates real carrier shipment(s) and charge(s), but it does not auto-generate the print batch. If any carton PDF is missing, unreadable, or the carrier returns an incomplete set, the row stops in <code>Needs Attention</code>. Do not repurchase to chase a label; preserve the row and resolve it first.
+          <strong>Do not expect a label from selection alone.</strong> Veeqo purchase creates real carrier shipment(s) and charge(s), but it does not auto-generate the print batch. If any carton PDF is missing, unreadable, or the carrier returns an incomplete set, the row stops in <code>Needs Attention</code>. Do not repurchase to chase a label or missing tracking. Preserve the row and resolve missing or conflicting evidence first.
         </div>
       </div>
       <figure>
@@ -887,7 +888,7 @@
           <li><strong>Correct a designation:</strong> use <code>Clear local pickup</code> or <code>Clear external triage</code> in that Ready row to restore normal review. Never use these controls to hide a Print Queue or Needs Attention record with carrier evidence.</li>
           <li><strong>Start in Print Queue and identify the correct row.</strong> Match the recipient and <code>Ship to</code> address, then confirm the carrier before taking a cancellation action. Do not use <code>Remove</code> first.</li>
           <li><strong>Spee Dee shipment created by mistake:</strong> click <code>Cancel shipment</code>, confirm the prompt, and wait for the result. On success, the row becomes <code>canceled</code>, the plugin removes its stored Spee Dee tracking value from the Woo order, and it writes a private order note. Only then may you remove the local queue row if it is no longer useful.</li>
-          <li><strong>Veeqo label created by mistake, including UPS through Veeqo:</strong> click <code>Void Veeqo label</code>, then confirm the carrier void/refund request. The action voids every purchased carton in that row. On full success, the row becomes <code>Veeqo label voided</code> and the Woo order receives a private note. Veeqo/carrier refund eligibility controls the outcome.</li>
+          <li><strong>Veeqo label created by mistake, including UPS through Veeqo:</strong> click <code>Void Veeqo label</code>, then confirm the carrier void/refund request. The action voids every purchased carton in that row. On full success, the row becomes <code>Veeqo label voided</code> and the Woo order receives a private note. Only tracking entries added by this plugin for the successfully voided purchase are eligible for removal; tracking entered manually is preserved. If any carton void is unconfirmed, tracking stays in place for review. Veeqo/carrier refund eligibility controls the outcome.</li>
           <li><strong>If either cancellation fails or the row moves to Needs Attention:</strong> stop. Preserve the row and the displayed error; do not remove, repurchase, or assume the carrier charge was reversed. Review the active carrier shipment before another action.</li>
           <li><strong>Partial purchase, missing stored PDF, or Needs Attention:</strong> stop. Do not remove the row, repurchase, or assume the carrier charge failed. The queue preserves the evidence needed to resolve it.</li>
           <li><strong>Remove:</strong> clears only the local queue row. It never cancels or refunds a carrier shipment.</li>
@@ -927,11 +928,11 @@
         <div class="legend-item"><strong>Tracking already recorded</strong> Review this order before choosing another fulfillment option.</div>
         <div class="legend-item"><strong>Needs Attention</strong> Stop. Preserve the row and resolve the displayed issue before another carrier action.</div>
       </div>
-      <div class="note" style="margin-top:14px;">Production status verified December 7, 2026: v0.1.50 is active, real-label mode is on, Spee Dee creation is enabled, and Veeqo purchase is enabled. Guarded staging remains dry-run with both creation gates off. These gates do not create labels by themselves. Staff should leave Settings alone unless an administrator specifically directs otherwise.</div>
+      <div class="note" style="margin-top:14px;">Expected production settings for v0.1.51: real-label mode is on, Spee Dee creation is enabled, and Veeqo purchase is enabled. Guarded staging remains dry-run with both creation gates off. These gates do not create labels by themselves. Staff should leave Settings alone unless an administrator specifically directs otherwise.</div>
     </section>
 
     <footer>
-      Built for Mr. Floor. Updated December 7, 2026 for the v0.1.50 carton-aware, multi-carrier shipping-label workflow. Sensitive credentials are intentionally omitted.
+      Built for Mr. Floor. Updated December 8, 2026 for the v0.1.51 carton-aware, multi-carrier shipping-label workflow. Sensitive credentials are intentionally omitted.
     </footer>
   </main>
 </body>
