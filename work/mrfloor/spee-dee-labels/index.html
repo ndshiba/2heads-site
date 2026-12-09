@@ -678,7 +678,7 @@
       <h1>Mr. Floor Shipping Labels Plugin Runbook</h1>
       <p class="lede">Use one WooCommerce tool to compare Spee Dee with Veeqo rates, deliberately create the chosen carrier label, then download or batch the stored PDFs. The dashboard builds the current carton plan from the order. A rate shop is free. A label purchase is not.</p>
       <div class="meta">
-        <span class="pill good">Plugin version: v0.1.51</span>
+        <span class="pill good">Plugin version: v0.1.52</span>
         <span class="pill good">Current carton-aware rate shopping</span>
         <span class="pill good">Spee Dee and Veeqo purchase enabled</span>
         <span class="pill good">Default label: 4x6 Label</span>
@@ -829,6 +829,7 @@
           <li><strong>Use this branch only after selecting a current Veeqo rate on Ready.</strong> Re-read the carrier, service, total, and carton count in that same Ready row.</li>
           <li><strong>Change your mind before purchase, if needed.</strong> Click <code>Get fresh rates / change option</code> in that Ready row to replace the selected quote and compare current choices again. It does not create a label or charge.</li>
           <li><strong>Click <code>Purchase selected Veeqo label</code> on Ready only when the selected details are correct.</strong> The button may say plural labels for a multi-carton shipment. Confirm the browser prompt only if the displayed carrier, service, carton count, and amount are correct.</li>
+          <li><strong>If the private storage check fails before purchase, no postage was bought.</strong> Leave the row selected and tell the administrator. Opening <code>Settings</code> shows the same no-charge <strong>Private label storage</strong> test; do not change any settings. This is different from a missing PDF <em>after</em> a purchase: in that case, keep the existing booking and do not buy again.</li>
           <li><strong>Wait for the recorded result.</strong> Do not double-click or refresh while purchase is in progress. The plugin locks the row against duplicate purchase clicks.</li>
           <li><strong>Confirm <code>Veeqo label ready to batch</code> and stored PDFs.</strong> Every physical carton receives its own purchased label. This status appears only after every carton PDF has been stored and is readable. The queue then allows individual download or 2-up batching.</li>
           <li><strong>Check Shipment Tracking on the WooCommerce order.</strong> Only after every purchased carton has a valid stored label PDF and a confirmed carrier and tracking number does the plugin copy one tracking entry per carton to the order. Look for the booked carrier, such as UPS, rather than Veeqo as the carrier. Recovering missing PDFs with <code>Fetch label</code> can finish this step without buying again. Matching entries are not duplicated. The WooCommerce order status stays unchanged, and no customer email is sent.</li>
@@ -859,6 +860,7 @@
         <h2>6. Download Or Batch Stored Labels</h2>
         <ol class="step-list">
           <li><strong>Use the Label &amp; actions cell in Print Queue.</strong> It keeps stored label PDFs, downloads, cancellation/void controls, and recorded shipment results together without moving away from the order.</li>
+          <li><strong>Spee Dee shipment created but no PDF?</strong> A multi-order booking stops at the first order without a confirmed printable PDF; later orders in that selection are not submitted. Reload Print Queue before proceeding. Do not create a second shipment. If the existing shipment is still active, <code>Fetch label</code> requests its printable label only. If it is canceled, do not use its old label. Check for a warehouse replacement before booking again.</li>
           <li><strong>Select only label-ready rows.</strong> Use <code>Label ready to batch</code> for Spee Dee or <code>Veeqo label ready to batch</code> for Veeqo. Quotes, selected-but-unpurchased rows, and attention rows cannot print.</li>
           <li><strong>Use <code>Download label</code> for one order or reprint.</strong> It opens the stored carrier PDF. It does not create another shipment or charge.</li>
           <li><strong>Use <code>Generate 2-up batch PDF</code> for a print run.</strong> This is the explicit Veeqo print step after purchase, exactly as it is for Spee Dee. Pick <code>Top</code> for a fresh half-sheet label page or <code>Bottom</code> if the top half is already used.</li>
@@ -928,11 +930,11 @@
         <div class="legend-item"><strong>Tracking already recorded</strong> Review this order before choosing another fulfillment option.</div>
         <div class="legend-item"><strong>Needs Attention</strong> Stop. Preserve the row and resolve the displayed issue before another carrier action.</div>
       </div>
-      <div class="note" style="margin-top:14px;">Expected production settings for v0.1.51: real-label mode is on, Spee Dee creation is enabled, and Veeqo purchase is enabled. Guarded staging remains dry-run with both creation gates off. These gates do not create labels by themselves. Staff should leave Settings alone unless an administrator specifically directs otherwise.</div>
+      <div class="note" style="margin-top:14px;">Expected production settings for v0.1.52: real-label mode is on, Spee Dee creation is enabled, and Veeqo purchase is enabled. Guarded staging remains dry-run with both creation gates off. These gates do not create labels by themselves. Staff should leave Settings alone unless an administrator specifically directs otherwise.</div>
     </section>
 
     <footer>
-      Built for Mr. Floor. Updated December 8, 2026 for the v0.1.51 carton-aware, multi-carrier shipping-label workflow. Sensitive credentials are intentionally omitted.
+      Built for Mr. Floor. Updated December 9, 2026 for the v0.1.52 shipping-label workflow. Sensitive credentials are intentionally omitted.
     </footer>
   </main>
 </body>
