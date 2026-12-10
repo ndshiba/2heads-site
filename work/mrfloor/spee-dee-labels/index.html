@@ -4,7 +4,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="robots" content="noindex, nofollow, noarchive">
-  <title>Mr. Floor Shipping Labels Plugin Runbook: v0.1.53</title>
+  <title>Mr. Floor Shipping Labels Plugin Runbook: v0.1.58</title>
   <style>
     :root {
       color-scheme: light;
@@ -678,9 +678,9 @@
       <h1>Mr. Floor Shipping Labels Plugin Runbook</h1>
       <p class="lede">Use one WooCommerce tool to compare Spee Dee with Veeqo rates, deliberately create the chosen carrier label, then download or batch the stored PDFs. The dashboard builds the current carton plan from the order. A rate shop is free. A label purchase is not.</p>
       <div class="meta">
-        <span class="pill good">Plugin version: v0.1.53</span>
+        <span class="pill good">Plugin version: v0.1.58</span>
         <span class="pill good">Current carton-aware rate shopping</span>
-        <span class="pill warn">Production Veeqo purchases on hold</span>
+        <span class="pill">Veeqo: verify the carton before purchase</span>
         <span class="pill good">Default label: 4x6 Label</span>
         <span class="pill path">Start: WordPress login &gt; WooCommerce &gt; Shipping Labels</span>
       </div>
@@ -693,7 +693,7 @@
         <div class="flow-step"><strong>2. Open the Plugin</strong><span>WooCommerce, then Shipping Labels.</span></div>
         <div class="flow-step"><strong>3. Shop Rates</strong><span>Ready uses the current order and carton plan to compare Spee Dee and Veeqo where applicable. This does not buy anything.</span></div>
         <div class="flow-step"><strong>4. Choose One Rate</strong><span>Confirm Products ordered, Ship to, carrier, service, carton count, and total in the same Ready row. Selection is still quote-only.</span></div>
-        <div class="flow-step"><strong>5. Purchase And Verify PDFs</strong><span>Create selected Spee Dee shipments from Print Queue. For Veeqo, leave the rate selected in Ready while the production purchase hold is in effect. Confirm a readable PDF for each booked carton.</span></div>
+        <div class="flow-step"><strong>5. Purchase And Verify PDFs</strong><span>Create selected Spee Dee shipments from Print Queue. For Veeqo, verify the selected rate and carton in Ready before choosing Purchase. Confirm a readable PDF for each booked carton.</span></div>
         <div class="flow-step"><strong>6. Generate The Batch</strong><span>Select the label-ready row and make the explicit 2-up print batch.</span></div>
         <div class="flow-step"><strong>7. Resolve Exceptions</strong><span>From Print Queue, use the carrier-specific cancellation action for a created label. Never remove evidence to hide a mistake.</span></div>
       </div>
@@ -701,7 +701,7 @@
         <strong>Charge-risk actions:</strong> <code>Create Spee Dee shipments for selected</code> creates Spee Dee shipments. <code>Purchase selected Veeqo label</code> creates Veeqo carrier shipments and charges. Selecting or refreshing a rate does neither.
       </div>
       <div class="note" style="margin-top:14px;">
-        <strong>Carrier branches:</strong> <strong>Spee Dee</strong> is selected in <code>Ready</code>, then created from <code>Print Queue</code>. <strong>Veeqo</strong> selection is also quote-only. Its separate purchase action is in the same <code>Ready</code> row and is <a href="#veeqo-purchase">on hold in production</a>.
+        <strong>Carrier branches:</strong> <strong>Spee Dee</strong> is selected in <code>Ready</code>, then created from <code>Print Queue</code>. <strong>Veeqo</strong> selection is also quote-only. Its <a href="#veeqo-purchase">separate purchase action</a> is in the same <code>Ready</code> row.
       </div>
     </section>
 
@@ -732,7 +732,7 @@
       <div>
         <h2>2. Shop Rates From Ready</h2>
         <ol class="step-list">
-          <li><strong>Check the order, products, and current carton plan.</strong> Confirm the recipient, destination, <code>Products ordered</code>, and stated carton count. The dashboard builds current confirmed cartons and weights from the order. Do not hand-edit cartons or weights, and do not use an older rate after the order or carton plan changes. For a mix of gallon and quart refills, check the <a href="#gallon-quart-carton">exact measured carton rule</a>.</li>
+          <li><strong>Check the order, products, and current carton plan.</strong> Confirm the recipient, destination, <code>Products ordered</code>, and stated carton count. The dashboard builds current confirmed cartons and weights from the order. Do not hand-edit cartons or weights, and do not use an older rate after the order or carton plan changes. Check the measured rules for <a href="#gallons-felt-carton">two vinyl gallons and felt protectors</a> or <a href="#gallon-quart-carton">three vinyl gallons and one quart</a>.</li>
           <li><strong>For a Spee Dee service-area order, click <code>Compare shipping rates</code>.</strong> This queues a comparison that includes the Spee Dee quote and applicable Veeqo rates.</li>
           <li><strong>For an out-of-area order, click <code>Shop Veeqo rates</code>.</strong> This queues Veeqo rates only.</li>
           <li><strong>Stay on Ready to review and select the returned rate.</strong> A rate shop saves the comparison for review and keeps the action in the same Ready row. It creates no shipment, label, tracking update, email, or carrier charge.</li>
@@ -825,11 +825,11 @@
     <section class="card split">
       <div>
         <h2 id="veeqo-purchase">5. Purchase A Selected Veeqo Label</h2>
-        <div class="danger"><strong>Production hold: do not purchase a Veeqo label.</strong> The last signed-in staff check failed. Leave the rate selected in Ready. An administrator must verify that <strong>Private label storage</strong> on the signed-in production <code>Settings</code> screen says <code>Test label saved and verified. No postage purchased.</code> before lifting the hold. A passing command-line test does not clear it. Do not buy postage to test.</div>
+        <div class="note"><strong>Private label storage:</strong> The signed-in production check passed on December 10. If the storage warning returns, leave the rate selected and ask an administrator to verify that Settings reports <code>Test label saved and verified. No postage purchased.</code> Do not buy postage to test storage.</div>
         <ol class="step-list">
           <li><strong>Use this branch only after selecting a current Veeqo rate on Ready.</strong> Re-read the carrier, service, total, and carton count in that same Ready row.</li>
           <li><strong>Change your mind before purchase, if needed.</strong> Click <code>Get fresh rates / change option</code> in that Ready row to replace the selected quote and compare current choices again. It does not create a label or charge.</li>
-          <li><strong>Only after the hold is lifted, click <code>Purchase selected Veeqo label</code> on Ready.</strong> The button may say plural labels for a multi-carton shipment. Confirm the browser prompt only if the displayed carrier, service, carton count, and amount are correct.</li>
+          <li><strong>When the carton plan and selected rate are current, click <code>Purchase selected Veeqo label</code> on Ready.</strong> The button may say plural labels for a multi-carton shipment. Confirm the browser prompt only if the displayed carrier, service, carton count, and amount are correct.</li>
           <li><strong>If the private storage check fails before purchase, no postage was bought.</strong> Leave the row selected and tell the administrator. Opening <code>Settings</code> shows the same no-charge <strong>Private label storage</strong> test; do not change any settings. This is different from a missing PDF <em>after</em> a purchase: in that case, keep the existing booking and do not buy again.</li>
           <li><strong>Wait for the recorded result.</strong> Do not double-click or refresh while purchase is in progress. The plugin locks the row against duplicate purchase clicks.</li>
           <li><strong>Confirm <code>Veeqo label ready to batch</code> and stored PDFs.</strong> Every physical carton receives its own purchased label. This status appears only after every carton PDF has been stored and is readable. The queue then allows individual download or 2-up batching.</li>
@@ -852,7 +852,7 @@
             </div>
           </div>
         </div>
-        <figcaption class="screen-caption">Use the Ready-row change-option button to review fresh rates without a charge. Do not use the purchase button while the production hold is in effect.</figcaption>
+        <figcaption class="screen-caption">Use the Ready-row change-option button to review fresh rates without a charge. The purchase button is separate and buys real postage.</figcaption>
       </figure>
     </section>
 
@@ -921,6 +921,7 @@
       <div class="legend">
         <div class="legend-item"><strong>Products ordered</strong> Ready and Print Queue show each WooCommerce product line and quantity so the operator can spot a mismatched order before choosing a carrier.</div>
         <div class="legend-item"><strong>Current carton plan</strong> The dashboard uses current confirmed carton rules, including the latest pad, cleaner, and long-box plans. Verify the ordered products and carton count, but never override a weight or reuse an outdated rate. If the physical shipment cannot match the stated plan, stop for administrator review before rate shopping.</div>
+        <div class="legend-item" id="gallons-felt-carton"><strong>Two vinyl gallon refills and one felt protector pack.</strong> With exactly two Vinyl &amp; Laminate Cleaner gallon refills (SKU <code>012</code>) and one Felt Floor Protectors pack (SKU <code>1004</code>), place the flat pack alongside the jugs in <strong>one 13 × 8 × 8 in carton at 17 lb packed</strong>. The carton and packing are included; use 17 lb for both Spee Dee and Veeqo. Do not make a separate parcel for the felt or add packaging weight again. Other quantities and products keep their own rules. If Ready still shows two parcels on a saved rate, use <code>Get fresh rates / change option</code> before selecting or buying.</div>
         <div class="legend-item" id="gallon-quart-carton"><strong>Three gallon refills and one quart only.</strong> For exactly three gallons (SKU <code>012</code>) and one quart (SKU <code>011</code>), with nothing else, use one <strong>12 × 12 × 12 in</strong> carton at <strong>26 lb packed</strong> for both Spee Dee and Veeqo. That is the measured gross weight, including the carton and packing material. Do not add tare. An extra pad, another SKU, or different quantities do not qualify. If the carton plan changed, get fresh rates before selecting a rate, creating a Spee Dee shipment, or purchasing a Veeqo label. For a rate already selected but not purchased, use <code>Get fresh rates / change option</code> in Ready.</div>
         <div class="legend-item"><strong>Folded replacement pads only (SKU 1003)</strong> For one to three loose pads and no other items, use one <strong>7 × 7 × 5 in</strong> carton. Estimated packed weights: <strong>1 pad: 0.50 lb; 2 pads: 0.66 lb; 3 pads: 0.82 lb</strong>. The box, tape, and label allowance is already included once for both Spee Dee and Veeqo; do not add it again. This is the smallest confirmed carton for this calculation. If packing uses a smaller carton, have its actual dimensions and packed weight confirmed before changing the quote. Do not assume four or more fit, split an order automatically, or apply this rule to mixed carts or the separate six-pack product. The measured six- and twelve-pad plans remain in effect. Refresh old rates before selecting or purchasing.</div>
         <div class="legend-item"><strong>Measured pad examples</strong> Four gallon refills with zero or one replacement mop pad resolve as one 12 × 12 × 12 in / 32 lb carton; the pad rides inside at no added rate weight. This exact rule does not cover two or more pads or mixed-product orders, and Veeqo receives the confirmed 32 lb with no unconfirmed tare. One Heavy Duty Micro-Fiber Mop Handle &amp; Pad plus six replacement mop pads resolves as one 4 × 4 × 40 in / 2 lb gross carton. This is an exact measured rule only, not a general mop-and-pad estimate; Veeqo also receives 2 lb with no added tare. Six replacement mop pads plus one Felt Floor Protectors item resolve as one 12 × 6 × 8 in / 2.1 lb carton. Two gallon refills plus six replacement mop pads and one Felt Floor Protectors item resolve as one 14 × 12 × 10 in / 19 lb carton. Two quart cleaners plus six replacement mop pads resolve as one 13 × 8 × 8 in / 6.25 lb carton. For any of these order shapes, refresh a calculation saved before selecting or purchasing a rate.</div>
@@ -932,11 +933,11 @@
         <div class="legend-item"><strong>Tracking already recorded</strong> Review this order before choosing another fulfillment option.</div>
         <div class="legend-item"><strong>Needs Attention</strong> Stop. Preserve the row and resolve the displayed issue before another carrier action.</div>
       </div>
-      <div class="note" style="margin-top:14px;">Expected production settings for v0.1.53: real-label mode is on and Spee Dee creation is enabled. The Veeqo purchase setting is enabled, but it does not override the staff-screen hold. Guarded staging remains dry-run with both creation gates off. Do not change settings to clear the hold.</div>
+      <div class="note" style="margin-top:14px;">Expected production settings for v0.1.58: real-label mode, Spee Dee creation and Veeqo purchase are enabled. Guarded staging remains dry-run with both creation gates off. Do not change a safety setting to bypass a storage warning.</div>
     </section>
 
     <footer>
-      Built for Mr. Floor. Updated December 9, 2026 for the v0.1.53 shipping-label workflow. Sensitive credentials are intentionally omitted.
+      Built for Mr. Floor. Updated December 10, 2026 for the v0.1.58 shipping-label workflow. Sensitive credentials are intentionally omitted.
     </footer>
   </main>
 </body>
