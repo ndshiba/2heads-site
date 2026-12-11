@@ -695,7 +695,8 @@
         <div class="flow-step"><strong>4. Choose One Rate</strong><span>Confirm Products ordered, Ship to, carrier, service, carton count, and total in the same Ready row. Selection is still quote-only.</span></div>
         <div class="flow-step"><strong>5. Purchase And Verify PDFs</strong><span>Create selected Spee Dee shipments from Print Queue. For Veeqo, verify the selected rate and carton in Ready before choosing Purchase. Confirm a readable PDF for each booked carton.</span></div>
         <div class="flow-step"><strong>6. Generate The Batch</strong><span>Select the label-ready row and make the explicit 2-up print batch.</span></div>
-        <div class="flow-step"><strong>7. Resolve Exceptions</strong><span>From Print Queue, use the carrier-specific cancellation action for a created label. Never remove evidence to hide a mistake.</span></div>
+        <div class="flow-step"><strong>7. Check Cartons at Pickup</strong><span><a href="#carrier-handoff">Match each carton to its tracking.</a> Printing a label does not send the Completed email. The new handoff button is staging only.</span></div>
+        <div class="flow-step"><strong>8. Resolve Exceptions</strong><span>From Print Queue, use the carrier-specific cancellation action for a created label. Never remove evidence to hide a mistake.</span></div>
       </div>
       <div class="danger">
         <strong>Charge-risk actions:</strong> <code>Create Spee Dee shipments for selected</code> creates Spee Dee shipments. <code>Purchase selected Veeqo label</code> creates Veeqo carrier shipments and charges. Selecting or refreshing a rate does neither.
@@ -868,7 +869,7 @@
           <li><strong>Print every label page.</strong> The batch includes one page for each physical label, not merely one page per order. Save the generated PDF to <code>/Dropbox/Mr. Floor/Spee Dee Delivery</code>.</li>
         </ol>
         <div class="note">
-          Print actual size on 8.5x11 half-sheet label stock at 100 percent, with duplex off. New batches use <code>mrfloor-shipping-labels-YYYY-MM-DD-01.pdf</code>; the sequence advances automatically. Existing batch filenames remain unchanged.
+          Print actual size on 8.5x11 half-sheet label stock at 100 percent, with duplex off. New batches use <code>mrfloor-shipping-labels-YYYY-MM-DD-01.pdf</code>; the sequence advances automatically. Existing batch filenames remain unchanged. Printing is not pickup: <a href="#carrier-handoff">check each carton before carrier handoff</a>.
         </div>
       </div>
       <figure>
@@ -879,9 +880,33 @@
       </figure>
     </section>
 
+    <section class="card" id="carrier-handoff" aria-labelledby="carrier-handoff-title">
+      <h2 id="carrier-handoff-title">7. Carrier Pickup and the Tracking Email</h2>
+      <p class="warning"><strong>Live store: there is no handoff button.</strong> Keep using the normal Shipping Labels workflow. The separate handoff add-on was tested on staging and is now off. Do not change Settings to enable it, mark an order <code>Completed</code> to trigger an email, or resend a notice.</p>
+      <div class="print-note">
+        <div>
+          <h3>On a live order: check every carton</h3>
+          <ol class="step-list">
+            <li><strong>Match the labels to the order.</strong> Open the stored PDFs in <code>Shipping Labels → Print Queue → Download label</code>. In <code>WooCommerce → Orders</code>, open the same order and check <code>Shipment Tracking</code>. Match the carrier, tracking number and link to each physical carton. For two UPS cartons you should see two distinct UPS numbers and two matching links.</li>
+            <li><strong>Wait until the driver takes the last carton.</strong> Quoting, buying or printing a label, saving tracking, and scheduling pickup do not send the Completed email. If a box is still on the dock, leave the order <code>Processing</code>. After the last carton leaves, follow the usual live fulfillment procedure. There is no extra handoff click on the live store.</li>
+            <li><strong>If anything is missing, stop.</strong> If a label is unreadable, tracking is missing or duplicated, a void is pending, or the carton count differs, tell Nathan the order number and which carton does not match. Do not buy another label, guess a number, or force completion.</li>
+          </ol>
+        </div>
+        <div>
+          <h3>Staging only: how to confirm a test handoff</h3>
+          <p>The two-carton test is closed. If Nathan opens another test, use the staging sign-in link and test order he gives you, not the live login in Step 1. Never use a customer order or buy test postage.</p>
+          <ol class="step-list">
+            <li><strong>Open the assigned order on the handoff page.</strong> Sign in with your own staff account. Under <code>WooCommerce → Carrier handoff trial</code>, find the paid, <code>Processing</code> test order. Compare every carrier and tracking number listed with its carton label. If the page or order is missing, says <em>Not ready</em>, or says email is switched off, stop and tell Nathan.</li>
+            <li><strong>Confirm once, after all cartons are handed over.</strong> Check <q>I confirm physical handoff of every carton listed for this test order.</q> Then click <code>Confirm carrier handoff</code> once. If only one of two cartons has gone, do not check the box.</li>
+            <li><strong>Read the result, not just the first notice.</strong> <q>Staff handoff recorded</q> means your confirmation was saved, not that mail arrived. The staging worker rechecks tracking, marks the order <code>Completed</code>, and sends one message to the private test inbox with one link per carton. Look for <code>Completed</code> and the inbox confirmation with the expected link count. If it stays pending, has no receipt, or says <em>Manual review</em> or <em>No new handoff was accepted</em>, refresh only to read the status and report it to Nathan. Do not click again or resend.</li>
+          </ol>
+        </div>
+      </div>
+    </section>
+
     <section class="card split">
       <div>
-        <h2>7. Fix A Mistake Without Losing Evidence</h2>
+        <h2>8. Fix A Mistake Without Losing Evidence</h2>
         <ol class="step-list">
           <li><strong>Need another option, expired rate, or changed carton plan:</strong> use <code>Get fresh rates / change option</code> on Ready, then select again. Do not purchase a stale quote.</li>
           <li><strong>Quote error:</strong> correct the shipping details or package data first, then use <code>Reset error and get a new quote</code> in the Ready row. It requests fresh rates only and creates no label or carrier charge.</li>
@@ -937,7 +962,7 @@
     </section>
 
     <footer>
-      Built for Mr. Floor. Updated December 10, 2026 for the v0.1.58 shipping-label workflow. Sensitive credentials are intentionally omitted.
+      Built for Mr. Floor. Guide updated December 11, 2026. Shipping Labels v0.1.58; the separate carrier handoff trial is staging only.
     </footer>
   </main>
 </body>
