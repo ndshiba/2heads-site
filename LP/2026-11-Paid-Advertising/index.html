@@ -314,12 +314,6 @@
     .callout.wide { margin: 0 0 14px; }
     .callout.neutral { border-color: var(--line); background: var(--panel); color: var(--ink); }
     .callout.neutral strong { color: var(--ink); }
-    .insight-list { margin: 0; padding: 0; list-style: none; }
-    .insight-list li { position: relative; padding: 13px 0 13px 18px; border-bottom: 1px solid var(--line); }
-    .insight-list li:last-child { border-bottom: 0; }
-    .insight-list li::before { position: absolute; left: 0; top: 20px; width: 6px; height: 6px; border-radius: 50%; background: var(--accent); content: ""; }
-    .insight-list strong { display: block; margin-bottom: 2px; }
-    .insight-list span { color: var(--muted); font-size: 0.88rem; }
 
     .source-tabs { display: flex; flex-wrap: wrap; gap: 6px; margin-bottom: 14px; }
 
@@ -915,48 +909,6 @@
       }).join("");
     }
 
-    /* ---------- insights ---------- */
-    function brandShare(data, from, to) {
-      const months = new Set(rowsBetween(data, from, to).map(row => row.ym));
-      let brand = 0, all = 0;
-      data.campaigns.forEach(campaign => {
-        const revenue = campaign.monthly.filter(item => months.has(item.ym)).reduce((sum, item) => sum + item.revenue, 0);
-        all += revenue;
-        if (/brand/i.test(campaign.campaign)) brand += revenue;
-      });
-      return ratio(brand, all);
-    }
-
-    function insightItems(data) {
-      const p24 = combine(rowsBetween(data, "2024-01", "2024-11"));
-      const p25 = combine(rowsBetween(data, "2025-01", "2025-11"));
-      const p26 = combine(rowsBetween(data, "2026-01", "2026-11"));
-      const s24 = sumSite(rowsBetween(data, "2024-01", "2024-11"));
-      const s25 = sumSite(rowsBetween(data, "2025-01", "2025-11"));
-      const s26 = sumSite(rowsBetween(data, "2026-01", "2026-11"));
-      const roas = [p24, p25, p26].map(p => ratio(p.searchRevenue, p.searchSpend));
-      const amazon = data.meta.amazon || {};
-      const lastAmazon = amazon.last_month_with_spend;
-      const reddit = sumPlatform(data.monthly, "reddit");
-      let amazonItem;
-      if (amazon.verified_live) {
-        const f = amazonFacts(data);
-        const lastLabel = lastAmazon ? labelFromYm(data, lastAmazon) : null;
-        amazonItem = f.top
-          ? `<li><strong>Amazon ad spend was concentrated in early 2024 and is now $0</strong><span>Amazon spent ${fmtMoney(f.y24.spend)} in 2024, ${fmtPct(f.topShare, 0)} of it on one ${esc(f.topProduct)} campaign (${esc(f.top.name)}) that last delivered ${esc(f.topEnd || "in early 2024")}. Spend after April 2024 totals ${fmtMoney(amazon.spend_after_2024_04_total)}${lastLabel ? `, the last in ${esc(lastLabel)}` : ""}, and 2025 and 2026 are $0. Amazon-attributed sales are Amazon-reported and sit outside GA4 last click.</span></li>`
-          : `<li><strong>No Amazon ad spend in the period</strong><span>The Amazon Ads console records no ad spend from January 2024 through November 2026.</span></li>`;
-      } else {
-        amazonItem = `<li><strong>Amazon ads history is unverified</strong><span>The Amazon Ads history could not be verified in this snapshot. Amazon-attributed sales are Amazon-reported and sit outside GA4 last click.</span></li>`;
-      }
-      return [
-        `<li><strong>Search spend rose while last-click revenue fell</strong><span>Google plus Microsoft spend for January–November went from ${fmtMoney(p24.searchSpend)} in 2024 to ${fmtMoney(p25.searchSpend)} in 2025 to ${fmtMoney(p26.searchSpend)} in 2026 (${fmtChange(change(p26.searchSpend, p25.searchSpend))} versus 2025). GA4 last-click revenue over the same windows went from ${fmtMoney(p24.searchRevenue)} to ${fmtMoney(p25.searchRevenue)} to ${fmtMoney(p26.searchRevenue)}, a last-click ROAS of ${fmtX(roas[0])}, ${fmtX(roas[1])}, then ${fmtX(roas[2])}.</span></li>`,
-        `<li><strong>Brand campaigns carry the recorded revenue</strong><span>Campaigns named Lloyd Pans Brand produced ${fmtPct(brandShare(data, "2024-01", "2024-11"), 0)} of Google and Microsoft GA4 last-click revenue in January–November 2024, ${fmtPct(brandShare(data, "2025-01", "2025-11"), 0)} in 2025, and ${fmtPct(brandShare(data, "2026-01", "2026-11"), 0)} in 2026.</span></li>`,
-        `<li><strong>GA4 is recording a smaller share of sales</strong><span>GA4 held ${fmtPct(ratio(s24.ga4Orders, s24.magentoOrders), 0)} of Magento orders in January–November 2024, ${fmtPct(ratio(s25.ga4Orders, s25.magentoOrders), 0)} in 2025, and ${fmtPct(ratio(s26.ga4Orders, s26.magentoOrders), 0)} in 2026. Last-click numbers on this page are a floor, and the floor has been sinking.</span></li>`,
-        amazonItem,
-        `<li><strong>Reddit was a short test with no recorded sales</strong><span>${fmtMoneyPrecise(reddit.spend)} of verified Reddit spend (April–August 2026) produced ${fmtNumber(reddit.sessions)} tagged GA4 sessions, ${fmtNumber(reddit.orders)} last-click orders, and ${fmtMoney(reddit.revenue)} of revenue.</span></li>`
-      ].join("");
-    }
-
     const AD_PRODUCT = { SB: "Sponsored Brands", SP: "Sponsored Products", SD: "Sponsored Display" };
 
     function amazonFacts(data) {
@@ -1063,7 +1015,7 @@
             <span class="control-label">Year</span>
             <div class="range-options">${rangeButtons}</div>
           </div>
-          <fieldset class="channel-set"><legend class="control-label">Ad spend channels</legend><div class="range-options">${data.platforms.map(p=>`<label><input type="checkbox" data-channel="${esc(p.id)}" ${on(p.id)?"checked":""}>${esc(p.label)}</label>`).join("")}<button type="button" class="range-button" id="all-channels">Reset channels: all</button></div></fieldset><p class="control-hint">Year and channels filter scorecards, monthly paid trends and channel details. Year-over-year compares selected channels each January–November. Site capture, the published attribution benchmark and editorial findings stay in their labeled reference periods.</p>
+          <fieldset class="channel-set"><legend class="control-label">Ad spend channels</legend><div class="range-options">${data.platforms.map(p=>`<label><input type="checkbox" data-channel="${esc(p.id)}" ${on(p.id)?"checked":""}>${esc(p.label)}</label>`).join("")}<button type="button" class="range-button" id="all-channels">Reset channels: all</button></div></fieldset><p class="control-hint">Year and channels filter scorecards, monthly paid trends and channel details. Year-over-year compares selected channels each January–November. Site capture and the published attribution benchmark stay in their labeled reference periods.</p>
         </section>
 
         <section class="section" aria-labelledby="scorecard-heading">
@@ -1157,16 +1109,12 @@
           </table></div>
         </section>
 
-        <section class="section split-grid" aria-labelledby="readout-heading">
-          <div>
-            <div class="section-head"><div><p class="eyebrow">Editorial findings · all channels, unfiltered</p><h2 id="readout-heading">January–November comparison</h2></div></div>
-            <ul class="insight-list">${insightItems(data)}</ul>
-          </div>
+        <div class="section">
           <aside class="callout neutral">
             <h3>Not covered here</h3>
             <p>Meta paid social (Instagram and Facebook) and named publisher placements such as Pizza Today are outside this dashboard's four platforms. They are covered in the <a href="/LP/2026-11-Pizza-Today/">Pizza Today Media Attribution Dashboard</a>.</p>
           </aside>
-        </section>
+        </div>
 
         <section class="section" aria-labelledby="method-heading">
           <details>
