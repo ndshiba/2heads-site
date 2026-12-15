@@ -156,6 +156,7 @@
     .pill.ok { color: var(--green); background: var(--green-bg); border-color: rgba(31, 106, 76, 0.24); }
     .pill.warn { color: var(--warn); background: var(--warn-bg); border-color: rgba(128, 89, 0, 0.26); }
 
+    [hidden]{display:none!important} .channel-set{min-width:0;border:0;padding:0;margin:0} .channel-set label{display:inline-flex;align-items:center;gap:.25em;padding:.4em;cursor:pointer} .channel-set :focus-visible{outline:3px solid #2166a7;outline-offset:2px}
     .controls {
       display: flex;
       align-items: end;
@@ -380,13 +381,15 @@
     </div>
   </header>
 
-  <main>
+  <main><span role="status" id="filter-status" style="position:absolute;clip-path:inset(50%);width:1px;height:1px;overflow:hidden"></span>
     <a class="breadcrumb" href="/LP/" aria-label="Back to LloydPans reports"><span aria-hidden="true">←</span>Back to LloydPans reports</a>
-    <div id="app" class="loading" aria-live="polite">Loading paid advertising snapshot…</div>
+    <div id="app" class="loading" >Loading paid advertising snapshot…</div>
     <footer>Shiba &amp; Associates / 2.0heads · LloydPans paid advertising dashboard · source snapshot kept separate from the presentation layer.</footer>
   </main>
 
   <script>
+    const selected = new Set(), on = id => selected.has(id), webIds = () => [...selected].filter(id=>id!=="amazon");
+    const empty="Select a channel to see results.", noWeb="No web channel selected. Amazon marketplace sales are reported separately.";
     const state = { range: "all", campaignPlatform: "google" };
 
     const esc = (value) => String(value ?? "").replace(/[&<>'"]/g, character => ({
@@ -442,11 +445,12 @@
       return total;
     }
 
-    function combine(rows) {
-      const g = sumPlatform(rows, "google");
-      const m = sumPlatform(rows, "microsoft");
-      const a = sumPlatform(rows, "amazon");
-      const r = sumPlatform(rows, "reddit");
+    function combine(rows, filtered=false) {
+      const sum = (rows,id) => sumPlatform(filtered && !on(id) ? [] : rows,id);
+      const g = sum(rows, "google");
+      const m = sum(rows, "microsoft");
+      const a = sum(rows, "amazon");
+      const r = sum(rows, "reddit");
       return {
         g, m, a, r,
         spend: g.spend + m.spend + a.spend + r.spend,
@@ -484,15 +488,31 @@
         <div class="cohort-value">${value}</div>
         <div class="cohort-sub">${sub}</div>
         <div class="cohort-stats">${stats.map(([name, text]) => statMarkup(name, text)).join("")}</div>
-        <div class="share-bar" aria-label="Share of total paid spend"><span style="width:${Math.max(0, Math.min(100, Math.round(share * 100)))}%"></span></div>
+        <div class="share-bar" aria-label="Share of selected spend"><span style="width:${Math.max(0, Math.min(100, Math.round(share * 100)))}%"></span></div>
       </article>`;
     }
 
+    // Apply the existing monthly capture model to selected web revenue only.
+    function modeledWeb(rows) {
+      const c = combine(rows,true);
+      if (!webIds().length || !c.webSpend) return [null,null,null];
+      let allocation = 0;
+      for (const row of rows) {
+        const site = row.site;
+        if (!(site.ga4_revenue > 0) || !isNum(site.magento_revenue)) return [null,null,null];
+        const paid = webIds().reduce((n,id)=>n+row.platforms[id].revenue,0);
+        allocation += (site.magento_revenue - site.ga4_revenue) * paid / site.ga4_revenue;
+      }
+      return [1,0.5,1.5].map(weight=>ratio(c.webRevenue+weight*allocation,c.webSpend));
+    }
     function scorecard(data, rows) {
-      const c = combine(rows);
+      if (!selected.size) return empty;
+      const c = combine(rows,true);
       const total = c.spend || 1;
+      const [mid,low,high] = modeledWeb(rows);
       const cards = [];
       [["google", c.g], ["microsoft", c.m]].forEach(([id, t]) => {
+        if (!on(id)) return;
         const meta = platformMeta(data, id);
         cards.push(cardMarkup({
           label: meta.label, color: meta.color, value: fmtMoney(t.spend), sub: "ad spend",
@@ -506,39 +526,41 @@
         }));
       });
       const amazonMeta = platformMeta(data, "amazon");
-      const lastAmazon = data.meta.amazon && data.meta.amazon.last_month_with_spend;
-      cards.push(cardMarkup({
+      if(on("amazon")) cards.push(cardMarkup({
         label: amazonMeta.label, color: amazonMeta.color, value: c.a.spend_unknown_months ? "—" : fmtMoney(c.a.spend),
         sub: c.a.spend_unknown_months ? "spend not captured for the selection" : "ad spend",
         stats: [
           ["Amazon-attributed sales", c.a.spend_unknown_months ? "—" : fmtMoney(c.a.sales)],
           ["Amazon-reported ROAS", fmtX(ratio(c.a.sales, c.a.spend))],
           ["Months with spend", c.a.spend_unknown_months ? "—" : fmtNumber(c.a.spend_months)],
-          ["Last month with spend", esc(c.a.last_spend_month || (lastAmazon ? labelFromYm(data, lastAmazon) : "—"))]
+          ["Last month with spend", esc(c.a.last_spend_month || "—")]
         ],
         share: c.a.spend / total
       }));
       const redditMeta = platformMeta(data, "reddit");
-      cards.push(cardMarkup({
+      if(on("reddit")) cards.push(cardMarkup({
         label: redditMeta.label, color: redditMeta.color, value: fmtMoney(c.r.spend),
         sub: c.r.spend_unknown_months ? `verified spend · ${c.r.spend_unknown_months} test ${c.r.spend_unknown_months === 1 ? "month" : "months"} not captured` : "ad spend",
         stats: [
           ["Last-click revenue", fmtMoney(c.r.revenue)],
           ["Last-click orders", fmtNumber(c.r.orders)],
-          ["Ad clicks", c.r.clicks ? fmtNumber(c.r.clicks) : "—"],
+          ["Ad clicks", rows.some(r=>isNum(r.platforms.reddit.clicks)) && !rows.some(r=>r.platforms.reddit.spend>0 && !isNum(r.platforms.reddit.clicks)) ? fmtNumber(c.r.clicks) : "—"],
           ["Tagged GA4 sessions", fmtNumber(c.r.sessions)]
         ],
         share: c.r.spend / total
       }));
       cards.push(cardMarkup({
-        label: "All paid platforms", color: "#1a1a1a", value: fmtMoney(c.spend), sub: "ad spend, all four platforms",
+        label: "Selected channels", color: "#1a1a1a", value: fmtMoneyPrecise(c.spend), sub: "total ad spend · selected channels",
         stats: [
-          ["Last-click revenue", fmtMoney(c.webRevenue)],
-          ["Last-click ROAS (ex-Amazon)", fmtX(ratio(c.webRevenue, c.webSpend))],
-          ["Last-click orders", fmtNumber(c.webOrders)],
-          ["Amazon-attributed sales", fmtMoney(c.amazonSales)]
+          ["Selected web spend", webIds().length ? fmtMoneyPrecise(c.webSpend) : "—"],
+          ["Selected web revenue", webIds().length ? fmtMoneyPrecise(c.webRevenue) : "—"],
+          ["Selected web ROAS · measured", fmtX(ratio(c.webRevenue, c.webSpend))],
+          ["Selected web ROAS · adjusted estimate", fmtX(mid)],
+          ["Adjusted web ROAS · low–high", isNum(low) ? fmtX(low) + "–" + fmtX(high) : "—"],
+          ["Selected web orders", webIds().length ? fmtNumber(c.webOrders) : "—"],
+          ["Amazon-attributed sales", on("amazon") ? fmtMoneyPrecise(c.amazonSales) : "—"]
         ],
-        share: 1
+        share: c.spend > 0 ? 1 : 0
       }));
       return cards.join("");
     }
@@ -673,7 +695,8 @@
     }
 
     function spendChart(data, rows) {
-      const series = data.platforms.map(p => ({ id: p.id, label: p.label, color: p.color }));
+      if (!selected.size) return empty;
+      const series = data.platforms.filter(p=>on(p.id)).map(p => ({ id: p.id, label: p.label, color: p.color }));
       const width = chartWidth("half");
       return `<div class="chart-panel">
         <div class="chart-topline"><span class="chart-title">Monthly ad spend by platform</span><span class="chart-context">${esc(rangeLabel(rows))}</span></div>
@@ -691,38 +714,31 @@
     }
 
     function revenueChart(data, rows) {
-      const series = ["google", "microsoft", "reddit"].map(id => ({ id, label: platformMeta(data, id).label, color: platformMeta(data, id).color }));
+      if (!webIds().length) return selected.size ? noWeb : "";
+      const series = webIds().map(id => ({ id, label: platformMeta(data, id).label, color: platformMeta(data, id).color }));
       const width = chartWidth("half");
-      const spendOf = row => ["google", "microsoft", "amazon", "reddit"].reduce((sum, id) => sum + (row.platforms[id] && isNum(row.platforms[id].spend) ? row.platforms[id].spend : 0), 0);
+      const spendOf = row => webIds().reduce((sum, id) => sum + (row.platforms[id] && isNum(row.platforms[id].spend) ? row.platforms[id].spend : 0), 0);
       return `<div class="chart-panel">
-        <div class="chart-topline"><span class="chart-title">GA4 last-click revenue vs total ad spend</span><span class="chart-context">${esc(rangeLabel(rows))}</span></div>
+        <div class="chart-topline"><span class="chart-title">GA4 last-click revenue vs selected web spend</span><span class="chart-context">${esc(rangeLabel(rows))}</span></div>
         ${stackedBarsSvg({
           rows, series, width, lineOf: spendOf,
           valueOf: (row, id) => Number(row.platforms[id] ? row.platforms[id].revenue : 0),
-          ariaLabel: "GA4 last-click revenue by platform as stacked bars with total ad spend as a dashed line",
+          ariaLabel: "GA4 last-click revenue by platform as stacked bars with selected web spend as a dashed line",
           tooltipLines: row => `${row.month}\n` + series.map(item => `${item.label}: ${fmtMoney(row.platforms[item.id].revenue)}`).join("\n") +
-            `\nLast-click total: ${fmtMoney(series.reduce((sum, item) => sum + row.platforms[item.id].revenue, 0))}\nTotal ad spend: ${fmtMoney(spendOf(row))}`
+            `\nLast-click total: ${fmtMoney(series.reduce((sum, item) => sum + row.platforms[item.id].revenue, 0))}\nSelected web spend: ${fmtMoney(spendOf(row))}`
         })}
-        ${legendMarkup([...series.map(item => ({ label: item.label, color: item.color, kind: "square" })), { label: "Total ad spend (all platforms)", color: "#1a1a1a", kind: "dash" }])}
+        ${legendMarkup([...series.map(item => ({ label: item.label, color: item.color, kind: "square" })), { label: "Selected web spend", color: "#1a1a1a", kind: "dash" }])}
       </div>`;
     }
 
     function roasChart(data, rows) {
-      const g = rows.map(row => ratio(row.platforms.google.revenue, row.platforms.google.spend));
-      const m = rows.map(row => ratio(row.platforms.microsoft.revenue, row.platforms.microsoft.spend));
-      const web = rows.map(row => {
-        const spend = ["google", "microsoft", "reddit"].reduce((sum, id) => sum + (isNum(row.platforms[id].spend) ? row.platforms[id].spend : 0), 0);
-        const revenue = ["google", "microsoft", "reddit"].reduce((sum, id) => sum + row.platforms[id].revenue, 0);
-        return ratio(revenue, spend);
-      });
-      const lines = [
-        { label: "Google Ads", color: platformMeta(data, "google").color, values: g, thin: true },
-        { label: "Microsoft Advertising", color: platformMeta(data, "microsoft").color, values: m, thin: true },
-        { label: "All web paid (Google + Microsoft + Reddit)", color: "#1a1a1a", values: web }
-      ];
+      const ids = webIds();
+      if (!ids.length) return "";
+      const lines = ids.map(id=>({...platformMeta(data,id),values:rows.map(r=>ratio(r.platforms[id].revenue,r.platforms[id].spend)),thin:true}));
+      if(ids.length>1) lines.push({label:"Selected web channels",color:"#1a1a1a",values:rows.map(r=>{const c=combine([r],true);return ratio(c.webRevenue,c.webSpend)})});
       return `<div class="chart-panel">
         <div class="chart-topline"><span class="chart-title">Last-click ROAS by month</span><span class="chart-context">GA4 revenue ÷ ad spend · ${esc(rangeLabel(rows))}</span></div>
-        ${linesSvg({ rows, lines, width: chartWidth("full"), yFormat: value => `${value.toFixed(value < 10 ? 1 : 0)}x`, ariaLabel: "Last-click return on ad spend by month for Google Ads, Microsoft Advertising and all web paid" })}
+        ${linesSvg({ rows, lines, width: chartWidth("full"), yFormat: value => `${value.toFixed(value < 10 ? 1 : 0)}x`, ariaLabel: "Last-click return on ad spend by month for selected web channels" })}
         ${legendMarkup(lines.map(item => ({ label: item.label, color: item.color })))}
       </div>`;
     }
@@ -744,7 +760,8 @@
     /* ---------- tables ---------- */
     function yoyRows(data) {
       const years = ["2024", "2025", "2026"];
-      const periods = years.map(year => combine(rowsBetween(data, `${year}-01`, `${year}-11`)));
+      if (!selected.size) return `<tr><td colspan="12">${empty}</td></tr>`;
+      const periods = years.map(year => combine(rowsBetween(data, `${year}-01`, `${year}-11`),true));
       const line = (id, label, color, pick, note) => {
         const spends = periods.map(p => pick(p).spend);
         const revs = periods.map(p => pick(p).revenue);
@@ -784,12 +801,12 @@
       </tr>`;
       const totalSpends = periods.map(p => p.spend);
       return [
-        line("google", "Google Ads", platformMeta(data, "google").color, p => p.g),
-        line("microsoft", "Microsoft Advertising", platformMeta(data, "microsoft").color, p => p.m),
-        line("reddit", "Reddit Ads", platformMeta(data, "reddit").color, p => p.r, "April–August 2026 test"),
-        searchLine("Web paid, GA4 last click", p => ({ spend: p.webSpend, revenue: p.webRevenue }), "subtotal"),
-        amazonLine,
-        `<tr class="total"><td>All paid spend</td>${totalSpends.map((v, i) => `<td class="${i === 0 ? "group-start" : ""}">${fmtMoney(v)}</td>`).join("")}<td class="muted-cell">${fmtChange(change(totalSpends[2], totalSpends[1]))}</td><td class="group-start muted-cell" colspan="3">—</td><td class="muted-cell">—</td><td class="group-start muted-cell" colspan="3">—</td></tr>`
+        !on("google") ? "" : line("google", "Google Ads", platformMeta(data, "google").color, p => p.g),
+        !on("microsoft") ? "" : line("microsoft", "Microsoft Advertising", platformMeta(data, "microsoft").color, p => p.m),
+        !on("reddit") ? "" : line("reddit", "Reddit Ads", platformMeta(data, "reddit").color, p => p.r, "April–August 2026 test"),
+        !webIds().length ? "" : searchLine("Selected web paid, GA4 last click", p => ({ spend: p.webSpend, revenue: p.webRevenue }), "subtotal"),
+        on("amazon") ? amazonLine : "",
+        `<tr class="total"><td>Selected paid spend</td>${totalSpends.map((v, i) => `<td class="${i === 0 ? "group-start" : ""}">${fmtMoney(v)}</td>`).join("")}<td class="muted-cell">${fmtChange(change(totalSpends[2], totalSpends[1]))}</td><td class="group-start muted-cell" colspan="3">—</td><td class="muted-cell">—</td><td class="group-start muted-cell" colspan="3">—</td></tr>`
       ].join("");
     }
 
@@ -1009,7 +1026,9 @@
       const amazon = data.meta.amazon || {};
       const rangeButtons = [["all", "All 35 months"], ["2024", "2024"], ["2025", "2025"], ["2026", "2026 YTD (Jan–Nov)"]]
         .map(([id, label]) => `<button class="range-button" type="button" data-range="${id}" aria-pressed="${String(state.range === id)}">${label}</button>`).join("");
-      const campaignTabs = ["google", "microsoft"].map(id => `<button class="source-tab" type="button" data-campaign-platform="${id}" aria-pressed="${String(state.campaignPlatform === id)}">${esc(platformMeta(data, id).label)}</button>`).join("");
+      const searchIds=["google","microsoft"].filter(on);
+      if(!searchIds.includes(state.campaignPlatform)) state.campaignPlatform=searchIds[0];
+      const campaignTabs = searchIds.map(id => `<button class="source-tab" type="button" data-campaign-platform="${id}" aria-pressed="${String(state.campaignPlatform === id)}">${esc(platformMeta(data, id).label)}</button>`).join("");
       const generated = new Date(data.meta.generated_at).toLocaleString(undefined, { dateStyle: "medium", timeStyle: "short" });
       const redditVerified = sumPlatform(data.monthly, "reddit");
       const amazonPill = amazon.verified_live
@@ -1044,13 +1063,13 @@
             <span class="control-label">Year</span>
             <div class="range-options">${rangeButtons}</div>
           </div>
-          <p class="control-hint">The year selector drives the scorecards, charts, campaign detail, Amazon, and Reddit sections. The year-over-year and GA4 capture tables always show their fixed periods.</p>
+          <fieldset class="channel-set"><legend class="control-label">Ad spend channels</legend><div class="range-options">${data.platforms.map(p=>`<label><input type="checkbox" data-channel="${esc(p.id)}" ${on(p.id)?"checked":""}>${esc(p.label)}</label>`).join("")}<button type="button" class="range-button" id="all-channels">Reset channels: all</button></div></fieldset><p class="control-hint">Year and channels filter scorecards, monthly paid trends and channel details. Year-over-year compares selected channels each January–November. Site capture, the published attribution benchmark and editorial findings stay in their labeled reference periods.</p>
         </section>
 
         <section class="section" aria-labelledby="scorecard-heading">
           <div class="section-head">
             <div><p class="eyebrow">Platform scorecard</p><h2 id="scorecard-heading">Spend and last-click return by platform</h2></div>
-            <p class="section-note">Last-click ROAS is GA4 purchase revenue divided by ad spend, not profit. Amazon figures are Amazon-reported and excluded from the GA4 totals. The bar under each card is its share of all paid spend.</p>
+            <p class="section-note">Last-click ROAS is GA4 purchase revenue divided by ad spend, not profit. Amazon figures are Amazon-reported and excluded from the GA4 totals. Bars show share of selected spend. A dash means unavailable, not applicable or undefined (for example, zero spend); a measured zero is shown as zero.</p>
           </div>
           <div class="cohort-grid">${scorecard(data, rows)}</div>
         </section>
@@ -1058,7 +1077,7 @@
         <section class="section" aria-labelledby="trend-heading">
           <div class="section-head">
             <div><p class="eyebrow">Monthly trend</p><h2 id="trend-heading">Spend, revenue, and return over time</h2></div>
-            <p class="section-note">The dashed line on the revenue chart is total ad spend on the same dollar axis, so the gap between bars and line is the last-click return.</p>
+            <p class="section-note">Revenue bars and the dashed spend line cover only selected web channels. Monthly web ROAS divides their combined GA4 revenue by their combined spend; a gap means no defined ratio.</p>
           </div>
           <div class="chart-grid">${spendChart(data, rows)}${revenueChart(data, rows)}</div>
           <div style="margin-top:20px">${roasChart(data, rows)}</div>
@@ -1076,14 +1095,14 @@
             </thead>
             <tbody>${yoyRows(data)}</tbody>
           </table></div>
-          <p class="footnote">Full-year reference: total paid spend was ${fmtMoney(combine(rowsBetween(data, "2024-01", "2024-12")).spend)} in 2024 and ${fmtMoney(combine(rowsBetween(data, "2025-01", "2025-12")).spend)} in 2025. Amazon revenue is Amazon-attributed sales (platform reported), so it is not part of the web-paid subtotal.</p>
+          <p class="footnote">Full-year reference (all channels, unfiltered): total paid spend was ${fmtMoney(combine(rowsBetween(data, "2024-01", "2024-12")).spend)} in 2024 and ${fmtMoney(combine(rowsBetween(data, "2025-01", "2025-12")).spend)} in 2025. Amazon revenue is Amazon-attributed sales (platform reported), so it is not part of the web-paid subtotal.</p>
         </section>
 
-        <section class="section" aria-labelledby="adjusted-heading"><div class="section-head"><div><p class="eyebrow">Attribution estimate · January–November only</p><h2 id="adjusted-heading">Adjusted paid revenue and web ROAS</h2></div></div><p>In 2026, estimated web ROAS is 4.09× versus 3.17× measured. That is 28.7% above measured ROAS, but 38.4% below the 2025 estimate of 6.63×. These fixed-period estimates do not change with dashboard filters.</p><div class="table-wrap"><table><thead><tr><th scope="col">January–November</th><th scope="col">2024</th><th scope="col">2025</th><th scope="col">2026</th></tr></thead><tbody><tr><th scope="row">Known web ad spend</th><td>$43,612.11</td><td>$45,425.73</td><td>$63,276.38</td></tr><tr><th scope="row">All known ad spend including Amazon</th><td>$47,015.04</td><td>$45,425.73</td><td>$63,276.38</td></tr><tr><th scope="row">GA4 orders / Magento orders</th><td>2,839 / 3,267</td><td>3,105 / 3,662</td><td>2,527 / 3,683</td></tr><tr><th scope="row">Net missed orders</th><td>428</td><td>557</td><td>1,156</td></tr><tr><th scope="row">Net untracked storefront revenue</th><td>$82,674.72</td><td>$99,350.79</td><td>$211,274.11</td></tr><tr><th scope="row">GA4 capture: orders / revenue</th><td>86.9% / 90.7%</td><td>84.8% / 89.8%</td><td>68.6% / 77.5%</td></tr><tr><th scope="row">Raw paid revenue</th><td>$266,960.50</td><td>$270,311.90</td><td>$200,779.00</td></tr><tr><th scope="row">Adjusted paid revenue</th><td>$294,252.92</td><td>$301,056.95</td><td>$258,492.07</td></tr><tr><th scope="row">Adjusted paid revenue: low–high</th><td>$280,606.71–$307,899.13</td><td>$285,684.42–$316,429.47</td><td>$229,635.53–$287,348.60</td></tr><tr><th scope="row">Raw web paid ROAS</th><td>6.12×</td><td>5.95×</td><td>3.17×</td></tr><tr><th scope="row">Adjusted web paid ROAS</th><td>6.75×</td><td>6.63×</td><td>4.09×</td></tr><tr><th scope="row">Adjusted web ROAS: low–high</th><td>6.43×–7.06×</td><td>6.29×–6.97×</td><td>3.63×–4.54×</td></tr><tr><th scope="row">Google ROAS: raw / adjusted</th><td>5.84× / 6.44×</td><td>5.86× / 6.52×</td><td>2.98× / 3.83×</td></tr><tr><th scope="row">Microsoft ROAS: raw / adjusted</th><td>7.79× / 8.56×</td><td>6.51× / 7.27×</td><td>6.10× / 7.91×</td></tr></tbody></table></div><p>For each month, allocate the Magento minus GA4 gross site revenue gap to each channel in proportion to its share of GA4 site revenue. Add allocated dollars to tracked channel revenue, sum across months, then divide by known web spend. Use unique GA4 transaction IDs vs Magento orders for the count gap, actual dollars rather than assumed basket size for the revenue gap. Low/high scenarios allocate half or 1.5 times the observed paid share of missing dollars, not half or 1.5 times total sales. These are not statistical bounds; zero paid attribution leaves raw ROAS unchanged.</p><p>High confidence in the measured gap, moderate that GA4 understates paid sales, low-to-moderate in the precise allocation and lower by platform. November 2026: 89 of 119 Apple Pay orders missed; about $17,693 of the $32,828.62 site gap. Payment method does not identify source. Direct, repeat or organic wallet buyers and differences in gross revenue measurement can make this overstate paid sales. Last click is not incremental ad lift or profit. No Amazon marketplace sales/spend in web ROAS. Reddit receives zero modeled revenue because it has zero tracked revenue. Verified April and May Reddit costs are included in web spend.</p></section>
+        <section class="section" aria-labelledby="adjusted-heading"><div class="section-head"><div><p class="eyebrow">Attribution estimate · January–November only</p><h2 id="adjusted-heading">Adjusted paid revenue and web ROAS</h2></div></div><p>In 2026, estimated web ROAS is 4.09× versus 3.17× measured. That is 28.7% above measured ROAS, but 38.4% below the 2025 estimate of 6.63×. The scorecard applies this same monthly model to selected web channels. This published all-web benchmark stays fixed for comparison; it is not a result for the selected channels.</p><div class="table-wrap"><table><thead><tr><th scope="col">January–November</th><th scope="col">2024</th><th scope="col">2025</th><th scope="col">2026</th></tr></thead><tbody><tr><th scope="row">Known web ad spend</th><td>$43,612.11</td><td>$45,425.73</td><td>$63,276.38</td></tr><tr><th scope="row">All known ad spend including Amazon</th><td>$47,015.04</td><td>$45,425.73</td><td>$63,276.38</td></tr><tr><th scope="row">GA4 orders / Magento orders</th><td>2,839 / 3,267</td><td>3,105 / 3,662</td><td>2,527 / 3,683</td></tr><tr><th scope="row">Net missed orders</th><td>428</td><td>557</td><td>1,156</td></tr><tr><th scope="row">Net untracked storefront revenue</th><td>$82,674.72</td><td>$99,350.79</td><td>$211,274.11</td></tr><tr><th scope="row">GA4 capture: orders / revenue</th><td>86.9% / 90.7%</td><td>84.8% / 89.8%</td><td>68.6% / 77.5%</td></tr><tr><th scope="row">Raw paid revenue</th><td>$266,960.50</td><td>$270,311.90</td><td>$200,779.00</td></tr><tr><th scope="row">Adjusted paid revenue</th><td>$294,252.92</td><td>$301,056.95</td><td>$258,492.07</td></tr><tr><th scope="row">Adjusted paid revenue: low–high</th><td>$280,606.71–$307,899.13</td><td>$285,684.42–$316,429.47</td><td>$229,635.53–$287,348.60</td></tr><tr><th scope="row">Raw web paid ROAS</th><td>6.12×</td><td>5.95×</td><td>3.17×</td></tr><tr><th scope="row">Adjusted web paid ROAS</th><td>6.75×</td><td>6.63×</td><td>4.09×</td></tr><tr><th scope="row">Adjusted web ROAS: low–high</th><td>6.43×–7.06×</td><td>6.29×–6.97×</td><td>3.63×–4.54×</td></tr><tr><th scope="row">Google ROAS: raw / adjusted</th><td>5.84× / 6.44×</td><td>5.86× / 6.52×</td><td>2.98× / 3.83×</td></tr><tr><th scope="row">Microsoft ROAS: raw / adjusted</th><td>7.79× / 8.56×</td><td>6.51× / 7.27×</td><td>6.10× / 7.91×</td></tr></tbody></table></div><p>For each month, allocate the Magento minus GA4 gross site revenue gap to each channel in proportion to its share of GA4 site revenue. Add allocated dollars to tracked channel revenue, sum across months, then divide by known web spend. Use unique GA4 transaction IDs vs Magento orders for the count gap, actual dollars rather than assumed basket size for the revenue gap. Low/high scenarios allocate half or 1.5 times the observed paid share of missing dollars, not half or 1.5 times total sales. These are not statistical bounds; zero paid attribution leaves raw ROAS unchanged.</p><p>High confidence in the measured gap, moderate that GA4 understates paid sales, low-to-moderate in the precise allocation and lower by platform. November 2026: 89 of 119 Apple Pay orders missed; about $17,693 of the $32,828.62 site gap. Payment method does not identify source. Direct, repeat or organic wallet buyers and differences in gross revenue measurement can make this overstate paid sales. Last click is not incremental ad lift or profit. No Amazon marketplace sales/spend in web ROAS. Reddit receives zero modeled revenue because it has zero tracked revenue. Verified April and May Reddit costs are included in web spend.</p></section>
 <section class="section" aria-labelledby="capture-heading">
           <div class="section-head">
-            <div><p class="eyebrow">Measurement caveat</p><h2 id="capture-heading">GA4 is missing a growing share of sales</h2></div>
-            <p class="section-note">Every last-click figure above comes from GA4. This section compares GA4 with Magento, the order system of record, for all sales, not just paid.</p>
+            <div><p class="eyebrow">Sitewide reference · not channel-filtered</p><h2 id="capture-heading">GA4 is missing a growing share of sales</h2></div>
+            <p class="section-note">Every last-click figure above comes from GA4. This section compares GA4 with Magento, the order system of record, for all sales, not just paid. Magento totals have no comparable channel breakdown.</p>
           </div>
           <aside class="callout wide">
             <h3>Treat last-click revenue as a floor.</h3>
@@ -1098,7 +1117,7 @@
           <p class="footnote">GA4 orders are unique GA4 transaction IDs; GA4 purchase events alone overcount because they can fire more than once per order. Order counts for Oct and Nov 2026 were matched order by order in the monthly reports (195 of 301 and 315 of 465); earlier months compare counts only.</p>
         </section>
 
-        <section class="section" aria-labelledby="campaign-heading">
+        <section class="section" ${searchIds.length ? "" : "hidden"} aria-labelledby="campaign-heading">
           <div class="section-head">
             <div><p class="eyebrow">Campaign detail</p><h2 id="campaign-heading">Spend and last click by campaign</h2></div>
             <p class="section-note">Follows ${esc(rangeText)}. Campaigns are matched by name between the ad platform and GA4; tags GA4 cannot match are grouped on their own line.</p>
@@ -1106,11 +1125,11 @@
           <div class="source-tabs" aria-label="Choose platform for campaign detail">${campaignTabs}</div>
           <div class="table-wrap"><table>
             <thead><tr><th>Campaign</th><th>Spend</th><th>Clicks</th><th>CPC</th><th>Last-click orders</th><th>Last-click revenue</th><th>Last-click ROAS</th><th>Share of spend</th></tr></thead>
-            <tbody>${campaignRows(data, rows)}</tbody>
+            <tbody>${searchIds.length ? campaignRows(data, rows) : ""}</tbody>
           </table></div>
         </section>
 
-        <section class="section split-grid" aria-labelledby="amazon-heading">
+        <section class="section split-grid" ${on("amazon") ? "" : "hidden"} aria-labelledby="amazon-heading">
           <div>
             <div class="section-head"><div><p class="eyebrow">Amazon Ads</p><h2 id="amazon-heading">Amazon spend and attributed sales</h2></div></div>
             <div class="table-wrap"><table>
@@ -1122,7 +1141,7 @@
           <aside class="callout neutral">${amazonCallout(data)}</aside>
         </section>
 
-        <section class="section" aria-labelledby="reddit-heading">
+        <section class="section" ${on("reddit") ? "" : "hidden"} aria-labelledby="reddit-heading">
           <div class="section-head">
             <div><p class="eyebrow">Reddit Ads</p><h2 id="reddit-heading">Reddit test, April–August 2026</h2></div>
             <p class="section-note">Follows ${esc(rangeText)}. Spend and clicks are Reddit-reported; sessions, carts, checkouts, and orders are GA4.</p>
@@ -1140,7 +1159,7 @@
 
         <section class="section split-grid" aria-labelledby="readout-heading">
           <div>
-            <div class="section-head"><div><p class="eyebrow">What the data says</p><h2 id="readout-heading">January–November comparison</h2></div></div>
+            <div class="section-head"><div><p class="eyebrow">Editorial findings · all channels, unfiltered</p><h2 id="readout-heading">January–November comparison</h2></div></div>
             <ul class="insight-list">${insightItems(data)}</ul>
           </div>
           <aside class="callout neutral">
@@ -1167,13 +1186,22 @@
         </section>
       `;
 
+      const updateChannels = focus => {
+        render(data); document.querySelector(focus).focus({preventScroll:true});
+        document.getElementById("filter-status").textContent = selected.size ? "Showing " + data.platforms.filter(p=>on(p.id)).map(p=>p.label).join(", ") : empty;
+      };
+      app.querySelectorAll("[data-channel]").forEach(input => input.onchange = () => {
+        const id=input.dataset.channel; if(input.checked) selected.add(id); else selected.delete(id);
+        updateChannels(`[data-channel="${id}"]`);
+      });
+      app.querySelector("#all-channels").onclick = () => { data.platforms.forEach(p=>selected.add(p.id)); updateChannels("#all-channels"); };
       document.querySelectorAll("[data-range]").forEach(button => button.addEventListener("click", () => {
         state.range = button.dataset.range;
-        render(data);
+        render(data); app.querySelector(`[data-range="${state.range}"]`).focus({preventScroll:true});
       }));
       document.querySelectorAll("[data-campaign-platform]").forEach(button => button.addEventListener("click", () => {
         state.campaignPlatform = button.dataset.campaignPlatform;
-        render(data);
+        render(data); app.querySelector(`[data-campaign-platform="${state.campaignPlatform}"]`).focus({preventScroll:true});
       }));
     }
 
@@ -1185,7 +1213,7 @@
         return response.json();
       })
       .then(data => {
-        loadedData = data;
+        data.platforms.forEach(p=>selected.add(p.id)); loadedData = data;
         lastLayoutKey = `${pageWidth()}`;
         render(data);
       })
