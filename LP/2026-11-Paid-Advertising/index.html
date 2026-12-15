@@ -1,0 +1,1209 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex, nofollow">
+  <link rel="canonical" href="https://2.0heads.com/LP/2026-11-Paid-Advertising/">
+  <meta name="theme-color" content="#ffffff">
+  <title>LloydPans Paid Advertising Dashboard | 2.0heads</title>
+  <style>
+    :root {
+      --ink: #1a1a1a;
+      --paper: #ffffff;
+      --panel: #f7f7f4;
+      --panel-strong: #efeee8;
+      --line: rgba(26, 26, 26, 0.13);
+      --muted: #666;
+      --accent: #c8a96e;
+      --google: #3072c4;
+      --microsoft: #0e7c86;
+      --amazon: #c88418;
+      --reddit: #9b4d96;
+      --warn: #805900;
+      --warn-bg: #fff7dc;
+      --green: #1f6a4c;
+      --green-bg: #eaf6ef;
+      --red: #a4372f;
+      --shadow: 0 16px 42px rgba(0, 0, 0, 0.07);
+      font-family: Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+    }
+
+    * { box-sizing: border-box; }
+    html { background: var(--paper); }
+    body {
+      margin: 0;
+      min-width: 320px;
+      background: var(--paper);
+      color: var(--ink);
+      font: 15px/1.55 Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+    }
+    button, select { font: inherit; }
+    a { color: inherit; }
+    code { padding: 1px 5px; background: var(--panel-strong); border-radius: 3px; font-size: 0.86em; }
+
+    .site-header {
+      position: sticky;
+      top: 0;
+      z-index: 5;
+      border-bottom: 1px solid var(--line);
+      background: rgba(255, 255, 255, 0.95);
+      backdrop-filter: blur(16px);
+    }
+    .nav {
+      width: min(1360px, calc(100% - 40px));
+      min-height: 72px;
+      margin: 0 auto;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 20px;
+    }
+    .logo {
+      font-size: 1.05rem;
+      font-weight: 800;
+      letter-spacing: -0.02em;
+      text-decoration: none;
+      white-space: nowrap;
+    }
+    .logo span { color: var(--accent); }
+    .nav-meta {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      color: var(--muted);
+      font-size: 0.86rem;
+    }
+    .nav-link { text-decoration: none; }
+    .nav-link:hover { color: var(--ink); }
+    .breadcrumb {
+      display: inline-flex;
+      align-items: center;
+      min-height: 35px;
+      margin: 0 0 22px;
+      padding: 7px 10px;
+      border: 1px solid var(--line);
+      background: var(--panel);
+      color: var(--muted);
+      font-size: 0.82rem;
+      font-weight: 800;
+      text-decoration: none;
+    }
+    .breadcrumb:hover { color: var(--ink); border-color: rgba(26, 26, 26, 0.28); }
+    .breadcrumb span { margin-right: 7px; font-size: 1.05rem; line-height: 1; }
+
+    main {
+      width: min(1360px, calc(100% - 40px));
+      margin: 0 auto;
+      padding: 42px 0 72px;
+    }
+    .eyebrow {
+      margin: 0 0 8px;
+      color: var(--accent);
+      font-size: 0.73rem;
+      font-weight: 800;
+      letter-spacing: 0.12em;
+      text-transform: uppercase;
+    }
+    .hero {
+      display: grid;
+      grid-template-columns: minmax(0, 1fr) minmax(300px, 0.55fr);
+      gap: 36px;
+      align-items: end;
+      padding: 6px 0 32px;
+    }
+    h1 {
+      max-width: 800px;
+      margin: 0;
+      font-size: clamp(2.25rem, 5vw, 4.5rem);
+      line-height: 0.98;
+      letter-spacing: -0.055em;
+    }
+    .lede {
+      max-width: 790px;
+      margin: 19px 0 0;
+      color: var(--muted);
+      font-size: clamp(1rem, 1.4vw, 1.17rem);
+    }
+    .hero-readout {
+      padding: 20px 22px;
+      border: 1px solid var(--line);
+      border-left: 4px solid var(--accent);
+      background: var(--panel);
+    }
+    .hero-readout strong { display: block; font-size: 1.05rem; }
+    .hero-readout p { margin: 8px 0 0; color: var(--muted); font-size: 0.92rem; }
+
+    .status-line {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      margin: 0 0 28px;
+    }
+    .pill {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      min-height: 29px;
+      padding: 5px 9px;
+      border: 1px solid var(--line);
+      border-radius: 999px;
+      background: var(--panel);
+      font-size: 0.78rem;
+      font-weight: 700;
+      line-height: 1.2;
+    }
+    .pill.ok { color: var(--green); background: var(--green-bg); border-color: rgba(31, 106, 76, 0.24); }
+    .pill.warn { color: var(--warn); background: var(--warn-bg); border-color: rgba(128, 89, 0, 0.26); }
+
+    .controls {
+      display: flex;
+      align-items: end;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 20px;
+      margin: 6px 0 14px;
+      padding: 16px 18px;
+      border: 1px solid var(--line);
+      background: var(--panel);
+    }
+    .control-group {
+      display: flex;
+      flex-direction: column;
+      gap: 7px;
+    }
+    .control-label {
+      color: var(--muted);
+      font-size: 0.72rem;
+      font-weight: 800;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+    }
+    .control-hint { max-width: 520px; color: var(--muted); font-size: 0.82rem; }
+    .range-options { display: flex; flex-wrap: wrap; gap: 6px; }
+    .range-button, .source-tab {
+      min-height: 35px;
+      padding: 7px 10px;
+      border: 1px solid var(--line);
+      border-radius: 4px;
+      color: var(--muted);
+      background: #fff;
+      cursor: pointer;
+      font-size: 0.84rem;
+      font-weight: 700;
+    }
+    .range-button:hover, .source-tab:hover { color: var(--ink); border-color: rgba(26,26,26,0.28); }
+    .range-button[aria-pressed="true"], .source-tab[aria-pressed="true"] {
+      color: #fff;
+      border-color: var(--ink);
+      background: var(--ink);
+    }
+
+    .section { margin-top: 34px; }
+    .section-head {
+      display: flex;
+      align-items: end;
+      justify-content: space-between;
+      gap: 18px;
+      margin-bottom: 14px;
+    }
+    h2 {
+      margin: 0;
+      font-size: 1.32rem;
+      line-height: 1.15;
+      letter-spacing: -0.025em;
+    }
+    .section-note { max-width: 680px; color: var(--muted); font-size: 0.9rem; text-align: right; }
+
+    .cohort-grid {
+      display: grid;
+      grid-template-columns: repeat(5, minmax(0, 1fr));
+      gap: 12px;
+    }
+    .cohort-card {
+      position: relative;
+      min-height: 208px;
+      padding: 17px;
+      overflow: hidden;
+      border: 1px solid var(--line);
+      background: #fff;
+    }
+    .cohort-card::before {
+      position: absolute;
+      inset: 0 0 auto;
+      height: 4px;
+      background: var(--cohort-color);
+      content: "";
+    }
+    .cohort-label { margin: 2px 0 15px; color: var(--muted); font-size: 0.81rem; font-weight: 800; letter-spacing: 0.03em; }
+    .cohort-value { font-size: clamp(1.55rem, 2.2vw, 2.25rem); font-weight: 800; line-height: 0.95; letter-spacing: -0.05em; font-variant-numeric: tabular-nums; }
+    .cohort-sub { margin-top: 5px; color: var(--muted); font-size: 0.77rem; }
+    .cohort-stats { display: grid; grid-template-columns: 1fr 1fr; gap: 11px; margin-top: 18px; }
+    .cohort-stat { min-width: 0; }
+    .cohort-stat span { display: block; color: var(--muted); font-size: 0.67rem; font-weight: 800; letter-spacing: 0.065em; text-transform: uppercase; }
+    .cohort-stat strong { display: block; margin-top: 2px; font-size: 0.9rem; font-variant-numeric: tabular-nums; }
+    .share-bar { height: 4px; margin-top: 17px; overflow: hidden; background: var(--panel-strong); }
+    .share-bar span { display: block; height: 100%; background: var(--cohort-color); }
+
+    .chart-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 20px; }
+    .chart-grid > * { min-width: 0; }
+    .chart-panel {
+      padding: 18px 18px 12px;
+      border: 1px solid var(--line);
+      background: #fff;
+    }
+    .chart-topline { display: flex; align-items: baseline; justify-content: space-between; gap: 16px; margin-bottom: 6px; }
+    .chart-title { font-weight: 800; }
+    .chart-context { color: var(--muted); font-size: 0.84rem; text-align: right; }
+    .chart { display: block; width: 100%; height: auto; }
+    .chart text { fill: var(--muted); font-family: inherit; font-size: 11px; }
+    .chart .gridline { stroke: rgba(26,26,26,0.1); stroke-width: 1; }
+    .chart .axis-label { fill: var(--muted); font-size: 10px; }
+    .chart .line { fill: none; stroke-linecap: round; stroke-linejoin: round; stroke-width: 2.5; }
+    .chart .line.thin { stroke-width: 1.8; }
+    .chart .line.dashed { stroke-dasharray: 5 4; }
+    .chart .dot { stroke: #fff; stroke-width: 1.5; }
+    .chart .bar { fill: var(--chart-color, var(--accent)); }
+    .chart .bar:hover { opacity: 0.78; }
+    .chart .year-sep { stroke: rgba(26,26,26,0.22); stroke-width: 1; stroke-dasharray: 3 4; }
+    .chart .year-label { fill: #8b8b8b; font-size: 10px; font-weight: 700; letter-spacing: 0.06em; }
+    .chart .empty-note { fill: var(--muted); font-size: 12px; }
+    .chart-legend { display: flex; flex-wrap: wrap; gap: 10px 16px; padding: 4px 0 2px; }
+    .legend-item { display: inline-flex; align-items: center; gap: 6px; color: var(--muted); font-size: 0.8rem; }
+    .legend-swatch { width: 10px; height: 10px; border-radius: 50%; background: var(--swatch); }
+    .legend-swatch.square { border-radius: 2px; }
+    .legend-swatch.dash { width: 16px; height: 0; border-radius: 0; background: none; border-top: 2px dashed var(--swatch); }
+
+    .table-wrap { width: 100%; overflow-x: auto; border: 1px solid var(--line); }
+    table { width: 100%; min-width: 790px; border-collapse: collapse; background: #fff; }
+    th, td { padding: 13px 14px; border-bottom: 1px solid var(--line); text-align: right; font-variant-numeric: tabular-nums; vertical-align: middle; }
+    th { color: var(--muted); background: var(--panel); font-size: 0.7rem; font-weight: 800; letter-spacing: 0.06em; text-transform: uppercase; white-space: nowrap; }
+    td { font-size: 0.9rem; }
+    th:first-child, td:first-child { min-width: 170px; text-align: left; }
+    tr:last-child td { border-bottom: 0; }
+    th.group { text-align: center; border-left: 1px solid var(--line); }
+    td.group-start, th.group-start { border-left: 1px solid var(--line); }
+    tr.subtotal td { background: var(--panel); font-weight: 800; }
+    tr.total td { background: var(--panel-strong); font-weight: 800; }
+    .cohort-name { display: flex; align-items: center; gap: 9px; font-weight: 800; }
+    .cohort-dot { flex: 0 0 auto; width: 9px; height: 9px; border-radius: 50%; background: var(--cohort-color); }
+    .muted-cell { color: var(--muted); }
+    .small-cell { display: block; margin-top: 2px; color: var(--muted); font-size: 0.74rem; font-weight: 600; }
+    .note-cell { text-align: left !important; color: var(--muted); min-width: 220px; }
+    th.num { min-width: 0 !important; text-align: right !important; }
+    .name-block { display: block; min-width: 0; }
+    .wide-table { min-width: 1040px; }
+    .capture-table { min-width: 920px; }
+    .down { color: var(--red); }
+    .up { color: var(--green); }
+    .empty { padding: 26px; color: var(--muted); text-align: center; }
+
+    .split-grid { display: grid; grid-template-columns: minmax(0, 1.55fr) minmax(290px, 0.75fr); gap: 20px; align-items: start; }
+    .split-grid > * { min-width: 0; }
+    .callout {
+      padding: 18px;
+      border: 1px solid rgba(128,89,0,0.24);
+      background: var(--warn-bg);
+      color: #4b3500;
+    }
+    .callout h3 { margin: 0 0 7px; font-size: 1rem; }
+    .callout p { margin: 0; font-size: 0.91rem; }
+    .callout p + p { margin-top: 10px; }
+    .callout strong { color: var(--warn); }
+    .callout.wide { margin: 0 0 14px; }
+    .callout.neutral { border-color: var(--line); background: var(--panel); color: var(--ink); }
+    .callout.neutral strong { color: var(--ink); }
+    .insight-list { margin: 0; padding: 0; list-style: none; }
+    .insight-list li { position: relative; padding: 13px 0 13px 18px; border-bottom: 1px solid var(--line); }
+    .insight-list li:last-child { border-bottom: 0; }
+    .insight-list li::before { position: absolute; left: 0; top: 20px; width: 6px; height: 6px; border-radius: 50%; background: var(--accent); content: ""; }
+    .insight-list strong { display: block; margin-bottom: 2px; }
+    .insight-list span { color: var(--muted); font-size: 0.88rem; }
+
+    .source-tabs { display: flex; flex-wrap: wrap; gap: 6px; margin-bottom: 14px; }
+
+    details {
+      border-top: 1px solid var(--line);
+      border-bottom: 1px solid var(--line);
+      background: #fff;
+    }
+    summary { padding: 17px 0; cursor: pointer; font-weight: 800; }
+    .method-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px 24px; padding: 0 0 20px; }
+    .method-grid h3 { margin: 0 0 4px; font-size: 0.92rem; }
+    .method-grid p { margin: 0; color: var(--muted); font-size: 0.88rem; }
+    .footnote { margin: 15px 0 0; color: var(--muted); font-size: 0.8rem; }
+
+    footer { margin-top: 50px; padding: 28px 0 0; border-top: 1px solid var(--line); color: #8b8b8b; font-size: 0.82rem; }
+    .loading, .error {
+      padding: 28px;
+      border: 1px solid var(--line);
+      background: var(--panel);
+      color: var(--muted);
+    }
+    .error { border-color: rgba(164, 55, 47, 0.25); background: #fbefed; color: #8d312a; }
+
+    @media (max-width: 1120px) {
+      .cohort-grid { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+      .cohort-card:nth-child(4), .cohort-card:nth-child(5) { min-height: 185px; }
+    }
+    @media (max-width: 1000px) {
+      .chart-grid { grid-template-columns: 1fr; }
+    }
+    @media (max-width: 800px) {
+      .nav, main { width: min(100% - 28px, 1360px); }
+      .nav { min-height: 62px; }
+      .nav-meta .nav-link { display: none; }
+      main { padding-top: 28px; }
+      .hero { grid-template-columns: 1fr; gap: 22px; }
+      .controls { align-items: stretch; flex-direction: column; }
+      .section-head { align-items: flex-start; flex-direction: column; }
+      .section-note { text-align: left; }
+      .split-grid { grid-template-columns: 1fr; }
+      .method-grid { grid-template-columns: 1fr; }
+    }
+    @media (max-width: 620px) {
+      .cohort-grid { grid-template-columns: 1fr 1fr; }
+      .cohort-card:last-child { grid-column: span 2; }
+    }
+    @media (max-width: 410px) {
+      .cohort-grid { grid-template-columns: 1fr; }
+      .cohort-card:last-child { grid-column: auto; }
+      .nav-meta { font-size: 0.74rem; }
+    }
+  </style>
+</head>
+<body>
+  <header class="site-header">
+    <div class="nav">
+      <a class="logo" href="/" aria-label="2.0heads home">2<span>.0</span>heads</a>
+      <div class="nav-meta"><span>Internal review</span></div>
+    </div>
+  </header>
+
+  <main>
+    <a class="breadcrumb" href="/LP/" aria-label="Back to LloydPans reports"><span aria-hidden="true">←</span>Back to LloydPans reports</a>
+    <div id="app" class="loading" aria-live="polite">Loading paid advertising snapshot…</div>
+    <footer>Shiba &amp; Associates / 2.0heads · LloydPans paid advertising dashboard · source snapshot kept separate from the presentation layer.</footer>
+  </main>
+
+  <script>
+    const state = { range: "all", campaignPlatform: "google" };
+
+    const esc = (value) => String(value ?? "").replace(/[&<>'"]/g, character => ({
+      "&": "&amp;", "<": "&lt;", ">": "&gt;", "'": "&#39;", '"': "&quot;"
+    })[character]);
+    const isNum = (value) => typeof value === "number" && Number.isFinite(value);
+    const fmtNumber = (value) => new Intl.NumberFormat("en-US", { maximumFractionDigits: 0 }).format(Number(value || 0));
+    const fmtMoney = (value) => new Intl.NumberFormat("en-US", { style: "currency", currency: "USD", maximumFractionDigits: 0 }).format(Number(value || 0));
+    const fmtMoneyPrecise = (value) => new Intl.NumberFormat("en-US", { style: "currency", currency: "USD", minimumFractionDigits: 2, maximumFractionDigits: 2 }).format(Number(value || 0));
+    const fmtCompact = (value) => new Intl.NumberFormat("en-US", { style: "currency", currency: "USD", notation: "compact", maximumFractionDigits: 1 }).format(Number(value || 0));
+    const dashIf = (value, formatter) => (isNum(value) ? formatter(value) : "—");
+    const fmtPct = (value, digits = 1) => (isNum(value) ? `${(value * 100).toFixed(digits)}%` : "—");
+    const fmtX = (value) => (isNum(value) ? `${value.toFixed(2)}x` : "—");
+    const ratio = (numerator, denominator) => (denominator > 0 ? numerator / denominator : null);
+    const change = (current, prior) => (prior > 0 ? (current - prior) / prior : null);
+    const fmtChange = (value) => (isNum(value) ? `${value > 0 ? "+" : ""}${(value * 100).toFixed(1)}%` : "—");
+
+    const SUM_KEYS = ["clicks", "impressions", "sessions", "add_to_carts", "checkouts", "orders", "revenue", "sales", "purchases", "untagged_sessions"];
+
+    function rowsForRange(data) {
+      if (state.range === "all") return data.monthly;
+      return data.monthly.filter(row => row.ym.startsWith(state.range));
+    }
+
+    function rowsBetween(data, from, to) {
+      return data.monthly.filter(row => row.ym >= from && row.ym <= to);
+    }
+
+    function rangeLabel(rows) {
+      if (!rows.length) return "No period selected";
+      return `${rows[0].month} to ${rows[rows.length - 1].month} · ${rows.length} complete ${rows.length === 1 ? "month" : "months"}`;
+    }
+
+    function selectedYearLabel() {
+      if (state.range === "all") return "all 35 months";
+      return state.range === "2026" ? "2026 YTD (Jan–Nov)" : state.range;
+    }
+
+    function sumPlatform(rows, id) {
+      const total = { spend: 0, spend_unknown_months: 0, spend_months: 0, last_spend_month: null };
+      SUM_KEYS.forEach(key => { total[key] = 0; });
+      rows.forEach(row => {
+        const p = row.platforms[id];
+        if (!p) return;
+        if (isNum(p.spend)) {
+          total.spend += p.spend;
+          if (p.spend > 0) { total.spend_months += 1; total.last_spend_month = row.month; }
+        } else {
+          total.spend_unknown_months += 1;
+        }
+        SUM_KEYS.forEach(key => { total[key] += Number(p[key] || 0); });
+      });
+      return total;
+    }
+
+    function combine(rows) {
+      const g = sumPlatform(rows, "google");
+      const m = sumPlatform(rows, "microsoft");
+      const a = sumPlatform(rows, "amazon");
+      const r = sumPlatform(rows, "reddit");
+      return {
+        g, m, a, r,
+        spend: g.spend + m.spend + a.spend + r.spend,
+        webSpend: g.spend + m.spend + r.spend,
+        searchSpend: g.spend + m.spend,
+        webRevenue: g.revenue + m.revenue + r.revenue,
+        searchRevenue: g.revenue + m.revenue,
+        webOrders: g.orders + m.orders + r.orders,
+        amazonSales: a.sales
+      };
+    }
+
+    function sumSite(rows) {
+      return rows.reduce((t, row) => {
+        t.magentoOrders += Number(row.site.magento_orders || 0);
+        t.ga4Orders += Number(row.site.ga4_orders || 0);
+        t.magentoRevenue += Number(row.site.magento_revenue || 0);
+        t.ga4Revenue += Number(row.site.ga4_revenue || 0);
+        return t;
+      }, { magentoOrders: 0, ga4Orders: 0, magentoRevenue: 0, ga4Revenue: 0 });
+    }
+
+    function platformMeta(data, id) {
+      return data.platforms.find(platform => platform.id === id);
+    }
+
+    /* ---------- cards ---------- */
+    function statMarkup(label, value) {
+      return `<div class="cohort-stat"><span>${esc(label)}</span><strong>${value}</strong></div>`;
+    }
+
+    function cardMarkup({ label, color, value, sub, stats, share }) {
+      return `<article class="cohort-card" style="--cohort-color:${color}">
+        <p class="cohort-label">${esc(label)}</p>
+        <div class="cohort-value">${value}</div>
+        <div class="cohort-sub">${sub}</div>
+        <div class="cohort-stats">${stats.map(([name, text]) => statMarkup(name, text)).join("")}</div>
+        <div class="share-bar" aria-label="Share of total paid spend"><span style="width:${Math.max(0, Math.min(100, Math.round(share * 100)))}%"></span></div>
+      </article>`;
+    }
+
+    function scorecard(data, rows) {
+      const c = combine(rows);
+      const total = c.spend || 1;
+      const cards = [];
+      [["google", c.g], ["microsoft", c.m]].forEach(([id, t]) => {
+        const meta = platformMeta(data, id);
+        cards.push(cardMarkup({
+          label: meta.label, color: meta.color, value: fmtMoney(t.spend), sub: "ad spend",
+          stats: [
+            ["Last-click revenue", fmtMoney(t.revenue)],
+            ["Last-click ROAS", fmtX(ratio(t.revenue, t.spend))],
+            ["Last-click orders", fmtNumber(t.orders)],
+            ["Cost per order", dashIf(ratio(t.spend, t.orders), fmtMoney)]
+          ],
+          share: t.spend / total
+        }));
+      });
+      const amazonMeta = platformMeta(data, "amazon");
+      const lastAmazon = data.meta.amazon && data.meta.amazon.last_month_with_spend;
+      cards.push(cardMarkup({
+        label: amazonMeta.label, color: amazonMeta.color, value: c.a.spend_unknown_months ? "—" : fmtMoney(c.a.spend),
+        sub: c.a.spend_unknown_months ? "spend not captured for the selection" : "ad spend",
+        stats: [
+          ["Amazon-attributed sales", c.a.spend_unknown_months ? "—" : fmtMoney(c.a.sales)],
+          ["Amazon-reported ROAS", fmtX(ratio(c.a.sales, c.a.spend))],
+          ["Months with spend", c.a.spend_unknown_months ? "—" : fmtNumber(c.a.spend_months)],
+          ["Last month with spend", esc(c.a.last_spend_month || (lastAmazon ? labelFromYm(data, lastAmazon) : "—"))]
+        ],
+        share: c.a.spend / total
+      }));
+      const redditMeta = platformMeta(data, "reddit");
+      cards.push(cardMarkup({
+        label: redditMeta.label, color: redditMeta.color, value: fmtMoney(c.r.spend),
+        sub: c.r.spend_unknown_months ? `verified spend · ${c.r.spend_unknown_months} test ${c.r.spend_unknown_months === 1 ? "month" : "months"} not captured` : "ad spend",
+        stats: [
+          ["Last-click revenue", fmtMoney(c.r.revenue)],
+          ["Last-click orders", fmtNumber(c.r.orders)],
+          ["Ad clicks", c.r.clicks ? fmtNumber(c.r.clicks) : "—"],
+          ["Tagged GA4 sessions", fmtNumber(c.r.sessions)]
+        ],
+        share: c.r.spend / total
+      }));
+      cards.push(cardMarkup({
+        label: "All paid platforms", color: "#1a1a1a", value: fmtMoney(c.spend), sub: "ad spend, all four platforms",
+        stats: [
+          ["Last-click revenue", fmtMoney(c.webRevenue)],
+          ["Last-click ROAS (ex-Amazon)", fmtX(ratio(c.webRevenue, c.webSpend))],
+          ["Last-click orders", fmtNumber(c.webOrders)],
+          ["Amazon-attributed sales", fmtMoney(c.amazonSales)]
+        ],
+        share: 1
+      }));
+      return cards.join("");
+    }
+
+    function labelFromYm(data, ym) {
+      const row = data.monthly.find(item => item.ym === ym);
+      return row ? row.month : ym;
+    }
+
+    /* ---------- charts ---------- */
+    function pageWidth() {
+      const main = document.querySelector("main");
+      return Math.max(300, main ? main.clientWidth : window.innerWidth - 40);
+    }
+
+    function chartWidth(kind) {
+      const full = pageWidth() - 38;
+      if (kind === "half" && window.innerWidth > 1000) return Math.floor((pageWidth() - 20) / 2) - 38;
+      return full;
+    }
+
+    function niceScale(max, target = 4) {
+      if (!(max > 0)) return { max: 1, ticks: [0, 0.25, 0.5, 0.75, 1] };
+      const raw = max / target;
+      const pow = Math.pow(10, Math.floor(Math.log10(raw)));
+      const norm = raw / pow;
+      const step = (norm <= 1 ? 1 : norm <= 2 ? 2 : norm <= 2.5 ? 2.5 : norm <= 5 ? 5 : 10) * pow;
+      const niceMax = Math.ceil(max / step - 1e-9) * step;
+      const ticks = [];
+      for (let value = 0; value <= niceMax + step * 0.001; value += step) ticks.push(value);
+      return { max: niceMax, ticks };
+    }
+
+    function monthTick(row) {
+      return row.month.replace(" 20", " ’");
+    }
+
+    function axisLabelIndexes(rows, width) {
+      const count = rows.length;
+      if (count <= 12) return rows.map((_, index) => index);
+      const step = width < 520 ? 6 : 3;
+      const indexes = [];
+      rows.forEach((row, index) => { if ((Number(row.ym.slice(5, 7)) - 1) % step === 0) indexes.push(index); });
+      return indexes;
+    }
+
+    function yearSeparators(rows, x, unit, top, chartHeight, bottomY) {
+      if (rows.length <= 12) return "";
+      let markup = "";
+      rows.forEach((row, index) => {
+        if (index > 0 && row.ym.endsWith("-01")) {
+          const sepX = x(index) - (unit - 0) / 2;
+          markup += `<line class="year-sep" x1="${sepX}" x2="${sepX}" y1="${top}" y2="${bottomY}"/>`;
+        }
+        if (index === 0 || row.ym.endsWith("-01")) {
+          const start = x(index) - unit / 2;
+          markup += `<text class="year-label" x="${start + 4}" y="${top + 10}">${row.ym.slice(0, 4)}</text>`;
+        }
+      });
+      return markup;
+    }
+
+    function legendMarkup(items) {
+      return `<div class="chart-legend">${items.map(item => `<span class="legend-item"><i class="legend-swatch ${item.kind || ""}" style="--swatch:${item.color}"></i>${esc(item.label)}</span>`).join("")}</div>`;
+    }
+
+    function stackedBarsSvg({ rows, series, valueOf, width, height = 300, lineOf, lineColor = "#1a1a1a", ariaLabel, yFormat = fmtCompact, tooltipLines }) {
+      const left = 52, right = 12, top = 18, bottom = 34;
+      const chartWidthPx = width - left - right, chartHeight = height - top - bottom;
+      const totals = rows.map(row => series.reduce((sum, item) => sum + Number(valueOf(row, item.id) || 0), 0));
+      const lineValues = lineOf ? rows.map(row => lineOf(row)) : [];
+      const max = Math.max(...totals, ...lineValues.map(v => Number(v || 0)), 1);
+      const scale = niceScale(max * 1.04);
+      const unit = chartWidthPx / Math.max(rows.length, 1);
+      const barWidth = Math.max(3, Math.min(26, unit * 0.68));
+      const x = index => left + index * unit + unit / 2;
+      const y = value => top + chartHeight - (value / scale.max) * chartHeight;
+      const grid = scale.ticks.map(value => `<g><line class="gridline" x1="${left}" x2="${width - right}" y1="${y(value)}" y2="${y(value)}"/><text x="${left - 8}" y="${y(value) + 4}" text-anchor="end">${esc(yFormat(value))}</text></g>`).join("");
+      const labels = axisLabelIndexes(rows, width).map(index => `<text class="axis-label" x="${x(index)}" y="${height - 12}" text-anchor="middle">${esc(monthTick(rows[index]))}</text>`).join("");
+      const bars = rows.map((row, index) => {
+        let running = 0;
+        const parts = series.map(item => {
+          const value = Number(valueOf(row, item.id) || 0);
+          if (!value) return "";
+          const y1 = y(running + value), y0 = y(running);
+          running += value;
+          return `<rect class="bar" x="${x(index) - barWidth / 2}" y="${y1}" width="${barWidth}" height="${Math.max(0, y0 - y1)}" style="--chart-color:${item.color}"></rect>`;
+        }).join("");
+        const titleLines = tooltipLines(row);
+        return `<g>${parts}<rect x="${x(index) - unit / 2}" y="${top}" width="${unit}" height="${chartHeight}" fill="transparent"><title>${esc(titleLines)}</title></rect></g>`;
+      }).join("");
+      let line = "";
+      if (lineOf) {
+        const points = rows.map((row, index) => `${x(index).toFixed(1)},${y(Number(lineOf(row) || 0)).toFixed(1)}`).join(" ");
+        line = `<polyline class="line thin dashed" points="${points}" style="stroke:${lineColor}"/>`;
+      }
+      return `<svg class="chart" viewBox="0 0 ${width} ${height}" width="${width}" height="${height}" role="img" aria-label="${esc(ariaLabel)}" preserveAspectRatio="xMidYMid meet"><title>${esc(ariaLabel)}</title>${grid}${yearSeparators(rows, x, unit, top, chartHeight, top + chartHeight)}${bars}${line}${labels}</svg>`;
+    }
+
+    function linesSvg({ rows, lines, width, height = 300, yMin = 0, yMax, yTicks, yFormat, ariaLabel }) {
+      const left = 52, right = 14, top = 18, bottom = 34;
+      const chartWidthPx = width - left - right, chartHeight = height - top - bottom;
+      let scale;
+      if (isNum(yMax)) {
+        const ticks = yTicks || [];
+        scale = { max: yMax, ticks };
+      } else {
+        const max = Math.max(...lines.flatMap(item => item.values.filter(isNum)), 0.0001);
+        scale = niceScale(max * 1.05);
+      }
+      const range = (scale.max - yMin) || 1;
+      const unit = chartWidthPx / Math.max(rows.length, 1);
+      const x = index => left + index * unit + unit / 2;
+      const y = value => top + chartHeight - ((value - yMin) / range) * chartHeight;
+      const grid = scale.ticks.map(value => `<g><line class="gridline" x1="${left}" x2="${width - right}" y1="${y(value)}" y2="${y(value)}"/><text x="${left - 8}" y="${y(value) + 4}" text-anchor="end">${esc(yFormat(value))}</text></g>`).join("");
+      const labels = axisLabelIndexes(rows, width).map(index => `<text class="axis-label" x="${x(index)}" y="${height - 12}" text-anchor="middle">${esc(monthTick(rows[index]))}</text>`).join("");
+      const paths = lines.map(item => {
+        let path = "", open = false;
+        item.values.forEach((value, index) => {
+          if (!isNum(value)) { open = false; return; }
+          path += `${open ? "L" : "M"}${x(index).toFixed(1)},${y(value).toFixed(1)} `;
+          open = true;
+        });
+        const dots = rows.length <= 14 ? item.values.map((value, index) => isNum(value) ? `<circle class="dot" cx="${x(index).toFixed(1)}" cy="${y(value).toFixed(1)}" r="3.4" fill="${item.color}"><title>${esc(rows[index].month)} · ${esc(item.label)} ${esc(yFormat(value))}</title></circle>` : "").join("") : "";
+        return `<path class="line ${item.thin ? "thin" : ""}" d="${path.trim()}" style="stroke:${item.color}"/>${dots}`;
+      }).join("");
+      const hover = rows.map((row, index) => {
+        const text = `${row.month}\n` + lines.map(item => `${item.label}: ${isNum(item.values[index]) ? yFormat(item.values[index]) : "—"}`).join("\n");
+        return `<rect x="${x(index) - unit / 2}" y="${top}" width="${unit}" height="${chartHeight}" fill="transparent"><title>${esc(text)}</title></rect>`;
+      }).join("");
+      return `<svg class="chart" viewBox="0 0 ${width} ${height}" width="${width}" height="${height}" role="img" aria-label="${esc(ariaLabel)}" preserveAspectRatio="xMidYMid meet"><title>${esc(ariaLabel)}</title>${grid}${yearSeparators(rows, x, unit, top, chartHeight, top + chartHeight)}${paths}${hover}${labels}</svg>`;
+    }
+
+    function spendChart(data, rows) {
+      const series = data.platforms.map(p => ({ id: p.id, label: p.label, color: p.color }));
+      const width = chartWidth("half");
+      return `<div class="chart-panel">
+        <div class="chart-topline"><span class="chart-title">Monthly ad spend by platform</span><span class="chart-context">${esc(rangeLabel(rows))}</span></div>
+        ${stackedBarsSvg({
+          rows, series, width,
+          valueOf: (row, id) => row.platforms[id] && isNum(row.platforms[id].spend) ? row.platforms[id].spend : 0,
+          ariaLabel: "Monthly ad spend by platform, stacked bars",
+          tooltipLines: row => `${row.month}\n` + series.map(item => {
+            const p = row.platforms[item.id];
+            return `${item.label}: ${p && isNum(p.spend) ? fmtMoney(p.spend) : "not captured"}`;
+          }).join("\n") + `\nTotal: ${fmtMoney(series.reduce((sum, item) => sum + (row.platforms[item.id] && isNum(row.platforms[item.id].spend) ? row.platforms[item.id].spend : 0), 0))}`
+        })}
+        ${legendMarkup(series.map(item => ({ label: item.label, color: item.color, kind: "square" })))}
+      </div>`;
+    }
+
+    function revenueChart(data, rows) {
+      const series = ["google", "microsoft", "reddit"].map(id => ({ id, label: platformMeta(data, id).label, color: platformMeta(data, id).color }));
+      const width = chartWidth("half");
+      const spendOf = row => ["google", "microsoft", "amazon", "reddit"].reduce((sum, id) => sum + (row.platforms[id] && isNum(row.platforms[id].spend) ? row.platforms[id].spend : 0), 0);
+      return `<div class="chart-panel">
+        <div class="chart-topline"><span class="chart-title">GA4 last-click revenue vs total ad spend</span><span class="chart-context">${esc(rangeLabel(rows))}</span></div>
+        ${stackedBarsSvg({
+          rows, series, width, lineOf: spendOf,
+          valueOf: (row, id) => Number(row.platforms[id] ? row.platforms[id].revenue : 0),
+          ariaLabel: "GA4 last-click revenue by platform as stacked bars with total ad spend as a dashed line",
+          tooltipLines: row => `${row.month}\n` + series.map(item => `${item.label}: ${fmtMoney(row.platforms[item.id].revenue)}`).join("\n") +
+            `\nLast-click total: ${fmtMoney(series.reduce((sum, item) => sum + row.platforms[item.id].revenue, 0))}\nTotal ad spend: ${fmtMoney(spendOf(row))}`
+        })}
+        ${legendMarkup([...series.map(item => ({ label: item.label, color: item.color, kind: "square" })), { label: "Total ad spend (all platforms)", color: "#1a1a1a", kind: "dash" }])}
+      </div>`;
+    }
+
+    function roasChart(data, rows) {
+      const g = rows.map(row => ratio(row.platforms.google.revenue, row.platforms.google.spend));
+      const m = rows.map(row => ratio(row.platforms.microsoft.revenue, row.platforms.microsoft.spend));
+      const web = rows.map(row => {
+        const spend = ["google", "microsoft", "reddit"].reduce((sum, id) => sum + (isNum(row.platforms[id].spend) ? row.platforms[id].spend : 0), 0);
+        const revenue = ["google", "microsoft", "reddit"].reduce((sum, id) => sum + row.platforms[id].revenue, 0);
+        return ratio(revenue, spend);
+      });
+      const lines = [
+        { label: "Google Ads", color: platformMeta(data, "google").color, values: g, thin: true },
+        { label: "Microsoft Advertising", color: platformMeta(data, "microsoft").color, values: m, thin: true },
+        { label: "All web paid (Google + Microsoft + Reddit)", color: "#1a1a1a", values: web }
+      ];
+      return `<div class="chart-panel">
+        <div class="chart-topline"><span class="chart-title">Last-click ROAS by month</span><span class="chart-context">GA4 revenue ÷ ad spend · ${esc(rangeLabel(rows))}</span></div>
+        ${linesSvg({ rows, lines, width: chartWidth("full"), yFormat: value => `${value.toFixed(value < 10 ? 1 : 0)}x`, ariaLabel: "Last-click return on ad spend by month for Google Ads, Microsoft Advertising and all web paid" })}
+        ${legendMarkup(lines.map(item => ({ label: item.label, color: item.color })))}
+      </div>`;
+    }
+
+    function captureChart(data, rows) {
+      const orders = rows.map(row => ratio(row.site.ga4_orders, row.site.magento_orders));
+      const revenue = rows.map(row => ratio(row.site.ga4_revenue, row.site.magento_revenue));
+      const lines = [
+        { label: "Orders: GA4 unique orders ÷ Magento orders", color: "#1a1a1a", values: orders },
+        { label: "Revenue: GA4 purchase revenue ÷ Magento revenue", color: "#c88418", values: revenue, thin: true }
+      ];
+      return `<div class="chart-panel">
+        <div class="chart-topline"><span class="chart-title">Share of Magento sales GA4 recorded</span><span class="chart-context">All sales, not just paid · ${esc(rangeLabel(rows))}</span></div>
+        ${linesSvg({ rows, lines, width: chartWidth("full"), yMin: 0.5, yMax: 1, yTicks: [0.5, 0.6, 0.7, 0.8, 0.9, 1], yFormat: value => `${Math.round(value * 100)}%`, ariaLabel: "Share of Magento orders and revenue that GA4 recorded, by month" })}
+        ${legendMarkup(lines.map(item => ({ label: item.label, color: item.color })))}
+      </div>`;
+    }
+
+    /* ---------- tables ---------- */
+    function yoyRows(data) {
+      const years = ["2024", "2025", "2026"];
+      const periods = years.map(year => combine(rowsBetween(data, `${year}-01`, `${year}-11`)));
+      const line = (id, label, color, pick, note) => {
+        const spends = periods.map(p => pick(p).spend);
+        const revs = periods.map(p => pick(p).revenue);
+        const roas = periods.map((p, index) => ratio(revs[index], spends[index]));
+        return `<tr>
+          <td><span class="cohort-name" style="--cohort-color:${color}"><i class="cohort-dot"></i><span class="name-block">${esc(label)}${note ? `<span class="small-cell">${esc(note)}</span>` : ""}</span></span></td>
+          ${spends.map((v, i) => `<td class="${i === 0 ? "group-start" : ""}">${fmtMoney(v)}</td>`).join("")}
+          <td class="muted-cell">${fmtChange(change(spends[2], spends[1]))}</td>
+          ${revs.map((v, i) => `<td class="${i === 0 ? "group-start" : ""}">${fmtMoney(v)}</td>`).join("")}
+          <td class="muted-cell">${fmtChange(change(revs[2], revs[1]))}</td>
+          ${roas.map((v, i) => `<td class="${i === 0 ? "group-start" : ""}">${fmtX(v)}</td>`).join("")}
+        </tr>`;
+      };
+      const searchLine = (label, picker, cls) => {
+        const spends = periods.map(p => picker(p).spend);
+        const revs = periods.map(p => picker(p).revenue);
+        const roas = periods.map((p, index) => ratio(revs[index], spends[index]));
+        return `<tr class="${cls}">
+          <td>${esc(label)}</td>
+          ${spends.map((v, i) => `<td class="${i === 0 ? "group-start" : ""}">${fmtMoney(v)}</td>`).join("")}
+          <td class="muted-cell">${fmtChange(change(spends[2], spends[1]))}</td>
+          ${revs.map((v, i) => `<td class="${i === 0 ? "group-start" : ""}">${fmtMoney(v)}</td>`).join("")}
+          <td class="muted-cell">${fmtChange(change(revs[2], revs[1]))}</td>
+          ${roas.map((v, i) => `<td class="${i === 0 ? "group-start" : ""}">${fmtX(v)}</td>`).join("")}
+        </tr>`;
+      };
+      const amazonSpends = periods.map(p => p.a.spend);
+      const amazonSales = periods.map(p => p.a.sales);
+      const amazonRoas = periods.map((p, index) => ratio(amazonSales[index], amazonSpends[index]));
+      const amazonLine = `<tr>
+        <td><span class="cohort-name" style="--cohort-color:${platformMeta(data, "amazon").color}"><i class="cohort-dot"></i><span class="name-block">Amazon Ads<span class="small-cell">Amazon-attributed sales, not GA4</span></span></span></td>
+        ${amazonSpends.map((v, i) => `<td class="${i === 0 ? "group-start" : ""}">${fmtMoney(v)}</td>`).join("")}
+        <td class="muted-cell">${fmtChange(change(amazonSpends[2], amazonSpends[1]))}</td>
+        ${amazonSales.map((v, i) => `<td class="${i === 0 ? "group-start" : ""}">${fmtMoney(v)}</td>`).join("")}
+        <td class="muted-cell">${fmtChange(change(amazonSales[2], amazonSales[1]))}</td>
+        ${amazonRoas.map((v, i) => `<td class="${i === 0 ? "group-start" : ""}">${fmtX(v)}</td>`).join("")}
+      </tr>`;
+      const totalSpends = periods.map(p => p.spend);
+      return [
+        line("google", "Google Ads", platformMeta(data, "google").color, p => p.g),
+        line("microsoft", "Microsoft Advertising", platformMeta(data, "microsoft").color, p => p.m),
+        line("reddit", "Reddit Ads", platformMeta(data, "reddit").color, p => p.r, "Apr–May 2026 spend not captured"),
+        searchLine("Web paid, GA4 last click", p => ({ spend: p.webSpend, revenue: p.webRevenue }), "subtotal"),
+        amazonLine,
+        `<tr class="total"><td>All paid spend</td>${totalSpends.map((v, i) => `<td class="${i === 0 ? "group-start" : ""}">${fmtMoney(v)}</td>`).join("")}<td class="muted-cell">${fmtChange(change(totalSpends[2], totalSpends[1]))}</td><td class="group-start muted-cell" colspan="3">—</td><td class="muted-cell">—</td><td class="group-start muted-cell" colspan="3">—</td></tr>`
+      ].join("");
+    }
+
+    function captureRows(data) {
+      const periods = [
+        ["2024, full year", rowsBetween(data, "2024-01", "2024-12")],
+        ["2025, full year", rowsBetween(data, "2025-01", "2025-12")],
+        ["Jan–Nov 2024", rowsBetween(data, "2024-01", "2024-11")],
+        ["Jan–Nov 2025", rowsBetween(data, "2025-01", "2025-11")],
+        ["Jan–Nov 2026", rowsBetween(data, "2026-01", "2026-11")],
+        ["Sep–Nov 2026", rowsBetween(data, "2026-09", "2026-11")]
+      ];
+      return periods.map(([label, rows], index) => {
+        const t = sumSite(rows);
+        const orderCapture = ratio(t.ga4Orders, t.magentoOrders);
+        const revCapture = ratio(t.ga4Revenue, t.magentoRevenue);
+        const cls = index >= 4 ? "subtotal" : "";
+        return `<tr class="${cls}">
+          <td>${esc(label)}</td>
+          <td>${fmtNumber(t.magentoOrders)}</td>
+          <td>${fmtNumber(t.ga4Orders)}</td>
+          <td>${fmtPct(orderCapture)}</td>
+          <td>${fmtNumber(Math.max(0, t.magentoOrders - t.ga4Orders))}</td>
+          <td class="group-start">${fmtMoney(t.magentoRevenue)}</td>
+          <td>${fmtMoney(t.ga4Revenue)}</td>
+          <td>${fmtPct(revCapture)}</td>
+          <td>${fmtMoney(Math.max(0, t.magentoRevenue - t.ga4Revenue))}</td>
+        </tr>`;
+      }).join("");
+    }
+
+    function campaignRows(data, rows) {
+      const months = new Set(rows.map(row => row.ym));
+      const platform = state.campaignPlatform;
+      const list = data.campaigns.filter(campaign => campaign.platform === platform).map(campaign => {
+        const t = campaign.monthly.filter(item => months.has(item.ym)).reduce((total, item) => {
+          total.spend += item.spend; total.clicks += item.clicks; total.impressions += item.impressions;
+          total.orders += item.orders; total.revenue += item.revenue;
+          return total;
+        }, { spend: 0, clicks: 0, impressions: 0, orders: 0, revenue: 0 });
+        return { campaign, t };
+      }).filter(item => item.t.spend > 0 || item.t.revenue > 0 || item.t.orders > 0);
+      if (!list.length) return `<tr><td colspan="8" class="empty">No ${esc(platformMeta(data, platform).label)} campaign activity in ${esc(selectedYearLabel())}.</td></tr>`;
+      list.sort((a, b) => (a.campaign.kind === "unresolved") - (b.campaign.kind === "unresolved") || b.t.spend - a.t.spend);
+      const totals = list.reduce((total, item) => {
+        Object.keys(total).forEach(key => { total[key] += item.t[key]; });
+        return total;
+      }, { spend: 0, clicks: 0, impressions: 0, orders: 0, revenue: 0 });
+      const color = platformMeta(data, platform).color;
+      const body = list.map(({ campaign, t }) => {
+        const unresolved = campaign.kind === "unresolved";
+        const detail = unresolved ? `GA4 campaign values: ${(campaign.unresolved_tags || []).slice(0, 4).join(", ")}${(campaign.unresolved_tags || []).length > 4 ? ` and ${(campaign.unresolved_tags || []).length - 4} more` : ""}` : [campaign.channel ? campaign.channel.replace("PERFORMANCE_MAX", "PMAX").toLowerCase() : "", campaign.status ? campaign.status.toLowerCase() : ""].filter(Boolean).join(" · ");
+        return `<tr>
+          <td><span class="cohort-name" style="--cohort-color:${color}"><i class="cohort-dot"></i><span class="name-block">${esc(campaign.campaign)}${detail ? `<span class="small-cell">${esc(detail)}</span>` : ""}</span></span></td>
+          <td>${unresolved ? "—" : fmtMoney(t.spend)}</td>
+          <td>${unresolved ? "—" : fmtNumber(t.clicks)}</td>
+          <td>${unresolved ? "—" : dashIf(ratio(t.spend, t.clicks), fmtMoneyPrecise)}</td>
+          <td>${fmtNumber(t.orders)}</td>
+          <td>${fmtMoney(t.revenue)}</td>
+          <td>${unresolved ? "—" : fmtX(ratio(t.revenue, t.spend))}</td>
+          <td>${unresolved ? "—" : fmtPct(ratio(t.spend, totals.spend), 0)}</td>
+        </tr>`;
+      }).join("");
+      return body + `<tr class="total"><td>${esc(platformMeta(data, platform).label)} total</td><td>${fmtMoney(totals.spend)}</td><td>${fmtNumber(totals.clicks)}</td><td>${dashIf(ratio(totals.spend, totals.clicks), fmtMoneyPrecise)}</td><td>${fmtNumber(totals.orders)}</td><td>${fmtMoney(totals.revenue)}</td><td>${fmtX(ratio(totals.revenue, totals.spend))}</td><td>—</td></tr>`;
+    }
+
+    function amazonRows(rows, data) {
+      const active = rows.filter(row => row.platforms.amazon && (isNum(row.platforms.amazon.spend) && row.platforms.amazon.spend > 0 || isNum(row.platforms.amazon.sales) && row.platforms.amazon.sales > 0));
+      if (!active.length) {
+        const unknown = rows.some(row => !isNum(row.platforms.amazon.spend));
+        return `<tr><td colspan="6" class="empty">${unknown ? "Amazon ad spend has not been captured for " : "No Amazon ad spend or ad-attributed sales were recorded in "}${esc(selectedYearLabel())}.</td></tr>`;
+      }
+      return active.map(row => {
+        const p = row.platforms.amazon;
+        return `<tr>
+          <td>${esc(row.month)}</td>
+          <td>${dashIf(p.spend, fmtMoneyPrecise)}</td>
+          <td>${dashIf(p.sales, fmtMoneyPrecise)}</td>
+          <td>${fmtX(ratio(p.sales, p.spend))}</td>
+          <td>${dashIf(p.clicks, fmtNumber)}</td>
+          <td>${dashIf(p.purchases, fmtNumber)}</td>
+        </tr>`;
+      }).join("");
+    }
+
+    function redditRows(rows) {
+      const active = rows.filter(row => {
+        const p = row.platforms.reddit;
+        return (isNum(p.spend) && p.spend > 0) || p.spend === null || p.sessions > 0 || p.untagged_sessions > 0;
+      });
+      if (!active.length) return `<tr><td colspan="10" class="empty">No paid Reddit activity in ${esc(selectedYearLabel())}.</td></tr>`;
+      return active.map(row => {
+        const p = row.platforms.reddit;
+        return `<tr>
+          <td>${esc(row.month)}</td>
+          <td>${isNum(p.spend) ? fmtMoneyPrecise(p.spend) : '<span class="muted-cell">not captured</span>'}</td>
+          <td>${dashIf(p.clicks, fmtNumber)}</td>
+          <td>${dashIf(ratio(p.spend, p.clicks), fmtMoneyPrecise)}</td>
+          <td>${fmtNumber(p.sessions)}</td>
+          <td>${fmtNumber(p.untagged_sessions)}</td>
+          <td>${fmtNumber(p.add_to_carts)}</td>
+          <td>${fmtNumber(p.checkouts)}</td>
+          <td>${fmtNumber(p.orders)}</td>
+          <td>${fmtMoneyPrecise(p.revenue)}</td>
+        </tr>`;
+      }).join("");
+    }
+
+    /* ---------- insights ---------- */
+    function brandShare(data, from, to) {
+      const months = new Set(rowsBetween(data, from, to).map(row => row.ym));
+      let brand = 0, all = 0;
+      data.campaigns.forEach(campaign => {
+        const revenue = campaign.monthly.filter(item => months.has(item.ym)).reduce((sum, item) => sum + item.revenue, 0);
+        all += revenue;
+        if (/brand/i.test(campaign.campaign)) brand += revenue;
+      });
+      return ratio(brand, all);
+    }
+
+    function insightItems(data) {
+      const p24 = combine(rowsBetween(data, "2024-01", "2024-11"));
+      const p25 = combine(rowsBetween(data, "2025-01", "2025-11"));
+      const p26 = combine(rowsBetween(data, "2026-01", "2026-11"));
+      const s24 = sumSite(rowsBetween(data, "2024-01", "2024-11"));
+      const s25 = sumSite(rowsBetween(data, "2025-01", "2025-11"));
+      const s26 = sumSite(rowsBetween(data, "2026-01", "2026-11"));
+      const roas = [p24, p25, p26].map(p => ratio(p.searchRevenue, p.searchSpend));
+      const amazon = data.meta.amazon || {};
+      const lastAmazon = amazon.last_month_with_spend;
+      const reddit = sumPlatform(data.monthly, "reddit");
+      let amazonItem;
+      if (amazon.verified_live) {
+        const f = amazonFacts(data);
+        const lastLabel = lastAmazon ? labelFromYm(data, lastAmazon) : null;
+        amazonItem = f.top
+          ? `<li><strong>Amazon ad spend was concentrated in early 2024 and is now $0</strong><span>Amazon spent ${fmtMoney(f.y24.spend)} in 2024, ${fmtPct(f.topShare, 0)} of it on one ${esc(f.topProduct)} campaign (${esc(f.top.name)}) that last delivered ${esc(f.topEnd || "in early 2024")}. Spend after April 2024 totals ${fmtMoney(amazon.spend_after_2024_04_total)}${lastLabel ? `, the last in ${esc(lastLabel)}` : ""}, and 2025 and 2026 are $0. Amazon-attributed sales are Amazon-reported and sit outside GA4 last click.</span></li>`
+          : `<li><strong>No Amazon ad spend in the period</strong><span>The Amazon Ads console records no ad spend from January 2024 through November 2026.</span></li>`;
+      } else {
+        amazonItem = `<li><strong>Amazon ads history is unverified</strong><span>The Amazon Ads history could not be verified in this snapshot. Amazon-attributed sales are Amazon-reported and sit outside GA4 last click.</span></li>`;
+      }
+      return [
+        `<li><strong>Search spend rose while last-click revenue fell</strong><span>Google plus Microsoft spend for January–November went from ${fmtMoney(p24.searchSpend)} in 2024 to ${fmtMoney(p25.searchSpend)} in 2025 to ${fmtMoney(p26.searchSpend)} in 2026 (${fmtChange(change(p26.searchSpend, p25.searchSpend))} versus 2025). GA4 last-click revenue over the same windows went from ${fmtMoney(p24.searchRevenue)} to ${fmtMoney(p25.searchRevenue)} to ${fmtMoney(p26.searchRevenue)}, a last-click ROAS of ${fmtX(roas[0])}, ${fmtX(roas[1])}, then ${fmtX(roas[2])}.</span></li>`,
+        `<li><strong>Brand campaigns carry the recorded revenue</strong><span>Campaigns named Lloyd Pans Brand produced ${fmtPct(brandShare(data, "2024-01", "2024-11"), 0)} of Google and Microsoft GA4 last-click revenue in January–November 2024, ${fmtPct(brandShare(data, "2025-01", "2025-11"), 0)} in 2025, and ${fmtPct(brandShare(data, "2026-01", "2026-11"), 0)} in 2026.</span></li>`,
+        `<li><strong>GA4 is recording a smaller share of sales</strong><span>GA4 held ${fmtPct(ratio(s24.ga4Orders, s24.magentoOrders), 0)} of Magento orders in January–November 2024, ${fmtPct(ratio(s25.ga4Orders, s25.magentoOrders), 0)} in 2025, and ${fmtPct(ratio(s26.ga4Orders, s26.magentoOrders), 0)} in 2026. Last-click numbers on this page are a floor, and the floor has been sinking.</span></li>`,
+        amazonItem,
+        `<li><strong>Reddit was a short test with no recorded sales</strong><span>${fmtMoney(reddit.spend)} of verified Reddit spend (June–August 2026) produced ${fmtNumber(reddit.sessions)} tagged GA4 sessions, ${fmtNumber(reddit.orders)} last-click orders, and ${fmtMoney(reddit.revenue)} of revenue. Spend for April 24 through May 31 is not captured.</span></li>`
+      ].join("");
+    }
+
+    const AD_PRODUCT = { SB: "Sponsored Brands", SP: "Sponsored Products", SD: "Sponsored Display" };
+
+    function amazonFacts(data) {
+      const amazon = data.meta.amazon || {};
+      const totals = amazon.annual_totals || {};
+      const y24 = totals["2024"] || {};
+      const top = (amazon.campaigns || []).slice().sort((a, b) => (b.spend_2024 || 0) - (a.spend_2024 || 0))[0];
+      const endMatch = top && top.active_span_2024_on ? /-\s*([A-Za-z]{3} \d{1,2}, \d{4})\s*$/.exec(top.active_span_2024_on) : null;
+      const accounts = amazon.accounts || [];
+      return {
+        amazon, y24, top,
+        topShare: top && y24.spend ? ratio(top.spend_2024, y24.spend) : null,
+        topEnd: endMatch ? endMatch[1] : null,
+        topProduct: top ? (AD_PRODUCT[top.ad_product] || top.ad_product) : null,
+        active: accounts.find(account => account.spend > 0),
+        idle: accounts.filter(account => !(account.spend > 0)),
+        pre: amazon.pre_2024_context || {}
+      };
+    }
+
+    function amazonCallout(data) {
+      const f = amazonFacts(data);
+      const amazon = f.amazon;
+      if (!amazon.verified_live) {
+        return `<h3>Amazon is measured on Amazon, not in GA4.</h3><p>The Amazon Ads history has not been verified live in this snapshot, so no Amazon spend is shown.</p>`;
+      }
+      const pulled = new Date(amazon.pulled_at).toLocaleDateString(undefined, { dateStyle: "medium" });
+      const lead = f.active
+        ? `All Amazon ad spend sits in one advertiser account. The Amazon Ads console was read ${esc(pulled)} across all ${fmtNumber((amazon.accounts || []).length)} Lloyd Pans advertiser accounts: <strong>${esc(f.active.name)}</strong> (${esc(f.active.marketplace)}) holds the full ${fmtMoney(f.y24.spend)}, while ${f.idle.map(account => esc(account.name)).join(" and ")} recorded $0 in all ${fmtNumber(data.meta.months)} months.`
+        : `The Amazon Ads console was read ${esc(pulled)} across ${fmtNumber((amazon.accounts || []).length)} Lloyd Pans advertiser accounts and recorded no ad spend from ${esc(data.monthly[0].month)} through ${esc(data.monthly[data.monthly.length - 1].month)}.`;
+      const detail = f.top
+        ? `${esc(f.top.name)} (${esc(f.topProduct)}, ${esc(String(f.top.state || "").toLowerCase())}) took ${fmtPct(f.topShare, 0)} of 2024's spend and last delivered ${esc(f.topEnd || "early 2024")}. Spend after April 2024 totals ${fmtMoney(amazon.spend_after_2024_04_total)}, the last of it in ${esc(amazon.last_month_with_spend ? labelFromYm(data, amazon.last_month_with_spend) : "n/a")}, and nothing was spent in 2025 or 2026.${f.pre.total_spend ? ` For context, the same advertiser spent ${fmtMoney(f.pre.total_spend)} between December 2020 and December 2023.` : ""}`
+        : "";
+      return `<h3>Amazon is measured on Amazon, not in GA4.</h3>
+        <p>${lead}</p>
+        ${detail ? `<p>${detail}</p>` : ""}
+        <p>Amazon-attributed sales use Amazon's own attribution windows and include shoppers who never visited lloydpans.com, so they are shown beside, never added to, GA4 last-click revenue.</p>`;
+    }
+
+    function amazonWorkbookNote(data) {
+      const amazon = data.meta.amazon || {};
+      const rows = (amazon.validation_vs_workbook || []).filter(item => /^\d{4}-\d{2}$/.test(item.month || ""));
+      if (!rows.length) return "";
+      const spendMatches = rows.filter(item => item.spend_match);
+      const salesGaps = rows.filter(item => !item.sales_match);
+      const parts = [`The monthly workbook's Vendor Central ad tab recorded nothing after April 2024; its spend matches the console to the cent in ${fmtNumber(spendMatches.length)} of ${fmtNumber(rows.length)} overlapping months`];
+      const spendGaps = rows.filter(item => !item.spend_match);
+      if (spendGaps.length) parts.push(`${spendGaps.map(item => `${labelFromYm(data, item.month)} differs by ${fmtMoneyPrecise(Math.abs(item.spend_diff_console_minus_workbook))}`).join(", ")}`);
+      let text = parts.join(", ") + ".";
+      if (salesGaps.length) text += ` Its ad-related sales are higher than the console's by ${salesGaps.map(item => `${fmtMoney(Math.abs(item.sales_diff_console_minus_workbook))} (${labelFromYm(data, item.month).slice(0, 3)})`).join(", ")}; the cause was not established.`;
+      return text;
+    }
+
+    /* ---------- page ---------- */
+    function render(data) {
+      const app = document.getElementById("app");
+      const rows = rowsForRange(data);
+      const rangeText = rangeLabel(rows);
+      const qa = data.qa;
+      const site26 = sumSite(rowsBetween(data, "2026-01", "2026-11"));
+      const site24 = sumSite(rowsBetween(data, "2024-01", "2024-11"));
+      const captureRows26 = ratio(site26.ga4Orders, site26.magentoOrders);
+      const captureRows24 = ratio(site24.ga4Orders, site24.magentoOrders);
+      const googleMatch = qa.google_spend_api_vs_workbook;
+      const lastClickMatch = qa.paid_last_click_api_vs_workbook;
+      const ordersMatch = qa.paid_orders_vs_monthly_reports.every(item => item.api === item.reported);
+      const amazon = data.meta.amazon || {};
+      const rangeButtons = [["all", "All 35 months"], ["2024", "2024"], ["2025", "2025"], ["2026", "2026 YTD (Jan–Nov)"]]
+        .map(([id, label]) => `<button class="range-button" type="button" data-range="${id}" aria-pressed="${String(state.range === id)}">${label}</button>`).join("");
+      const campaignTabs = ["google", "microsoft"].map(id => `<button class="source-tab" type="button" data-campaign-platform="${id}" aria-pressed="${String(state.campaignPlatform === id)}">${esc(platformMeta(data, id).label)}</button>`).join("");
+      const generated = new Date(data.meta.generated_at).toLocaleString(undefined, { dateStyle: "medium", timeStyle: "short" });
+      const redditVerified = sumPlatform(data.monthly, "reddit");
+      const amazonPill = amazon.verified_live
+        ? `<span class="pill ok">✓ Amazon Ads console read live across ${fmtNumber((amazon.accounts || []).length)} advertiser accounts; last spend ${esc(amazon.last_month_with_spend ? labelFromYm(data, amazon.last_month_with_spend) : "none found")}</span>`
+        : `<span class="pill warn">! Amazon Ads history not verified live</span>`;
+
+      app.className = "";
+      app.innerHTML = `
+        <section class="hero" aria-labelledby="page-title">
+          <div>
+            <p class="eyebrow">LloydPans media review</p>
+            <h1 id="page-title">Paid advertising, three years across four platforms.</h1>
+            <p class="lede">Spend and GA4 last-click results for Google Ads, Microsoft Advertising, Amazon Ads, and Reddit Ads from January 2024 through November 2026, with the share of Magento sales GA4 actually recorded shown beside them, because last click is missing a growing portion of orders.</p>
+          </div>
+          <aside class="hero-readout">
+            <strong>${esc(rangeLabel(data.monthly))}</strong>
+            <p>Static snapshot refreshed ${esc(generated)}. Last-click revenue is GA4-recorded revenue, a floor rather than total paid-driven revenue. Amazon sales are Amazon-reported and are never added to GA4 figures.</p>
+          </aside>
+        </section>
+
+        <div class="status-line" aria-label="Data status">
+          <span class="pill ok">✓ ${fmtNumber(data.meta.months)} complete months loaded</span>
+          <span class="pill ok">✓ Google Ads spend from the Ads API; ${fmtNumber(googleMatch.months_matching_within_1usd)} of ${fmtNumber(googleMatch.months_compared)} months match the monthly reports</span>
+          <span class="pill ${ordersMatch ? "ok" : "warn"}">${ordersMatch ? "✓" : "!"} GA4 paid order counts reproduce the monthly reports for Mar–Nov 2026</span>
+          ${amazonPill}
+          <span class="pill warn">! GA4 recorded ${fmtPct(captureRows26, 0)} of Magento orders in 2026 YTD versus ${fmtPct(captureRows24, 0)} in 2024</span>
+          <span class="pill warn">! Reddit spend verified for Jun–Aug 2026 only</span>
+        </div>
+
+        <section class="controls" aria-label="Dashboard controls">
+          <div class="control-group">
+            <span class="control-label">Year</span>
+            <div class="range-options">${rangeButtons}</div>
+          </div>
+          <p class="control-hint">The year selector drives the scorecards, charts, campaign detail, Amazon, and Reddit sections. The year-over-year and GA4 capture tables always show their fixed periods.</p>
+        </section>
+
+        <section class="section" aria-labelledby="scorecard-heading">
+          <div class="section-head">
+            <div><p class="eyebrow">Platform scorecard</p><h2 id="scorecard-heading">Spend and last-click return by platform</h2></div>
+            <p class="section-note">Last-click ROAS is GA4 purchase revenue divided by ad spend, not profit. Amazon figures are Amazon-reported and excluded from the GA4 totals. The bar under each card is its share of all paid spend.</p>
+          </div>
+          <div class="cohort-grid">${scorecard(data, rows)}</div>
+        </section>
+
+        <section class="section" aria-labelledby="trend-heading">
+          <div class="section-head">
+            <div><p class="eyebrow">Monthly trend</p><h2 id="trend-heading">Spend, revenue, and return over time</h2></div>
+            <p class="section-note">The dashed line on the revenue chart is total ad spend on the same dollar axis, so the gap between bars and line is the last-click return.</p>
+          </div>
+          <div class="chart-grid">${spendChart(data, rows)}${revenueChart(data, rows)}</div>
+          <div style="margin-top:20px">${roasChart(data, rows)}</div>
+        </section>
+
+        <section class="section" aria-labelledby="yoy-heading">
+          <div class="section-head">
+            <div><p class="eyebrow">Year over year</p><h2 id="yoy-heading">January–November, three years side by side</h2></div>
+            <p class="section-note">Fixed periods so 2026 is compared with the same eleven months of 2024 and 2025. Revenue is GA4 last click, except Amazon.</p>
+          </div>
+          <div class="table-wrap"><table class="wide-table">
+            <thead>
+              <tr><th rowspan="2">Platform</th><th class="group" colspan="4">Ad spend</th><th class="group" colspan="4">Last-click revenue</th><th class="group" colspan="3">Last-click ROAS</th></tr>
+              <tr><th class="num group-start">2024</th><th class="num">2025</th><th class="num">2026</th><th class="num">2026 vs 2025</th><th class="num group-start">2024</th><th class="num">2025</th><th class="num">2026</th><th class="num">2026 vs 2025</th><th class="num group-start">2024</th><th class="num">2025</th><th class="num">2026</th></tr>
+            </thead>
+            <tbody>${yoyRows(data)}</tbody>
+          </table></div>
+          <p class="footnote">Full-year reference: total paid spend was ${fmtMoney(combine(rowsBetween(data, "2024-01", "2024-12")).spend)} in 2024 and ${fmtMoney(combine(rowsBetween(data, "2025-01", "2025-12")).spend)} in 2025. Amazon revenue is Amazon-attributed sales (platform reported), so it is not part of the web-paid subtotal.</p>
+        </section>
+
+        <section class="section" aria-labelledby="adjusted-heading"><div class="section-head"><div><p class="eyebrow">Attribution estimate · January–November only</p><h2 id="adjusted-heading">Adjusted paid revenue and web ROAS</h2></div></div><p>In 2026, estimated web ROAS is 4.13× versus 3.21× measured. That is 28.7% above measured ROAS, but 37.7% below the 2025 estimate of 6.63×. These fixed-period estimates do not change with dashboard filters.</p><div class="table-wrap"><table><thead><tr><th scope="col">January–November</th><th scope="col">2024</th><th scope="col">2025</th><th scope="col">2026</th></tr></thead><tbody><tr><th scope="row">Known web ad spend</th><td>$43,612.11</td><td>$45,425.73</td><td>$62,569.52</td></tr><tr><th scope="row">All known ad spend including Amazon</th><td>$47,015.04</td><td>$45,425.73</td><td>$62,569.52</td></tr><tr><th scope="row">GA4 orders / Magento orders</th><td>2,839 / 3,267</td><td>3,105 / 3,662</td><td>2,527 / 3,683</td></tr><tr><th scope="row">Net missed orders</th><td>428</td><td>557</td><td>1,156</td></tr><tr><th scope="row">Net untracked storefront revenue</th><td>$82,674.72</td><td>$99,350.79</td><td>$211,274.11</td></tr><tr><th scope="row">GA4 capture: orders / revenue</th><td>86.9% / 90.7%</td><td>84.8% / 89.8%</td><td>68.6% / 77.5%</td></tr><tr><th scope="row">Raw paid revenue</th><td>$266,960.50</td><td>$270,311.90</td><td>$200,779.00</td></tr><tr><th scope="row">Adjusted paid revenue</th><td>$294,252.92</td><td>$301,056.95</td><td>$258,492.07</td></tr><tr><th scope="row">Adjusted paid revenue: low–high</th><td>$280,606.71–$307,899.13</td><td>$285,684.42–$316,429.47</td><td>$229,635.53–$287,348.60</td></tr><tr><th scope="row">Raw web paid ROAS</th><td>6.12×</td><td>5.95×</td><td>3.21×</td></tr><tr><th scope="row">Adjusted web paid ROAS</th><td>6.75×</td><td>6.63×</td><td>4.13×</td></tr><tr><th scope="row">Adjusted web ROAS: low–high</th><td>6.43×–7.06×</td><td>6.29×–6.97×</td><td>3.67×–4.59×</td></tr><tr><th scope="row">Google ROAS: raw / adjusted</th><td>5.84× / 6.44×</td><td>5.86× / 6.52×</td><td>2.98× / 3.83×</td></tr><tr><th scope="row">Microsoft ROAS: raw / adjusted</th><td>7.79× / 8.56×</td><td>6.51× / 7.27×</td><td>6.10× / 7.91×</td></tr></tbody></table></div><p>For each month, allocate the Magento minus GA4 gross site revenue gap to each channel in proportion to its share of GA4 site revenue. Add allocated dollars to tracked channel revenue, sum across months, then divide by known web spend. Use unique GA4 transaction IDs vs Magento orders for the count gap, actual dollars rather than assumed basket size for the revenue gap. Low/high scenarios allocate half or 1.5 times the observed paid share of missing dollars, not half or 1.5 times total sales. These are not statistical bounds; zero paid attribution leaves raw ROAS unchanged.</p><p>High confidence in the measured gap, moderate that GA4 understates paid sales, low-to-moderate in the precise allocation and lower by platform. November 2026: 89 of 119 Apple Pay orders missed; about $17,693 of the $32,828.62 site gap. Payment method does not identify source. Direct, repeat or organic wallet buyers and differences in gross revenue measurement can make this overstate paid sales. Last click is not incremental ad lift or profit. No Amazon marketplace sales/spend in web ROAS. Reddit receives zero modeled revenue because it has zero tracked revenue; missing April 24–May 31 2026 Reddit spend could inflate ROAS.</p></section>
+<section class="section" aria-labelledby="capture-heading">
+          <div class="section-head">
+            <div><p class="eyebrow">Measurement caveat</p><h2 id="capture-heading">GA4 is missing a growing share of sales</h2></div>
+            <p class="section-note">Every last-click figure above comes from GA4. This section compares GA4 with Magento, the order system of record, for all sales, not just paid.</p>
+          </div>
+          <aside class="callout wide">
+            <h3>Treat last-click revenue as a floor.</h3>
+            <p><strong>GA4 recorded ${fmtPct(captureRows26, 1)} of Magento orders in Jan–Nov 2026</strong> versus ${fmtPct(captureRows24, 1)} in Jan–Nov 2024. The drop is a step change beginning in early 2026, and the lowest month is ${esc(data.monthly.reduce((lo, row) => ratio(row.site.ga4_orders, row.site.magento_orders) < ratio(lo.site.ga4_orders, lo.site.magento_orders) ? row : lo).month)}.</p>
+            <p>Orders GA4 never saw cannot be assigned to any channel, so paid platforms are not credited for them. Which channels those missing orders came from is not known from this data, and only the separately labeled adjusted analysis models their channel mix. The November 2026 reconciliation found Apple Pay orders were missed most often (89 of 119, 54% of the revenue gap); the cause is not yet proven.</p>
+          </aside>
+          ${captureChart(data, data.monthly)}
+          <div class="table-wrap" style="margin-top:20px"><table class="capture-table">
+            <thead><tr><th>Period</th><th>Magento orders</th><th>GA4 orders</th><th>Order capture</th><th>Orders not in GA4</th><th class="group-start">Magento revenue</th><th>GA4 revenue</th><th>Revenue capture</th><th>Revenue not in GA4</th></tr></thead>
+            <tbody>${captureRows(data)}</tbody>
+          </table></div>
+          <p class="footnote">GA4 orders are unique GA4 transaction IDs; GA4 purchase events alone overcount because they can fire more than once per order. Order counts for Oct and Nov 2026 were matched order by order in the monthly reports (195 of 301 and 315 of 465); earlier months compare counts only.</p>
+        </section>
+
+        <section class="section" aria-labelledby="campaign-heading">
+          <div class="section-head">
+            <div><p class="eyebrow">Campaign detail</p><h2 id="campaign-heading">Spend and last click by campaign</h2></div>
+            <p class="section-note">Follows ${esc(rangeText)}. Campaigns are matched by name between the ad platform and GA4; tags GA4 cannot match are grouped on their own line.</p>
+          </div>
+          <div class="source-tabs" aria-label="Choose platform for campaign detail">${campaignTabs}</div>
+          <div class="table-wrap"><table>
+            <thead><tr><th>Campaign</th><th>Spend</th><th>Clicks</th><th>CPC</th><th>Last-click orders</th><th>Last-click revenue</th><th>Last-click ROAS</th><th>Share of spend</th></tr></thead>
+            <tbody>${campaignRows(data, rows)}</tbody>
+          </table></div>
+        </section>
+
+        <section class="section split-grid" aria-labelledby="amazon-heading">
+          <div>
+            <div class="section-head"><div><p class="eyebrow">Amazon Ads</p><h2 id="amazon-heading">Amazon spend and attributed sales</h2></div></div>
+            <div class="table-wrap"><table>
+              <thead><tr><th>Month</th><th>Ad spend</th><th>Amazon-attributed sales</th><th>Amazon-reported ROAS</th><th>Clicks</th><th>Purchases</th></tr></thead>
+              <tbody>${amazonRows(rows, data)}</tbody>
+            </table></div>
+            <p class="footnote">Months with no row recorded no spend or sales. Follows ${esc(rangeText)}.</p>
+          </div>
+          <aside class="callout neutral">${amazonCallout(data)}</aside>
+        </section>
+
+        <section class="section" aria-labelledby="reddit-heading">
+          <div class="section-head">
+            <div><p class="eyebrow">Reddit Ads</p><h2 id="reddit-heading">Reddit test, April–August 2026</h2></div>
+            <p class="section-note">Follows ${esc(rangeText)}. Spend and clicks are Reddit-reported; sessions, carts, checkouts, and orders are GA4.</p>
+          </div>
+          <aside class="callout wide">
+            <h3>Reddit never produced a last-click order.</h3>
+            <p><strong>${fmtMoney(redditVerified.spend)} verified spend</strong> across June–August 2026 produced ${fmtNumber(redditVerified.sessions)} sessions tagged <code>reddit / cpc</code>, plus ${fmtNumber(redditVerified.untagged_sessions)} untagged <code>reddit / (not set)</code> sessions that were most likely paid clicks before the tagging fix. None recorded a purchase. The campaign was created April 24 and paused August 18.</p>
+            <p>Spend for April 24 through May 31 is not captured in this snapshot, so total Reddit spend is understated by that amount. Organic Reddit referrals are not paid media and are excluded. See the <a href="/LP/reddit-performance-dashboard.html">Reddit Ads performance dashboard</a> for the campaign-level detail.</p>
+          </aside>
+          <div class="table-wrap"><table class="wide-table">
+            <thead><tr><th>Month</th><th>Ad spend</th><th>Ad clicks</th><th>CPC</th><th>Tagged GA4 sessions</th><th>Likely-paid untagged sessions</th><th>Tagged add to carts</th><th>Tagged checkouts</th><th>Last-click orders</th><th>Last-click revenue</th></tr></thead>
+            <tbody>${redditRows(rows)}</tbody>
+          </table></div>
+        </section>
+
+        <section class="section split-grid" aria-labelledby="readout-heading">
+          <div>
+            <div class="section-head"><div><p class="eyebrow">What the data says</p><h2 id="readout-heading">January–November comparison</h2></div></div>
+            <ul class="insight-list">${insightItems(data)}</ul>
+          </div>
+          <aside class="callout neutral">
+            <h3>Not covered here</h3>
+            <p>Meta paid social (Instagram and Facebook) and named publisher placements such as Pizza Today are outside this dashboard's four platforms. They are covered in the <a href="/LP/2026-11-Pizza-Today/">Pizza Today Media Attribution Dashboard</a>.</p>
+          </aside>
+        </section>
+
+        <section class="section" aria-labelledby="method-heading">
+          <details>
+            <summary id="method-heading">Sources, definitions and limits</summary>
+            <div class="method-grid">
+              <div><h3>Google Ads spend</h3><p>Read directly from the Google Ads API for account ${esc(data.meta.google_ads_account)}, campaign by month. It matches the monthly workbook PPC exports within $1 in ${fmtNumber(googleMatch.months_matching_within_1usd)} of ${fmtNumber(googleMatch.months_compared)} months; the three that differ (${googleMatch.differences.map(item => `${esc(labelFromYm(data, item.ym))} by ${fmtMoneyPrecise(item.diff)}`).join(", ")}) use the API's higher final figure.</p></div>
+              <div><h3>Microsoft Advertising spend</h3><p>Taken from the Bing side of the PPC Last Click Summary tab in the monthly attribution workbook (Microsoft Advertising account ${esc(data.meta.microsoft_ads_account)}). Campaign rows sum to the sheet totals in every month. Microsoft's own conversion tracking recorded zero conversions in October 2026, so only GA4 last click is shown.</p></div>
+              <div><h3>Last click</h3><p>GA4 session source and medium of the session that purchased: Google = <code>google / cpc</code> and <code>googleads / (not set)</code>; Microsoft = <code>bing / cpc</code>; Reddit = <code>reddit / cpc</code>. Orders are unique GA4 transaction IDs and revenue is GA4 purchase revenue. Last-click totals match the monthly attribution workbook exactly in ${fmtNumber(lastClickMatch.months_matching_within_1usd)} of ${fmtNumber(lastClickMatch.months_compared)} months; in ${fmtNumber(lastClickMatch.differences.length)} months the live GA4 figure differs by between -${fmtMoney(Math.abs(Math.min(...lastClickMatch.differences.map(item => item.diff))))} and +${fmtMoney(Math.max(...lastClickMatch.differences.map(item => item.diff)))}, all within ${(Math.max(...lastClickMatch.differences.map(item => Math.abs(item.diff) / item.workbook_reported)) * 100).toFixed(1)}% of that month, and the live figure is used.</p></div>
+              <div><h3>GA4 capture</h3><p>GA4 unique orders divided by Magento orders (Total # of Sales on the Mean and Median tab), and GA4 purchase revenue divided by Magento revenue. This covers all sales, not paid only. The share of missed orders that came from paid traffic is unknown, so adjusted figures are shown separately as estimates.</p></div>
+              <div><h3>Amazon Ads</h3><p>${amazon.verified_live ? `Read ${esc(new Date(amazon.pulled_at).toLocaleDateString(undefined, { dateStyle: "medium" }))} from Amazon Ads Reporting (one-time campaign reports by month and ad product) across the ${fmtNumber((amazon.accounts || []).length)} Lloyd Pans advertiser accounts; a separate summary report ${amazon.cross_check_reconciles ? "reconciles to the monthly rows to the cent" : "was run as a cross-check"}. Sales and purchases are Amazon-attributed with Amazon's own windows. ${amazonWorkbookNote(data)}` : "Not verified live in this snapshot."}</p></div>
+              <div><h3>Reddit Ads</h3><p>Spend and clicks for June, July, and August 1–18, 2026 come from Reddit Ads exports and dashboard readouts captured in the LloydPans Reddit Ads project file (the June figure was re-added from the saved CSV: $919.38). April 24–May 31 spend is not captured. Tagged sessions are <code>reddit / cpc</code>; <code>reddit / (not set)</code> sessions were paid clicks that arrived without UTM tags.</p></div>
+              <div><h3>Reconciliation note</h3><p>The monthly attribution workbook's April 2026 total ad spend is $5,981, which equals that month's Google click total, not its cost. Google plus Microsoft cost in the same workbook is $5,471.65, and that is what this dashboard uses. Spend elsewhere differs from the workbook only where the Google API's final cost is higher, as noted above.</p></div>
+              <div><h3>Known measurement limits</h3><p>Google Ads reported conversions include non-purchase actions and are not used. Google CPC session counts are inflated in November 2026 by roughly 2,683 sessions on <code>/metalfab</code> whose originating account has not been identified, which is why sessions are not used for any return calculation. Email, Meta paid social, and publisher placements are excluded from every figure shown.</p></div>
+            </div>
+          </details>
+          <p class="footnote">Sources: GA4 Data API for LloydPans property ${esc(data.meta.ga4_property)}, Google Ads API, the monthly attribution workbooks (Microsoft spend and Magento monthly orders and revenue), the Amazon Ads console, and Reddit Ads exports. No customer or individual order data is in this page payload.</p>
+        </section>
+      `;
+
+      document.querySelectorAll("[data-range]").forEach(button => button.addEventListener("click", () => {
+        state.range = button.dataset.range;
+        render(data);
+      }));
+      document.querySelectorAll("[data-campaign-platform]").forEach(button => button.addEventListener("click", () => {
+        state.campaignPlatform = button.dataset.campaignPlatform;
+        render(data);
+      }));
+    }
+
+    let loadedData = null;
+    let lastLayoutKey = "";
+    fetch("data/lloydpans-paid-advertising-snapshot.json", { cache: "no-store" })
+      .then(response => {
+        if (!response.ok) throw new Error(`Snapshot request failed: ${response.status}`);
+        return response.json();
+      })
+      .then(data => {
+        loadedData = data;
+        lastLayoutKey = `${pageWidth()}`;
+        render(data);
+      })
+      .catch(error => {
+        const app = document.getElementById("app");
+        app.className = "error";
+        app.textContent = `Dashboard data could not load. ${error.message}`;
+      });
+
+    let resizeTimer = null;
+    window.addEventListener("resize", () => {
+      window.clearTimeout(resizeTimer);
+      resizeTimer = window.setTimeout(() => {
+        if (!loadedData) return;
+        const key = `${pageWidth()}`;
+        if (key !== lastLayoutKey) { lastLayoutKey = key; render(loadedData); }
+      }, 180);
+    });
+  </script>
+</body>
+</html>

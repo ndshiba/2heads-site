@@ -1,0 +1,6699 @@
+{
+ "meta": {
+  "generated_at": "2026-12-15T06:54:27-06:00",
+  "period_start": "2024-01",
+  "period_end": "2026-11",
+  "months": 35,
+  "amazon": {
+   "method_summary": "Amazon Ads Reporting one-time campaign reports by month and ad product across the Lloyd Pans advertiser accounts, cross-checked with a summary report.",
+   "verified_live": true,
+   "pulled_at": "2026-12-15T06:53:30-06:00",
+   "last_month_with_spend": "2024-12",
+   "annual_totals": {
+    "2024": {
+     "spend": 3404.03,
+     "sales": 28601.99,
+     "purchases": 546,
+     "clicks": 3063,
+     "impressions": 415319,
+     "roas": 8.4024
+    },
+    "2025": {
+     "spend": 0.0,
+     "sales": 0.0,
+     "purchases": 0,
+     "clicks": 0,
+     "impressions": 0,
+     "roas": null
+    },
+    "2026_ytd_through_2026-12-15": {
+     "spend": 0.0,
+     "sales": 0.0,
+     "purchases": 0,
+     "clicks": 0,
+     "impressions": 0,
+     "roas": null
+    }
+   },
+   "spend_after_2024_04_total": 80.87,
+   "accounts": [
+    {
+     "name": "Lloyd Pans",
+     "marketplace": "United States",
+     "spend": 0.0,
+     "last_month_with_spend": null
+    },
+    {
+     "name": "Lloyd Pans -- Dropship",
+     "marketplace": "United States",
+     "spend": 0.0,
+     "last_month_with_spend": null
+    },
+    {
+     "name": "LloydPans Kitchenware",
+     "marketplace": "Multiple countries",
+     "spend": 3404.03,
+     "last_month_with_spend": "2024-12"
+    }
+   ],
+   "campaigns": [
+    {
+     "name": "Pan Pizza",
+     "ad_product": "SB",
+     "state": "ARCHIVED",
+     "spend_2024": 3268.11,
+     "sales_2024": 28287.18,
+     "active_span_2024_on": "Jan 01, 2024 - Mar 16, 2024",
+     "spend_pre_2024": 45024.21
+    },
+    {
+     "name": "Deep Dish Pizza Pan",
+     "ad_product": "SP",
+     "state": "PAUSED",
+     "spend_2024": 0.0,
+     "sales_2024": 0.0,
+     "active_span_2024_on": null,
+     "spend_pre_2024": 735.24
+    },
+    {
+     "name": "Sicilian Pans",
+     "ad_product": "SP",
+     "state": "PAUSED",
+     "spend_2024": 68.59,
+     "sales_2024": 106.26,
+     "active_span_2024_on": "Mar 10, 2024 - Dec 28, 2024",
+     "spend_pre_2024": 332.97
+    },
+    {
+     "name": "Cheesecake",
+     "ad_product": "SP",
+     "state": "PAUSED",
+     "spend_2024": 67.33,
+     "sales_2024": 208.55,
+     "active_span_2024_on": "Mar 13, 2024 - Jun 24, 2024",
+     "spend_pre_2024": 0.0
+    },
+    {
+     "name": "Detroit Pans",
+     "ad_product": "SP",
+     "state": "PAUSED",
+     "spend_2024": 0.0,
+     "sales_2024": 0.0,
+     "active_span_2024_on": null,
+     "spend_pre_2024": 13.73
+    },
+    {
+     "name": "Campaign - 4/22/2022 07:16:35",
+     "ad_product": "SD",
+     "state": "ENABLED",
+     "spend_2024": 0.0,
+     "sales_2024": 0.0,
+     "active_span_2024_on": "Aug 02, 2024 - Dec 26, 2024",
+     "spend_pre_2024": 0.0
+    },
+    {
+     "name": "Deep Dish Pans",
+     "ad_product": "SP (automatic targeting)",
+     "state": "PAUSED",
+     "spend_2024": 0.0,
+     "sales_2024": null,
+     "active_span_2024_on": null,
+     "spend_pre_2024": 0.0
+    },
+    {
+     "name": null,
+     "ad_product": null,
+     "state": null,
+     "spend_2024": null,
+     "sales_2024": null,
+     "active_span_2024_on": null,
+     "spend_pre_2024": null
+    }
+   ],
+   "pre_2024_context": {
+    "window": "2020-12-17..2023-12-31 (earliest date the unified-report picker allows; 6-year lookback)",
+    "total_spend": 46106.15,
+    "total_sales": 477120.01
+   },
+   "validation_vs_workbook": [
+    {
+     "month": "2024-01",
+     "workbook_spend": 1550.65,
+     "console_spend": 1549.53,
+     "spend_diff_console_minus_workbook": -1.12,
+     "workbook_ad_related_sales": 13475.0,
+     "console_sales": 13376.22,
+     "sales_diff_console_minus_workbook": -98.78,
+     "spend_match": false,
+     "sales_match": false
+    },
+    {
+     "month": "2024-02",
+     "workbook_spend": 1449.47,
+     "console_spend": 1449.47,
+     "spend_diff_console_minus_workbook": 0.0,
+     "workbook_ad_related_sales": 12506.55,
+     "console_sales": 12170.36,
+     "sales_diff_console_minus_workbook": -336.19,
+     "spend_match": true,
+     "sales_match": false
+    },
+    {
+     "month": "2024-03",
+     "workbook_spend": 306.38,
+     "console_spend": 306.38,
+     "spend_diff_console_minus_workbook": 0.0,
+     "workbook_ad_related_sales": 3119.04,
+     "console_sales": 2782.31,
+     "sales_diff_console_minus_workbook": -336.73,
+     "spend_match": true,
+     "sales_match": false
+    },
+    {
+     "month": "2024-04",
+     "workbook_spend": 17.78,
+     "console_spend": 17.78,
+     "spend_diff_console_minus_workbook": 0.0,
+     "workbook_ad_related_sales": 106.26,
+     "console_sales": 106.26,
+     "sales_diff_console_minus_workbook": 0.0,
+     "spend_match": true,
+     "sales_match": true
+    },
+    {
+     "month": "2024-05..2026-11",
+     "workbook_spend": 0.0,
+     "workbook_ad_related_sales": 0.0,
+     "console_spend": 80.87,
+     "console_sales": 166.84,
+     "nonzero_months": [
+      "2024-05 $20.47",
+      "2024-06 $53.83",
+      "2024-09 $2.85",
+      "2024-10 $2.62",
+      "2024-12 $1.10"
+     ],
+     "note": "Workbook records nothing after 2024-04; console shows small Sponsored Products spend through 2024-12 (all in LloydPans Kitchenware, campaigns Sicilian Pans / Cheesecake) and none in 2025-2026."
+    }
+   ],
+   "cross_check_reconciles": true
+  },
+  "ga4_property": "251766040",
+  "google_ads_account": "327-251-3580",
+  "microsoft_ads_account": "X0382375"
+ },
+ "platforms": [
+  {
+   "id": "google",
+   "label": "Google Ads",
+   "color": "#3072c4"
+  },
+  {
+   "id": "microsoft",
+   "label": "Microsoft Advertising",
+   "color": "#0e7c86"
+  },
+  {
+   "id": "amazon",
+   "label": "Amazon Ads",
+   "color": "#c88418"
+  },
+  {
+   "id": "reddit",
+   "label": "Reddit Ads",
+   "color": "#9b4d96"
+  }
+ ],
+ "monthly": [
+  {
+   "ym": "2024-01",
+   "month": "Jan 2024",
+   "platforms": {
+    "google": {
+     "spend": 2961.65,
+     "clicks": 3023,
+     "impressions": 68481,
+     "sessions": 2946,
+     "add_to_carts": 424,
+     "checkouts": 199,
+     "orders": 72,
+     "revenue": 27203.59
+    },
+    "microsoft": {
+     "spend": 567.77,
+     "clicks": 768,
+     "impressions": 71235,
+     "sessions": 743,
+     "add_to_carts": 63,
+     "checkouts": 24,
+     "orders": 12,
+     "revenue": 1717.2
+    },
+    "reddit": {
+     "spend": 0.0,
+     "clicks": null,
+     "impressions": null,
+     "untagged_sessions": 0,
+     "sessions": 0,
+     "add_to_carts": 0,
+     "checkouts": 0,
+     "orders": 0,
+     "revenue": 0.0
+    },
+    "amazon": {
+     "spend": 1549.53,
+     "sales": 13376.22,
+     "purchases": 261,
+     "clicks": 1312,
+     "impressions": 141914
+    }
+   },
+   "site": {
+    "magento_orders": 356,
+    "magento_revenue": 84347.79,
+    "ga4_orders": 318,
+    "ga4_revenue": 78434.75
+   }
+  },
+  {
+   "ym": "2024-02",
+   "month": "Feb 2024",
+   "platforms": {
+    "google": {
+     "spend": 3449.23,
+     "clicks": 3466,
+     "impressions": 148146,
+     "sessions": 3347,
+     "add_to_carts": 432,
+     "checkouts": 189,
+     "orders": 64,
+     "revenue": 15862.66
+    },
+    "microsoft": {
+     "spend": 608.61,
+     "clicks": 1115,
+     "impressions": 119045,
+     "sessions": 954,
+     "add_to_carts": 48,
+     "checkouts": 23,
+     "orders": 10,
+     "revenue": 1984.77
+    },
+    "reddit": {
+     "spend": 0.0,
+     "clicks": null,
+     "impressions": null,
+     "untagged_sessions": 0,
+     "sessions": 0,
+     "add_to_carts": 0,
+     "checkouts": 0,
+     "orders": 0,
+     "revenue": 0.0
+    },
+    "amazon": {
+     "spend": 1449.47,
+     "sales": 12170.36,
+     "purchases": 239,
+     "clicks": 1301,
+     "impressions": 152414
+    }
+   },
+   "site": {
+    "magento_orders": 313,
+    "magento_revenue": 72408.11,
+    "ga4_orders": 268,
+    "ga4_revenue": 60568.94
+   }
+  },
+  {
+   "ym": "2024-03",
+   "month": "Mar 2024",
+   "platforms": {
+    "google": {
+     "spend": 3673.71,
+     "clicks": 4271,
+     "impressions": 277307,
+     "sessions": 4382,
+     "add_to_carts": 537,
+     "checkouts": 233,
+     "orders": 77,
+     "revenue": 25586.24
+    },
+    "microsoft": {
+     "spend": 580.49,
+     "clicks": 1093,
+     "impressions": 128406,
+     "sessions": 1099,
+     "add_to_carts": 101,
+     "checkouts": 41,
+     "orders": 21,
+     "revenue": 9910.24
+    },
+    "reddit": {
+     "spend": 0.0,
+     "clicks": null,
+     "impressions": null,
+     "untagged_sessions": 0,
+     "sessions": 0,
+     "add_to_carts": 0,
+     "checkouts": 0,
+     "orders": 0,
+     "revenue": 0.0
+    },
+    "amazon": {
+     "spend": 306.38,
+     "sales": 2782.31,
+     "purchases": 40,
+     "clicks": 282,
+     "impressions": 57825
+    }
+   },
+   "site": {
+    "magento_orders": 414,
+    "magento_revenue": 133613.24,
+    "ga4_orders": 347,
+    "ga4_revenue": 119934.49
+   }
+  },
+  {
+   "ym": "2024-04",
+   "month": "Apr 2024",
+   "platforms": {
+    "google": {
+     "spend": 2886.25,
+     "clicks": 4579,
+     "impressions": 277636,
+     "sessions": 4664,
+     "add_to_carts": 503,
+     "checkouts": 199,
+     "orders": 80,
+     "revenue": 17020.61
+    },
+    "microsoft": {
+     "spend": 572.2,
+     "clicks": 1208,
+     "impressions": 106916,
+     "sessions": 1155,
+     "add_to_carts": 77,
+     "checkouts": 32,
+     "orders": 16,
+     "revenue": 6957.82
+    },
+    "reddit": {
+     "spend": 0.0,
+     "clicks": null,
+     "impressions": null,
+     "untagged_sessions": 0,
+     "sessions": 0,
+     "add_to_carts": 0,
+     "checkouts": 0,
+     "orders": 0,
+     "revenue": 0.0
+    },
+    "amazon": {
+     "spend": 17.78,
+     "sales": 106.26,
+     "purchases": 2,
+     "clicks": 36,
+     "impressions": 7978
+    }
+   },
+   "site": {
+    "magento_orders": 317,
+    "magento_revenue": 97843.0,
+    "ga4_orders": 283,
+    "ga4_revenue": 91501.94
+   }
+  },
+  {
+   "ym": "2024-05",
+   "month": "May 2024",
+   "platforms": {
+    "google": {
+     "spend": 2766.32,
+     "clicks": 4379,
+     "impressions": 252171,
+     "sessions": 4326,
+     "add_to_carts": 415,
+     "checkouts": 169,
+     "orders": 61,
+     "revenue": 19483.11
+    },
+    "microsoft": {
+     "spend": 555.96,
+     "clicks": 1194,
+     "impressions": 93078,
+     "sessions": 1139,
+     "add_to_carts": 73,
+     "checkouts": 19,
+     "orders": 8,
+     "revenue": 2251.49
+    },
+    "reddit": {
+     "spend": 0.0,
+     "clicks": null,
+     "impressions": null,
+     "untagged_sessions": 0,
+     "sessions": 0,
+     "add_to_carts": 0,
+     "checkouts": 0,
+     "orders": 0,
+     "revenue": 0.0
+    },
+    "amazon": {
+     "spend": 20.47,
+     "sales": 0.0,
+     "purchases": 0,
+     "clicks": 44,
+     "impressions": 8291
+    }
+   },
+   "site": {
+    "magento_orders": 240,
+    "magento_revenue": 64529.67,
+    "ga4_orders": 207,
+    "ga4_revenue": 60206.64
+   }
+  },
+  {
+   "ym": "2024-06",
+   "month": "Jun 2024",
+   "platforms": {
+    "google": {
+     "spend": 2876.29,
+     "clicks": 4519,
+     "impressions": 220466,
+     "sessions": 4543,
+     "add_to_carts": 411,
+     "checkouts": 196,
+     "orders": 59,
+     "revenue": 19413.67
+    },
+    "microsoft": {
+     "spend": 557.12,
+     "clicks": 837,
+     "impressions": 107137,
+     "sessions": 794,
+     "add_to_carts": 88,
+     "checkouts": 30,
+     "orders": 14,
+     "revenue": 5687.63
+    },
+    "reddit": {
+     "spend": 0.0,
+     "clicks": null,
+     "impressions": null,
+     "untagged_sessions": 0,
+     "sessions": 0,
+     "add_to_carts": 0,
+     "checkouts": 0,
+     "orders": 0,
+     "revenue": 0.0
+    },
+    "amazon": {
+     "spend": 53.83,
+     "sales": 166.84,
+     "purchases": 4,
+     "clicks": 76,
+     "impressions": 44753
+    }
+   },
+   "site": {
+    "magento_orders": 256,
+    "magento_revenue": 80749.02,
+    "ga4_orders": 218,
+    "ga4_revenue": 71779.71
+   }
+  },
+  {
+   "ym": "2024-07",
+   "month": "Jul 2024",
+   "platforms": {
+    "google": {
+     "spend": 3854.77,
+     "clicks": 5130,
+     "impressions": 380971,
+     "sessions": 5023,
+     "add_to_carts": 405,
+     "checkouts": 213,
+     "orders": 70,
+     "revenue": 24449.36
+    },
+    "microsoft": {
+     "spend": 528.67,
+     "clicks": 923,
+     "impressions": 171746,
+     "sessions": 786,
+     "add_to_carts": 43,
+     "checkouts": 26,
+     "orders": 13,
+     "revenue": 2776.5
+    },
+    "reddit": {
+     "spend": 0.0,
+     "clicks": null,
+     "impressions": null,
+     "untagged_sessions": 0,
+     "sessions": 0,
+     "add_to_carts": 0,
+     "checkouts": 0,
+     "orders": 0,
+     "revenue": 0.0
+    },
+    "amazon": {
+     "spend": 0.0,
+     "sales": 0.0,
+     "purchases": 0,
+     "clicks": 0,
+     "impressions": 0
+    }
+   },
+   "site": {
+    "magento_orders": 246,
+    "magento_revenue": 69611.16,
+    "ga4_orders": 208,
+    "ga4_revenue": 61903.94
+   }
+  },
+  {
+   "ym": "2024-08",
+   "month": "Aug 2024",
+   "platforms": {
+    "google": {
+     "spend": 3935.93,
+     "clicks": 5483,
+     "impressions": 386649,
+     "sessions": 5332,
+     "add_to_carts": 453,
+     "checkouts": 188,
+     "orders": 61,
+     "revenue": 13746.1
+    },
+    "microsoft": {
+     "spend": 553.73,
+     "clicks": 968,
+     "impressions": 223492,
+     "sessions": 776,
+     "add_to_carts": 61,
+     "checkouts": 24,
+     "orders": 13,
+     "revenue": 8941.13
+    },
+    "reddit": {
+     "spend": 0.0,
+     "clicks": null,
+     "impressions": null,
+     "untagged_sessions": 0,
+     "sessions": 0,
+     "add_to_carts": 0,
+     "checkouts": 0,
+     "orders": 0,
+     "revenue": 0.0
+    },
+    "amazon": {
+     "spend": 0.0,
+     "sales": 0.0,
+     "purchases": 0,
+     "clicks": 0,
+     "impressions": 11
+    }
+   },
+   "site": {
+    "magento_orders": 222,
+    "magento_revenue": 56095.29,
+    "ga4_orders": 199,
+    "ga4_revenue": 53391.29
+   }
+  },
+  {
+   "ym": "2024-09",
+   "month": "Sep 2024",
+   "platforms": {
+    "google": {
+     "spend": 3758.42,
+     "clicks": 5259,
+     "impressions": 352215,
+     "sessions": 5364,
+     "add_to_carts": 432,
+     "checkouts": 28,
+     "orders": 50,
+     "revenue": 13686.58
+    },
+    "microsoft": {
+     "spend": 593.86,
+     "clicks": 844,
+     "impressions": 166989,
+     "sessions": 727,
+     "add_to_carts": 48,
+     "checkouts": 4,
+     "orders": 8,
+     "revenue": 3550.98
+    },
+    "reddit": {
+     "spend": 0.0,
+     "clicks": null,
+     "impressions": null,
+     "untagged_sessions": 0,
+     "sessions": 0,
+     "add_to_carts": 0,
+     "checkouts": 0,
+     "orders": 0,
+     "revenue": 0.0
+    },
+    "amazon": {
+     "spend": 2.85,
+     "sales": 0.0,
+     "purchases": 0,
+     "clicks": 5,
+     "impressions": 768
+    }
+   },
+   "site": {
+    "magento_orders": 221,
+    "magento_revenue": 57532.86,
+    "ga4_orders": 191,
+    "ga4_revenue": 49742.44
+   }
+  },
+  {
+   "ym": "2024-10",
+   "month": "Oct 2024",
+   "platforms": {
+    "google": {
+     "spend": 3607.4,
+     "clicks": 5300,
+     "impressions": 277391,
+     "sessions": 5322,
+     "add_to_carts": 461,
+     "checkouts": 26,
+     "orders": 62,
+     "revenue": 14310.11
+    },
+    "microsoft": {
+     "spend": 605.69,
+     "clicks": 831,
+     "impressions": 218594,
+     "sessions": 717,
+     "add_to_carts": 57,
+     "checkouts": 3,
+     "orders": 15,
+     "revenue": 2697.27
+    },
+    "reddit": {
+     "spend": 0.0,
+     "clicks": null,
+     "impressions": null,
+     "untagged_sessions": 0,
+     "sessions": 0,
+     "add_to_carts": 0,
+     "checkouts": 0,
+     "orders": 0,
+     "revenue": 0.0
+    },
+    "amazon": {
+     "spend": 2.62,
+     "sales": 0.0,
+     "purchases": 0,
+     "clicks": 5,
+     "impressions": 745
+    }
+   },
+   "site": {
+    "magento_orders": 270,
+    "magento_revenue": 68080.73,
+    "ga4_orders": 240,
+    "ga4_revenue": 61911.04
+   }
+  },
+  {
+   "ym": "2024-11",
+   "month": "Nov 2024",
+   "platforms": {
+    "google": {
+     "spend": 3539.95,
+     "clicks": 5649,
+     "impressions": 238428,
+     "sessions": 5945,
+     "add_to_carts": 704,
+     "checkouts": 262,
+     "orders": 101,
+     "revenue": 27092.08
+    },
+    "microsoft": {
+     "spend": 578.09,
+     "clicks": 895,
+     "impressions": 189245,
+     "sessions": 735,
+     "add_to_carts": 87,
+     "checkouts": 41,
+     "orders": 15,
+     "revenue": 2631.36
+    },
+    "reddit": {
+     "spend": 0.0,
+     "clicks": null,
+     "impressions": null,
+     "untagged_sessions": 0,
+     "sessions": 0,
+     "add_to_carts": 0,
+     "checkouts": 0,
+     "orders": 0,
+     "revenue": 0.0
+    },
+    "amazon": {
+     "spend": 0.0,
+     "sales": 0.0,
+     "purchases": 0,
+     "clicks": 0,
+     "impressions": 0
+    }
+   },
+   "site": {
+    "magento_orders": 412,
+    "magento_revenue": 101485.2,
+    "ga4_orders": 360,
+    "ga4_revenue": 94246.17
+   }
+  },
+  {
+   "ym": "2024-12",
+   "month": "Dec 2024",
+   "platforms": {
+    "google": {
+     "spend": 3630.91,
+     "clicks": 5523,
+     "impressions": 240463,
+     "sessions": 6053,
+     "add_to_carts": 661,
+     "checkouts": 295,
+     "orders": 95,
+     "revenue": 22205.87
+    },
+    "microsoft": {
+     "spend": 600.23,
+     "clicks": 1159,
+     "impressions": 228124,
+     "sessions": 995,
+     "add_to_carts": 54,
+     "checkouts": 25,
+     "orders": 14,
+     "revenue": 1947.44
+    },
+    "reddit": {
+     "spend": 0.0,
+     "clicks": null,
+     "impressions": null,
+     "untagged_sessions": 0,
+     "sessions": 0,
+     "add_to_carts": 0,
+     "checkouts": 0,
+     "orders": 0,
+     "revenue": 0.0
+    },
+    "amazon": {
+     "spend": 1.1,
+     "sales": 0.0,
+     "purchases": 0,
+     "clicks": 2,
+     "impressions": 620
+    }
+   },
+   "site": {
+    "magento_orders": 497,
+    "magento_revenue": 99076.05,
+    "ga4_orders": 406,
+    "ga4_revenue": 86350.39
+   }
+  },
+  {
+   "ym": "2025-01",
+   "month": "Jan 2025",
+   "platforms": {
+    "google": {
+     "spend": 3828.03,
+     "clicks": 5883,
+     "impressions": 244128,
+     "sessions": 6303,
+     "add_to_carts": 637,
+     "checkouts": 239,
+     "orders": 73,
+     "revenue": 13918.67
+    },
+    "microsoft": {
+     "spend": 607.82,
+     "clicks": 1391,
+     "impressions": 329327,
+     "sessions": 1160,
+     "add_to_carts": 69,
+     "checkouts": 21,
+     "orders": 10,
+     "revenue": 5222.25
+    },
+    "reddit": {
+     "spend": 0.0,
+     "clicks": null,
+     "impressions": null,
+     "untagged_sessions": 0,
+     "sessions": 0,
+     "add_to_carts": 0,
+     "checkouts": 0,
+     "orders": 0,
+     "revenue": 0.0
+    },
+    "amazon": {
+     "spend": 0.0,
+     "sales": 0.0,
+     "purchases": 0,
+     "clicks": 0,
+     "impressions": 0
+    }
+   },
+   "site": {
+    "magento_orders": 322,
+    "magento_revenue": 70148.37,
+    "ga4_orders": 269,
+    "ga4_revenue": 60433.38
+   }
+  },
+  {
+   "ym": "2025-02",
+   "month": "Feb 2025",
+   "platforms": {
+    "google": {
+     "spend": 3023.92,
+     "clicks": 4982,
+     "impressions": 192346,
+     "sessions": 5509,
+     "add_to_carts": 549,
+     "checkouts": 203,
+     "orders": 59,
+     "revenue": 19926.79
+    },
+    "microsoft": {
+     "spend": 607.88,
+     "clicks": 1469,
+     "impressions": 310585,
+     "sessions": 1228,
+     "add_to_carts": 61,
+     "checkouts": 28,
+     "orders": 11,
+     "revenue": 2458.2
+    },
+    "reddit": {
+     "spend": 0.0,
+     "clicks": null,
+     "impressions": null,
+     "untagged_sessions": 0,
+     "sessions": 0,
+     "add_to_carts": 0,
+     "checkouts": 0,
+     "orders": 0,
+     "revenue": 0.0
+    },
+    "amazon": {
+     "spend": 0.0,
+     "sales": 0.0,
+     "purchases": 0,
+     "clicks": 0,
+     "impressions": 0
+    }
+   },
+   "site": {
+    "magento_orders": 264,
+    "magento_revenue": 61511.77,
+    "ga4_orders": 222,
+    "ga4_revenue": 53841.44
+   }
+  },
+  {
+   "ym": "2025-03",
+   "month": "Mar 2025",
+   "platforms": {
+    "google": {
+     "spend": 3088.96,
+     "clicks": 4933,
+     "impressions": 190911,
+     "sessions": 5522,
+     "add_to_carts": 550,
+     "checkouts": 181,
+     "orders": 70,
+     "revenue": 18147.77
+    },
+    "microsoft": {
+     "spend": 524.85,
+     "clicks": 1231,
+     "impressions": 151752,
+     "sessions": 1059,
+     "add_to_carts": 85,
+     "checkouts": 28,
+     "orders": 8,
+     "revenue": 3141.81
+    },
+    "reddit": {
+     "spend": 0.0,
+     "clicks": null,
+     "impressions": null,
+     "untagged_sessions": 0,
+     "sessions": 0,
+     "add_to_carts": 0,
+     "checkouts": 0,
+     "orders": 0,
+     "revenue": 0.0
+    },
+    "amazon": {
+     "spend": 0.0,
+     "sales": 0.0,
+     "purchases": 0,
+     "clicks": 0,
+     "impressions": 0
+    }
+   },
+   "site": {
+    "magento_orders": 306,
+    "magento_revenue": 79953.05,
+    "ga4_orders": 250,
+    "ga4_revenue": 72563.52
+   }
+  },
+  {
+   "ym": "2025-04",
+   "month": "Apr 2025",
+   "platforms": {
+    "google": {
+     "spend": 2905.35,
+     "clicks": 4488,
+     "impressions": 171520,
+     "sessions": 4838,
+     "add_to_carts": 515,
+     "checkouts": 197,
+     "orders": 69,
+     "revenue": 21079.2
+    },
+    "microsoft": {
+     "spend": 606.62,
+     "clicks": 1346,
+     "impressions": 195814,
+     "sessions": 1191,
+     "add_to_carts": 105,
+     "checkouts": 28,
+     "orders": 14,
+     "revenue": 5495.98
+    },
+    "reddit": {
+     "spend": 0.0,
+     "clicks": null,
+     "impressions": null,
+     "untagged_sessions": 0,
+     "sessions": 0,
+     "add_to_carts": 0,
+     "checkouts": 0,
+     "orders": 0,
+     "revenue": 0.0
+    },
+    "amazon": {
+     "spend": 0.0,
+     "sales": 0.0,
+     "purchases": 0,
+     "clicks": 0,
+     "impressions": 0
+    }
+   },
+   "site": {
+    "magento_orders": 253,
+    "magento_revenue": 92826.79,
+    "ga4_orders": 214,
+    "ga4_revenue": 85754.15
+   }
+  },
+  {
+   "ym": "2025-05",
+   "month": "May 2025",
+   "platforms": {
+    "google": {
+     "spend": 2876.52,
+     "clicks": 4947,
+     "impressions": 179793,
+     "sessions": 5037,
+     "add_to_carts": 417,
+     "checkouts": 170,
+     "orders": 59,
+     "revenue": 19152.13
+    },
+    "microsoft": {
+     "spend": 608.2,
+     "clicks": 1269,
+     "impressions": 200218,
+     "sessions": 1185,
+     "add_to_carts": 113,
+     "checkouts": 17,
+     "orders": 8,
+     "revenue": 2793.03
+    },
+    "reddit": {
+     "spend": 0.0,
+     "clicks": null,
+     "impressions": null,
+     "untagged_sessions": 0,
+     "sessions": 0,
+     "add_to_carts": 0,
+     "checkouts": 0,
+     "orders": 0,
+     "revenue": 0.0
+    },
+    "amazon": {
+     "spend": 0.0,
+     "sales": 0.0,
+     "purchases": 0,
+     "clicks": 0,
+     "impressions": 0
+    }
+   },
+   "site": {
+    "magento_orders": 275,
+    "magento_revenue": 72270.65,
+    "ga4_orders": 239,
+    "ga4_revenue": 63838.44
+   }
+  },
+  {
+   "ym": "2025-06",
+   "month": "Jun 2025",
+   "platforms": {
+    "google": {
+     "spend": 2638.37,
+     "clicks": 4546,
+     "impressions": 185305,
+     "sessions": 4878,
+     "add_to_carts": 462,
+     "checkouts": 184,
+     "orders": 66,
+     "revenue": 17781.13
+    },
+    "microsoft": {
+     "spend": 594.87,
+     "clicks": 1269,
+     "impressions": 224466,
+     "sessions": 1199,
+     "add_to_carts": 84,
+     "checkouts": 29,
+     "orders": 13,
+     "revenue": 2354.12
+    },
+    "reddit": {
+     "spend": 0.0,
+     "clicks": null,
+     "impressions": null,
+     "untagged_sessions": 0,
+     "sessions": 0,
+     "add_to_carts": 0,
+     "checkouts": 0,
+     "orders": 0,
+     "revenue": 0.0
+    },
+    "amazon": {
+     "spend": 0.0,
+     "sales": 0.0,
+     "purchases": 0,
+     "clicks": 0,
+     "impressions": 0
+    }
+   },
+   "site": {
+    "magento_orders": 262,
+    "magento_revenue": 58478.0,
+    "ga4_orders": 234,
+    "ga4_revenue": 54451.86
+   }
+  },
+  {
+   "ym": "2025-07",
+   "month": "Jul 2025",
+   "platforms": {
+    "google": {
+     "spend": 3817.06,
+     "clicks": 5625,
+     "impressions": 236160,
+     "sessions": 5645,
+     "add_to_carts": 568,
+     "checkouts": 224,
+     "orders": 84,
+     "revenue": 20564.9
+    },
+    "microsoft": {
+     "spend": 606.0,
+     "clicks": 1310,
+     "impressions": 210269,
+     "sessions": 1191,
+     "add_to_carts": 86,
+     "checkouts": 37,
+     "orders": 14,
+     "revenue": 3605.52
+    },
+    "reddit": {
+     "spend": 0.0,
+     "clicks": null,
+     "impressions": null,
+     "untagged_sessions": 0,
+     "sessions": 0,
+     "add_to_carts": 0,
+     "checkouts": 0,
+     "orders": 0,
+     "revenue": 0.0
+    },
+    "amazon": {
+     "spend": 0.0,
+     "sales": 0.0,
+     "purchases": 0,
+     "clicks": 0,
+     "impressions": 0
+    }
+   },
+   "site": {
+    "magento_orders": 429,
+    "magento_revenue": 111210.72,
+    "ga4_orders": 369,
+    "ga4_revenue": 99423.27
+   }
+  },
+  {
+   "ym": "2025-08",
+   "month": "Aug 2025",
+   "platforms": {
+    "google": {
+     "spend": 3868.18,
+     "clicks": 5947,
+     "impressions": 244554,
+     "sessions": 6283,
+     "add_to_carts": 546,
+     "checkouts": 196,
+     "orders": 71,
+     "revenue": 21438.3
+    },
+    "microsoft": {
+     "spend": 597.14,
+     "clicks": 1267,
+     "impressions": 200997,
+     "sessions": 1113,
+     "add_to_carts": 59,
+     "checkouts": 18,
+     "orders": 10,
+     "revenue": 6533.15
+    },
+    "reddit": {
+     "spend": 0.0,
+     "clicks": null,
+     "impressions": null,
+     "untagged_sessions": 0,
+     "sessions": 0,
+     "add_to_carts": 0,
+     "checkouts": 0,
+     "orders": 0,
+     "revenue": 0.0
+    },
+    "amazon": {
+     "spend": 0.0,
+     "sales": 0.0,
+     "purchases": 0,
+     "clicks": 0,
+     "impressions": 0
+    }
+   },
+   "site": {
+    "magento_orders": 266,
+    "magento_revenue": 85296.26,
+    "ga4_orders": 229,
+    "ga4_revenue": 76852.72
+   }
+  },
+  {
+   "ym": "2025-09",
+   "month": "Sep 2025",
+   "platforms": {
+    "google": {
+     "spend": 4399.86,
+     "clicks": 6343,
+     "impressions": 265816,
+     "sessions": 6500,
+     "add_to_carts": 548,
+     "checkouts": 215,
+     "orders": 64,
+     "revenue": 18316.12
+    },
+    "microsoft": {
+     "spend": 590.9,
+     "clicks": 1251,
+     "impressions": 194498,
+     "sessions": 1084,
+     "add_to_carts": 52,
+     "checkouts": 24,
+     "orders": 6,
+     "revenue": 684.16
+    },
+    "reddit": {
+     "spend": 0.0,
+     "clicks": null,
+     "impressions": null,
+     "untagged_sessions": 0,
+     "sessions": 0,
+     "add_to_carts": 0,
+     "checkouts": 0,
+     "orders": 0,
+     "revenue": 0.0
+    },
+    "amazon": {
+     "spend": 0.0,
+     "sales": 0.0,
+     "purchases": 0,
+     "clicks": 0,
+     "impressions": 0
+    }
+   },
+   "site": {
+    "magento_orders": 273,
+    "magento_revenue": 72270.2,
+    "ga4_orders": 239,
+    "ga4_revenue": 67370.91
+   }
+  },
+  {
+   "ym": "2025-10",
+   "month": "Oct 2025",
+   "platforms": {
+    "google": {
+     "spend": 4592.53,
+     "clicks": 6823,
+     "impressions": 280019,
+     "sessions": 7029,
+     "add_to_carts": 713,
+     "checkouts": 314,
+     "orders": 98,
+     "revenue": 32937.77
+    },
+    "microsoft": {
+     "spend": 606.07,
+     "clicks": 1385,
+     "impressions": 186541,
+     "sessions": 1240,
+     "add_to_carts": 103,
+     "checkouts": 33,
+     "orders": 17,
+     "revenue": 7386.34
+    },
+    "reddit": {
+     "spend": 0.0,
+     "clicks": null,
+     "impressions": null,
+     "untagged_sessions": 0,
+     "sessions": 0,
+     "add_to_carts": 0,
+     "checkouts": 0,
+     "orders": 0,
+     "revenue": 0.0
+    },
+    "amazon": {
+     "spend": 0.0,
+     "sales": 0.0,
+     "purchases": 0,
+     "clicks": 0,
+     "impressions": 0
+    }
+   },
+   "site": {
+    "magento_orders": 548,
+    "magento_revenue": 158706.56,
+    "ga4_orders": 454,
+    "ga4_revenue": 141591.18
+   }
+  },
+  {
+   "ym": "2025-11",
+   "month": "Nov 2025",
+   "platforms": {
+    "google": {
+     "spend": 3840.81,
+     "clicks": 6490,
+     "impressions": 290598,
+     "sessions": 6959,
+     "add_to_carts": 705,
+     "checkouts": 308,
+     "orders": 100,
+     "revenue": 24434.33
+    },
+    "microsoft": {
+     "spend": 595.79,
+     "clicks": 1403,
+     "impressions": 165309,
+     "sessions": 1427,
+     "add_to_carts": 82,
+     "checkouts": 32,
+     "orders": 12,
+     "revenue": 2940.23
+    },
+    "reddit": {
+     "spend": 0.0,
+     "clicks": null,
+     "impressions": null,
+     "untagged_sessions": 0,
+     "sessions": 0,
+     "add_to_carts": 0,
+     "checkouts": 0,
+     "orders": 0,
+     "revenue": 0.0
+    },
+    "amazon": {
+     "spend": 0.0,
+     "sales": 0.0,
+     "purchases": 0,
+     "clicks": 0,
+     "impressions": 0
+    }
+   },
+   "site": {
+    "magento_orders": 464,
+    "magento_revenue": 111860.13,
+    "ga4_orders": 386,
+    "ga4_revenue": 99060.84
+   }
+  },
+  {
+   "ym": "2025-12",
+   "month": "Dec 2025",
+   "platforms": {
+    "google": {
+     "spend": 5142.99,
+     "clicks": 7355,
+     "impressions": 269073,
+     "sessions": 7865,
+     "add_to_carts": 791,
+     "checkouts": 346,
+     "orders": 102,
+     "revenue": 28977.42
+    },
+    "microsoft": {
+     "spend": 608.04,
+     "clicks": 1385,
+     "impressions": 155971,
+     "sessions": 1452,
+     "add_to_carts": 100,
+     "checkouts": 42,
+     "orders": 16,
+     "revenue": 6836.45
+    },
+    "reddit": {
+     "spend": 0.0,
+     "clicks": null,
+     "impressions": null,
+     "untagged_sessions": 0,
+     "sessions": 0,
+     "add_to_carts": 0,
+     "checkouts": 0,
+     "orders": 0,
+     "revenue": 0.0
+    },
+    "amazon": {
+     "spend": 0.0,
+     "sales": 0.0,
+     "purchases": 0,
+     "clicks": 0,
+     "impressions": 0
+    }
+   },
+   "site": {
+    "magento_orders": 508,
+    "magento_revenue": 99194.24,
+    "ga4_orders": 420,
+    "ga4_revenue": 87746.07
+   }
+  },
+  {
+   "ym": "2026-01",
+   "month": "Jan 2026",
+   "platforms": {
+    "google": {
+     "spend": 5279.38,
+     "clicks": 6225,
+     "impressions": 207103,
+     "sessions": 6712,
+     "add_to_carts": 558,
+     "checkouts": 222,
+     "orders": 71,
+     "revenue": 20362.61
+    },
+    "microsoft": {
+     "spend": 607.72,
+     "clicks": 1666,
+     "impressions": 247620,
+     "sessions": 1721,
+     "add_to_carts": 105,
+     "checkouts": 24,
+     "orders": 12,
+     "revenue": 7032.82
+    },
+    "reddit": {
+     "spend": 0.0,
+     "clicks": null,
+     "impressions": null,
+     "untagged_sessions": 0,
+     "sessions": 0,
+     "add_to_carts": 0,
+     "checkouts": 0,
+     "orders": 0,
+     "revenue": 0.0
+    },
+    "amazon": {
+     "spend": 0.0,
+     "sales": 0.0,
+     "purchases": 0,
+     "clicks": 0,
+     "impressions": 0
+    }
+   },
+   "site": {
+    "magento_orders": 335,
+    "magento_revenue": 92709.7,
+    "ga4_orders": 247,
+    "ga4_revenue": 69899.15
+   }
+  },
+  {
+   "ym": "2026-02",
+   "month": "Feb 2026",
+   "platforms": {
+    "google": {
+     "spend": 4519.84,
+     "clicks": 6009,
+     "impressions": 189920,
+     "sessions": 6654,
+     "add_to_carts": 0,
+     "checkouts": 139,
+     "orders": 52,
+     "revenue": 13514.91
+    },
+    "microsoft": {
+     "spend": 607.08,
+     "clicks": 1626,
+     "impressions": 239933,
+     "sessions": 1533,
+     "add_to_carts": 0,
+     "checkouts": 8,
+     "orders": 1,
+     "revenue": 119.6
+    },
+    "reddit": {
+     "spend": 0.0,
+     "clicks": null,
+     "impressions": null,
+     "untagged_sessions": 0,
+     "sessions": 0,
+     "add_to_carts": 0,
+     "checkouts": 0,
+     "orders": 0,
+     "revenue": 0.0
+    },
+    "amazon": {
+     "spend": 0.0,
+     "sales": 0.0,
+     "purchases": 0,
+     "clicks": 0,
+     "impressions": 0
+    }
+   },
+   "site": {
+    "magento_orders": 264,
+    "magento_revenue": 55730.06,
+    "ga4_orders": 166,
+    "ga4_revenue": 39734.62
+   }
+  },
+  {
+   "ym": "2026-03",
+   "month": "Mar 2026",
+   "platforms": {
+    "google": {
+     "spend": 4841.57,
+     "clicks": 5719,
+     "impressions": 191902,
+     "sessions": 6248,
+     "add_to_carts": 0,
+     "checkouts": 163,
+     "orders": 79,
+     "revenue": 20558.61
+    },
+    "microsoft": {
+     "spend": 605.42,
+     "clicks": 1505,
+     "impressions": 223456,
+     "sessions": 1332,
+     "add_to_carts": 0,
+     "checkouts": 17,
+     "orders": 8,
+     "revenue": 3686.04
+    },
+    "reddit": {
+     "spend": 0.0,
+     "clicks": null,
+     "impressions": null,
+     "untagged_sessions": 0,
+     "sessions": 0,
+     "add_to_carts": 0,
+     "checkouts": 0,
+     "orders": 0,
+     "revenue": 0.0
+    },
+    "amazon": {
+     "spend": 0.0,
+     "sales": 0.0,
+     "purchases": 0,
+     "clicks": 0,
+     "impressions": 0
+    }
+   },
+   "site": {
+    "magento_orders": 324,
+    "magento_revenue": 78743.24,
+    "ga4_orders": 219,
+    "ga4_revenue": 59520.5
+   }
+  },
+  {
+   "ym": "2026-04",
+   "month": "Apr 2026",
+   "platforms": {
+    "google": {
+     "spend": 4864.17,
+     "clicks": 5981,
+     "impressions": 199157,
+     "sessions": 6328,
+     "add_to_carts": 0,
+     "checkouts": 168,
+     "orders": 66,
+     "revenue": 25680.4
+    },
+    "microsoft": {
+     "spend": 607.48,
+     "clicks": 1556,
+     "impressions": 198881,
+     "sessions": 1422,
+     "add_to_carts": 0,
+     "checkouts": 21,
+     "orders": 8,
+     "revenue": 1911.42
+    },
+    "reddit": {
+     "spend": null,
+     "clicks": null,
+     "impressions": null,
+     "untagged_sessions": 0,
+     "sessions": 0,
+     "add_to_carts": 0,
+     "checkouts": 0,
+     "orders": 0,
+     "revenue": 0.0
+    },
+    "amazon": {
+     "spend": 0.0,
+     "sales": 0.0,
+     "purchases": 0,
+     "clicks": 0,
+     "impressions": 0
+    }
+   },
+   "site": {
+    "magento_orders": 309,
+    "magento_revenue": 90959.28,
+    "ga4_orders": 217,
+    "ga4_revenue": 76657.12
+   }
+  },
+  {
+   "ym": "2026-05",
+   "month": "May 2026",
+   "platforms": {
+    "google": {
+     "spend": 4864.73,
+     "clicks": 5621,
+     "impressions": 216887,
+     "sessions": 6026,
+     "add_to_carts": 0,
+     "checkouts": 139,
+     "orders": 67,
+     "revenue": 13504.53
+    },
+    "microsoft": {
+     "spend": 606.33,
+     "clicks": 1477,
+     "impressions": 173615,
+     "sessions": 1334,
+     "add_to_carts": 0,
+     "checkouts": 29,
+     "orders": 16,
+     "revenue": 5649.43
+    },
+    "reddit": {
+     "spend": null,
+     "clicks": null,
+     "impressions": null,
+     "untagged_sessions": 385,
+     "sessions": 0,
+     "add_to_carts": 0,
+     "checkouts": 0,
+     "orders": 0,
+     "revenue": 0.0
+    },
+    "amazon": {
+     "spend": 0.0,
+     "sales": 0.0,
+     "purchases": 0,
+     "clicks": 0,
+     "impressions": 0
+    }
+   },
+   "site": {
+    "magento_orders": 294,
+    "magento_revenue": 65204.77,
+    "ga4_orders": 203,
+    "ga4_revenue": 51548.21
+   }
+  },
+  {
+   "ym": "2026-06",
+   "month": "Jun 2026",
+   "platforms": {
+    "google": {
+     "spend": 4864.94,
+     "clicks": 5626,
+     "impressions": 222632,
+     "sessions": 5875,
+     "add_to_carts": 244,
+     "checkouts": 216,
+     "orders": 67,
+     "revenue": 12826.04
+    },
+    "microsoft": {
+     "spend": 604.87,
+     "clicks": 1383,
+     "impressions": 173530,
+     "sessions": 1257,
+     "add_to_carts": 33,
+     "checkouts": 28,
+     "orders": 15,
+     "revenue": 5202.95
+    },
+    "reddit": {
+     "spend": 919.38,
+     "clicks": 2085,
+     "impressions": 93168,
+     "untagged_sessions": 1338,
+     "sessions": 0,
+     "add_to_carts": 0,
+     "checkouts": 0,
+     "orders": 0,
+     "revenue": 0.0
+    },
+    "amazon": {
+     "spend": 0.0,
+     "sales": 0.0,
+     "purchases": 0,
+     "clicks": 0,
+     "impressions": 0
+    }
+   },
+   "site": {
+    "magento_orders": 263,
+    "magento_revenue": 66276.0,
+    "ga4_orders": 187,
+    "ga4_revenue": 52408.17
+   }
+  },
+  {
+   "ym": "2026-07",
+   "month": "Jul 2026",
+   "platforms": {
+    "google": {
+     "spend": 4865.21,
+     "clicks": 5494,
+     "impressions": 218173,
+     "sessions": 6055,
+     "add_to_carts": 839,
+     "checkouts": 406,
+     "orders": 88,
+     "revenue": 21140.76
+    },
+    "microsoft": {
+     "spend": 606.69,
+     "clicks": 1487,
+     "impressions": 216957,
+     "sessions": 1406,
+     "add_to_carts": 86,
+     "checkouts": 34,
+     "orders": 11,
+     "revenue": 4149.74
+    },
+    "reddit": {
+     "spend": 563.05,
+     "clicks": 908,
+     "impressions": 55392,
+     "untagged_sessions": 284,
+     "sessions": 425,
+     "add_to_carts": 2,
+     "checkouts": 2,
+     "orders": 0,
+     "revenue": 0.0
+    },
+    "amazon": {
+     "spend": 0.0,
+     "sales": 0.0,
+     "purchases": 0,
+     "clicks": 0,
+     "impressions": 0
+    }
+   },
+   "site": {
+    "magento_orders": 553,
+    "magento_revenue": 163216.23,
+    "ga4_orders": 393,
+    "ga4_revenue": 133550.82
+   }
+  },
+  {
+   "ym": "2026-08",
+   "month": "Aug 2026",
+   "platforms": {
+    "google": {
+     "spend": 4864.19,
+     "clicks": 5454,
+     "impressions": 204287,
+     "sessions": 6000,
+     "add_to_carts": 539,
+     "checkouts": 192,
+     "orders": 43,
+     "revenue": 9656.2
+    },
+    "microsoft": {
+     "spend": 601.22,
+     "clicks": 1357,
+     "impressions": 161756,
+     "sessions": 1249,
+     "add_to_carts": 75,
+     "checkouts": 33,
+     "orders": 11,
+     "revenue": 3351.99
+    },
+    "reddit": {
+     "spend": 640.79,
+     "clicks": 731,
+     "impressions": 59035,
+     "untagged_sessions": 0,
+     "sessions": 626,
+     "add_to_carts": 2,
+     "checkouts": 0,
+     "orders": 0,
+     "revenue": 0.0
+    },
+    "amazon": {
+     "spend": 0.0,
+     "sales": 0.0,
+     "purchases": 0,
+     "clicks": 0,
+     "impressions": 0
+    }
+   },
+   "site": {
+    "magento_orders": 278,
+    "magento_revenue": 72387.25,
+    "ga4_orders": 180,
+    "ga4_revenue": 53740.52
+   }
+  },
+  {
+   "ym": "2026-09",
+   "month": "Sep 2026",
+   "platforms": {
+    "google": {
+     "spend": 4864.36,
+     "clicks": 4702,
+     "impressions": 195963,
+     "sessions": 4892,
+     "add_to_carts": 457,
+     "checkouts": 157,
+     "orders": 36,
+     "revenue": 9063.88
+    },
+    "microsoft": {
+     "spend": 607.11,
+     "clicks": 1338,
+     "impressions": 141654,
+     "sessions": 1216,
+     "add_to_carts": 70,
+     "checkouts": 26,
+     "orders": 9,
+     "revenue": 1993.29
+    },
+    "reddit": {
+     "spend": 0.0,
+     "clicks": null,
+     "impressions": null,
+     "untagged_sessions": 0,
+     "sessions": 0,
+     "add_to_carts": 0,
+     "checkouts": 0,
+     "orders": 0,
+     "revenue": 0.0
+    },
+    "amazon": {
+     "spend": 0.0,
+     "sales": 0.0,
+     "purchases": 0,
+     "clicks": 0,
+     "impressions": 0
+    }
+   },
+   "site": {
+    "magento_orders": 297,
+    "magento_revenue": 74159.13,
+    "ga4_orders": 205,
+    "ga4_revenue": 60702.77
+   }
+  },
+  {
+   "ym": "2026-10",
+   "month": "Oct 2026",
+   "platforms": {
+    "google": {
+     "spend": 4864.24,
+     "clicks": 4647,
+     "impressions": 214452,
+     "sessions": 4800,
+     "add_to_carts": 451,
+     "checkouts": 264,
+     "orders": 40,
+     "revenue": 7301.42
+    },
+    "microsoft": {
+     "spend": 607.8,
+     "clicks": 1382,
+     "impressions": 136023,
+     "sessions": 1257,
+     "add_to_carts": 107,
+     "checkouts": 85,
+     "orders": 11,
+     "revenue": 4189.14
+    },
+    "reddit": {
+     "spend": 0.0,
+     "clicks": null,
+     "impressions": null,
+     "untagged_sessions": 0,
+     "sessions": 2,
+     "add_to_carts": 0,
+     "checkouts": 0,
+     "orders": 0,
+     "revenue": 0.0
+    },
+    "amazon": {
+     "spend": 0.0,
+     "sales": 0.0,
+     "purchases": 0,
+     "clicks": 0,
+     "impressions": 0
+    }
+   },
+   "site": {
+    "magento_orders": 301,
+    "magento_revenue": 68655.66,
+    "ga4_orders": 195,
+    "ga4_revenue": 51833.95
+   }
+  },
+  {
+   "ym": "2026-11",
+   "month": "Nov 2026",
+   "platforms": {
+    "google": {
+     "spend": 5084.13,
+     "clicks": 4906,
+     "impressions": 210000,
+     "sessions": 8023,
+     "add_to_carts": 565,
+     "checkouts": 431,
+     "orders": 38,
+     "revenue": 6483.44
+    },
+    "microsoft": {
+     "spend": 607.82,
+     "clicks": 1388,
+     "impressions": 140004,
+     "sessions": 1283,
+     "add_to_carts": 134,
+     "checkouts": 149,
+     "orders": 16,
+     "revenue": 3399.78
+    },
+    "reddit": {
+     "spend": 0.0,
+     "clicks": null,
+     "impressions": null,
+     "untagged_sessions": 1,
+     "sessions": 0,
+     "add_to_carts": 0,
+     "checkouts": 0,
+     "orders": 0,
+     "revenue": 0.0
+    },
+    "amazon": {
+     "spend": 0.0,
+     "sales": 0.0,
+     "purchases": 0,
+     "clicks": 0,
+     "impressions": 0
+    }
+   },
+   "site": {
+    "magento_orders": 465,
+    "magento_revenue": 111013.14,
+    "ga4_orders": 315,
+    "ga4_revenue": 78184.52
+   }
+  }
+ ],
+ "campaigns": [
+  {
+   "platform": "google",
+   "campaign": "Regional Pizza Pans",
+   "kind": "campaign",
+   "status": "ENABLED",
+   "channel": "SHOPPING",
+   "monthly": [
+    {
+     "ym": "2024-01",
+     "spend": 0.0,
+     "clicks": 0,
+     "impressions": 0,
+     "sessions": 0,
+     "orders": 0,
+     "revenue": 0.0
+    },
+    {
+     "ym": "2024-02",
+     "spend": 1049.77,
+     "clicks": 1113,
+     "impressions": 123323,
+     "sessions": 999,
+     "orders": 3,
+     "revenue": 369.17
+    },
+    {
+     "ym": "2024-03",
+     "spend": 2099.72,
+     "clicks": 2224,
+     "impressions": 267286,
+     "sessions": 1960,
+     "orders": 5,
+     "revenue": 1003.98
+    },
+    {
+     "ym": "2024-04",
+     "spend": 1719.93,
+     "clicks": 2771,
+     "impressions": 269686,
+     "sessions": 2514,
+     "orders": 11,
+     "revenue": 1377.71
+    },
+    {
+     "ym": "2024-05",
+     "spend": 1631.19,
+     "clicks": 2599,
+     "impressions": 244023,
+     "sessions": 2315,
+     "orders": 11,
+     "revenue": 1780.79
+    },
+    {
+     "ym": "2024-06",
+     "spend": 1632.94,
+     "clicks": 2679,
+     "impressions": 204837,
+     "sessions": 2355,
+     "orders": 8,
+     "revenue": 970.19
+    },
+    {
+     "ym": "2024-07",
+     "spend": 1663.29,
+     "clicks": 2777,
+     "impressions": 245585,
+     "sessions": 2515,
+     "orders": 10,
+     "revenue": 1459.5
+    },
+    {
+     "ym": "2024-08",
+     "spend": 1670.94,
+     "clicks": 2752,
+     "impressions": 199273,
+     "sessions": 2512,
+     "orders": 12,
+     "revenue": 1090.3
+    },
+    {
+     "ym": "2024-09",
+     "spend": 1260.59,
+     "clicks": 2063,
+     "impressions": 131497,
+     "sessions": 1945,
+     "orders": 2,
+     "revenue": 170.92
+    },
+    {
+     "ym": "2024-10",
+     "spend": 1495.75,
+     "clicks": 2402,
+     "impressions": 151956,
+     "sessions": 2224,
+     "orders": 8,
+     "revenue": 924.56
+    },
+    {
+     "ym": "2024-11",
+     "spend": 1654.2,
+     "clicks": 2654,
+     "impressions": 167586,
+     "sessions": 2473,
+     "orders": 22,
+     "revenue": 2757.14
+    },
+    {
+     "ym": "2024-12",
+     "spend": 1672.07,
+     "clicks": 2682,
+     "impressions": 173729,
+     "sessions": 2705,
+     "orders": 11,
+     "revenue": 1780.19
+    },
+    {
+     "ym": "2025-01",
+     "spend": 1671.99,
+     "clicks": 2713,
+     "impressions": 175265,
+     "sessions": 2666,
+     "orders": 10,
+     "revenue": 948.6
+    },
+    {
+     "ym": "2025-02",
+     "spend": 1672.25,
+     "clicks": 2722,
+     "impressions": 167667,
+     "sessions": 2553,
+     "orders": 7,
+     "revenue": 816.8
+    },
+    {
+     "ym": "2025-03",
+     "spend": 1840.56,
+     "clicks": 2995,
+     "impressions": 179650,
+     "sessions": 2841,
+     "orders": 15,
+     "revenue": 2328.23
+    },
+    {
+     "ym": "2025-04",
+     "spend": 1604.31,
+     "clicks": 2617,
+     "impressions": 161535,
+     "sessions": 2455,
+     "orders": 11,
+     "revenue": 1485.15
+    },
+    {
+     "ym": "2025-05",
+     "spend": 1733.57,
+     "clicks": 2979,
+     "impressions": 168421,
+     "sessions": 2687,
+     "orders": 9,
+     "revenue": 1651.44
+    },
+    {
+     "ym": "2025-06",
+     "spend": 1486.79,
+     "clicks": 2555,
+     "impressions": 153723,
+     "sessions": 2349,
+     "orders": 15,
+     "revenue": 3196.45
+    },
+    {
+     "ym": "2025-07",
+     "spend": 1976.11,
+     "clicks": 3417,
+     "impressions": 210185,
+     "sessions": 3057,
+     "orders": 16,
+     "revenue": 2462.08
+    },
+    {
+     "ym": "2025-08",
+     "spend": 1957.57,
+     "clicks": 3536,
+     "impressions": 224523,
+     "sessions": 3191,
+     "orders": 14,
+     "revenue": 1453.26
+    },
+    {
+     "ym": "2025-09",
+     "spend": 2157.07,
+     "clicks": 3887,
+     "impressions": 244076,
+     "sessions": 3599,
+     "orders": 16,
+     "revenue": 2296.26
+    },
+    {
+     "ym": "2025-10",
+     "spend": 2272.98,
+     "clicks": 4162,
+     "impressions": 260639,
+     "sessions": 3742,
+     "orders": 22,
+     "revenue": 4309.6
+    },
+    {
+     "ym": "2025-11",
+     "spend": 2280.0,
+     "clicks": 4086,
+     "impressions": 277387,
+     "sessions": 3826,
+     "orders": 23,
+     "revenue": 2357.6
+    },
+    {
+     "ym": "2025-12",
+     "spend": 2272.99,
+     "clicks": 4190,
+     "impressions": 252659,
+     "sessions": 4063,
+     "orders": 22,
+     "revenue": 4522.56
+    },
+    {
+     "ym": "2026-01",
+     "spend": 1524.1,
+     "clicks": 3095,
+     "impressions": 187917,
+     "sessions": 2769,
+     "orders": 13,
+     "revenue": 1274.76
+    },
+    {
+     "ym": "2026-02",
+     "spend": 1452.69,
+     "clicks": 2754,
+     "impressions": 175892,
+     "sessions": 2528,
+     "orders": 7,
+     "revenue": 775.41
+    },
+    {
+     "ym": "2026-03",
+     "spend": 1520.0,
+     "clicks": 2857,
+     "impressions": 178610,
+     "sessions": 2665,
+     "orders": 13,
+     "revenue": 1595.53
+    },
+    {
+     "ym": "2026-04",
+     "spend": 1519.42,
+     "clicks": 2879,
+     "impressions": 184091,
+     "sessions": 2689,
+     "orders": 10,
+     "revenue": 1053.79
+    },
+    {
+     "ym": "2026-05",
+     "spend": 1519.99,
+     "clicks": 2849,
+     "impressions": 204159,
+     "sessions": 2638,
+     "orders": 7,
+     "revenue": 758.46
+    },
+    {
+     "ym": "2026-06",
+     "spend": 1520.4,
+     "clicks": 2943,
+     "impressions": 209780,
+     "sessions": 2762,
+     "orders": 4,
+     "revenue": 611.03
+    },
+    {
+     "ym": "2026-07",
+     "spend": 1520.58,
+     "clicks": 3020,
+     "impressions": 207095,
+     "sessions": 2898,
+     "orders": 12,
+     "revenue": 3321.41
+    },
+    {
+     "ym": "2026-08",
+     "spend": 1519.99,
+     "clicks": 2978,
+     "impressions": 193727,
+     "sessions": 2926,
+     "orders": 10,
+     "revenue": 1827.77
+    },
+    {
+     "ym": "2026-09",
+     "spend": 1520.0,
+     "clicks": 3031,
+     "impressions": 187362,
+     "sessions": 2770,
+     "orders": 7,
+     "revenue": 739.71
+    },
+    {
+     "ym": "2026-10",
+     "spend": 1520.0,
+     "clicks": 3052,
+     "impressions": 206024,
+     "sessions": 2813,
+     "orders": 9,
+     "revenue": 1239.25
+    },
+    {
+     "ym": "2026-11",
+     "spend": 1520.0,
+     "clicks": 2975,
+     "impressions": 200976,
+     "sessions": 2857,
+     "orders": 6,
+     "revenue": 809.27
+    }
+   ]
+  },
+  {
+   "platform": "google",
+   "campaign": "Lloyd Pans Brand",
+   "kind": "campaign",
+   "status": "ENABLED",
+   "channel": "SEARCH",
+   "monthly": [
+    {
+     "ym": "2024-01",
+     "spend": 518.44,
+     "clicks": 1142,
+     "impressions": 3068,
+     "sessions": 1440,
+     "orders": 42,
+     "revenue": 15136.44
+    },
+    {
+     "ym": "2024-02",
+     "spend": 443.76,
+     "clicks": 1022,
+     "impressions": 2675,
+     "sessions": 1111,
+     "orders": 36,
+     "revenue": 12263.94
+    },
+    {
+     "ym": "2024-03",
+     "spend": 754.41,
+     "clicks": 1359,
+     "impressions": 3443,
+     "sessions": 1703,
+     "orders": 57,
+     "revenue": 21663.07
+    },
+    {
+     "ym": "2024-04",
+     "spend": 517.17,
+     "clicks": 1391,
+     "impressions": 3547,
+     "sessions": 1717,
+     "orders": 58,
+     "revenue": 13926.72
+    },
+    {
+     "ym": "2024-05",
+     "spend": 460.17,
+     "clicks": 1392,
+     "impressions": 3614,
+     "sessions": 1576,
+     "orders": 46,
+     "revenue": 16452.53
+    },
+    {
+     "ym": "2024-06",
+     "spend": 477.33,
+     "clicks": 1356,
+     "impressions": 3712,
+     "sessions": 1627,
+     "orders": 43,
+     "revenue": 17105.78
+    },
+    {
+     "ym": "2024-07",
+     "spend": 624.6,
+     "clicks": 1212,
+     "impressions": 3422,
+     "sessions": 1398,
+     "orders": 50,
+     "revenue": 21021.41
+    },
+    {
+     "ym": "2024-08",
+     "spend": 426.56,
+     "clicks": 1278,
+     "impressions": 3421,
+     "sessions": 1493,
+     "orders": 44,
+     "revenue": 11785.9
+    },
+    {
+     "ym": "2024-09",
+     "spend": 331.83,
+     "clicks": 1287,
+     "impressions": 3306,
+     "sessions": 1582,
+     "orders": 35,
+     "revenue": 7822.02
+    },
+    {
+     "ym": "2024-10",
+     "spend": 363.24,
+     "clicks": 1484,
+     "impressions": 3944,
+     "sessions": 1765,
+     "orders": 47,
+     "revenue": 12216.31
+    },
+    {
+     "ym": "2024-11",
+     "spend": 280.05,
+     "clicks": 1810,
+     "impressions": 4789,
+     "sessions": 2119,
+     "orders": 66,
+     "revenue": 22346.96
+    },
+    {
+     "ym": "2024-12",
+     "spend": 310.57,
+     "clicks": 1266,
+     "impressions": 3662,
+     "sessions": 1479,
+     "orders": 60,
+     "revenue": 13279.83
+    },
+    {
+     "ym": "2025-01",
+     "spend": 497.95,
+     "clicks": 1884,
+     "impressions": 5929,
+     "sessions": 2219,
+     "orders": 51,
+     "revenue": 11374.07
+    },
+    {
+     "ym": "2025-02",
+     "spend": 491.43,
+     "clicks": 1659,
+     "impressions": 6295,
+     "sessions": 2181,
+     "orders": 44,
+     "revenue": 17736.11
+    },
+    {
+     "ym": "2025-03",
+     "spend": 468.28,
+     "clicks": 1412,
+     "impressions": 6187,
+     "sessions": 2013,
+     "orders": 48,
+     "revenue": 14039.08
+    },
+    {
+     "ym": "2025-04",
+     "spend": 520.95,
+     "clicks": 1370,
+     "impressions": 5343,
+     "sessions": 1780,
+     "orders": 53,
+     "revenue": 17733.63
+    },
+    {
+     "ym": "2025-05",
+     "spend": 332.78,
+     "clicks": 1398,
+     "impressions": 5658,
+     "sessions": 1738,
+     "orders": 44,
+     "revenue": 16244.64
+    },
+    {
+     "ym": "2025-06",
+     "spend": 201.46,
+     "clicks": 1209,
+     "impressions": 5313,
+     "sessions": 1578,
+     "orders": 43,
+     "revenue": 13041.63
+    },
+    {
+     "ym": "2025-07",
+     "spend": 237.14,
+     "clicks": 1062,
+     "impressions": 4682,
+     "sessions": 1483,
+     "orders": 56,
+     "revenue": 15480.55
+    },
+    {
+     "ym": "2025-08",
+     "spend": 320.02,
+     "clicks": 1277,
+     "impressions": 5362,
+     "sessions": 1780,
+     "orders": 39,
+     "revenue": 16853.11
+    },
+    {
+     "ym": "2025-09",
+     "spend": 292.42,
+     "clicks": 1155,
+     "impressions": 4597,
+     "sessions": 1494,
+     "orders": 37,
+     "revenue": 14414.88
+    },
+    {
+     "ym": "2025-10",
+     "spend": 294.23,
+     "clicks": 1311,
+     "impressions": 4999,
+     "sessions": 1748,
+     "orders": 67,
+     "revenue": 26650.79
+    },
+    {
+     "ym": "2025-11",
+     "spend": 310.58,
+     "clicks": 1595,
+     "impressions": 5416,
+     "sessions": 1983,
+     "orders": 66,
+     "revenue": 20714.43
+    },
+    {
+     "ym": "2025-12",
+     "spend": 1519.81,
+     "clicks": 2277,
+     "impressions": 7704,
+     "sessions": 2671,
+     "orders": 71,
+     "revenue": 23660.2
+    },
+    {
+     "ym": "2026-01",
+     "spend": 2219.18,
+     "clicks": 1952,
+     "impressions": 7351,
+     "sessions": 2400,
+     "orders": 48,
+     "revenue": 17292.33
+    },
+    {
+     "ym": "2026-02",
+     "spend": 2507.18,
+     "clicks": 2824,
+     "impressions": 10229,
+     "sessions": 3396,
+     "orders": 39,
+     "revenue": 11818.79
+    },
+    {
+     "ym": "2026-03",
+     "spend": 2713.49,
+     "clicks": 2422,
+     "impressions": 9526,
+     "sessions": 3002,
+     "orders": 55,
+     "revenue": 14240.36
+    },
+    {
+     "ym": "2026-04",
+     "spend": 2736.61,
+     "clicks": 2649,
+     "impressions": 10876,
+     "sessions": 3151,
+     "orders": 53,
+     "revenue": 24374.05
+    },
+    {
+     "ym": "2026-05",
+     "spend": 2736.55,
+     "clicks": 2331,
+     "impressions": 8285,
+     "sessions": 2763,
+     "orders": 57,
+     "revenue": 12518.23
+    },
+    {
+     "ym": "2026-06",
+     "spend": 2736.46,
+     "clicks": 2248,
+     "impressions": 8775,
+     "sessions": 2599,
+     "orders": 60,
+     "revenue": 11878.87
+    },
+    {
+     "ym": "2026-07",
+     "spend": 2736.56,
+     "clicks": 2012,
+     "impressions": 5625,
+     "sessions": 2577,
+     "orders": 69,
+     "revenue": 16988.03
+    },
+    {
+     "ym": "2026-08",
+     "spend": 2736.39,
+     "clicks": 2000,
+     "impressions": 5426,
+     "sessions": 2495,
+     "orders": 31,
+     "revenue": 7427.64
+    },
+    {
+     "ym": "2026-09",
+     "spend": 2736.34,
+     "clicks": 1201,
+     "impressions": 3828,
+     "sessions": 1472,
+     "orders": 27,
+     "revenue": 8146.32
+    },
+    {
+     "ym": "2026-10",
+     "spend": 2736.24,
+     "clicks": 1118,
+     "impressions": 3830,
+     "sessions": 1402,
+     "orders": 27,
+     "revenue": 5741.88
+    },
+    {
+     "ym": "2026-11",
+     "spend": 2956.13,
+     "clicks": 1469,
+     "impressions": 4187,
+     "sessions": 1951,
+     "orders": 29,
+     "revenue": 4939.6
+    }
+   ]
+  },
+  {
+   "platform": "google",
+   "campaign": "Pizza",
+   "kind": "campaign",
+   "status": "ENABLED",
+   "channel": "SEARCH",
+   "monthly": [
+    {
+     "ym": "2024-01",
+     "spend": 2162.41,
+     "clicks": 895,
+     "impressions": 12982,
+     "sessions": 254,
+     "orders": 3,
+     "revenue": 1248.66
+    },
+    {
+     "ym": "2024-02",
+     "spend": 1249.96,
+     "clicks": 628,
+     "impressions": 7524,
+     "sessions": 356,
+     "orders": 4,
+     "revenue": 537.91
+    },
+    {
+     "ym": "2024-03",
+     "spend": 759.7,
+     "clicks": 469,
+     "impressions": 5782,
+     "sessions": 406,
+     "orders": 7,
+     "revenue": 1745.64
+    },
+    {
+     "ym": "2024-04",
+     "spend": 649.15,
+     "clicks": 417,
+     "impressions": 4403,
+     "sessions": 437,
+     "orders": 9,
+     "revenue": 1163.55
+    },
+    {
+     "ym": "2024-05",
+     "spend": 674.96,
+     "clicks": 388,
+     "impressions": 4534,
+     "sessions": 369,
+     "orders": 3,
+     "revenue": 1187.8
+    },
+    {
+     "ym": "2024-06",
+     "spend": 729.19,
+     "clicks": 441,
+     "impressions": 4736,
+     "sessions": 431,
+     "orders": 7,
+     "revenue": 1224.06
+    },
+    {
+     "ym": "2024-07",
+     "spend": 811.64,
+     "clicks": 454,
+     "impressions": 5703,
+     "sessions": 393,
+     "orders": 8,
+     "revenue": 1744.95
+    },
+    {
+     "ym": "2024-08",
+     "spend": 809.99,
+     "clicks": 481,
+     "impressions": 5758,
+     "sessions": 432,
+     "orders": 5,
+     "revenue": 869.9
+    },
+    {
+     "ym": "2024-09",
+     "spend": 750.0,
+     "clicks": 489,
+     "impressions": 3994,
+     "sessions": 464,
+     "orders": 7,
+     "revenue": 5076.38
+    },
+    {
+     "ym": "2024-10",
+     "spend": 810.0,
+     "clicks": 531,
+     "impressions": 4428,
+     "sessions": 512,
+     "orders": 7,
+     "revenue": 1169.24
+    },
+    {
+     "ym": "2024-11",
+     "spend": 1023.83,
+     "clicks": 695,
+     "impressions": 6453,
+     "sessions": 708,
+     "orders": 12,
+     "revenue": 1922.46
+    },
+    {
+     "ym": "2024-12",
+     "spend": 1040.12,
+     "clicks": 734,
+     "impressions": 6694,
+     "sessions": 698,
+     "orders": 8,
+     "revenue": 905.13
+    },
+    {
+     "ym": "2025-01",
+     "spend": 1080.2,
+     "clicks": 731,
+     "impressions": 6493,
+     "sessions": 731,
+     "orders": 11,
+     "revenue": 1376.97
+    },
+    {
+     "ym": "2025-02",
+     "spend": 731.61,
+     "clicks": 481,
+     "impressions": 4808,
+     "sessions": 516,
+     "orders": 7,
+     "revenue": 1060.66
+    },
+    {
+     "ym": "2025-03",
+     "spend": 780.12,
+     "clicks": 526,
+     "impressions": 5074,
+     "sessions": 564,
+     "orders": 5,
+     "revenue": 478.25
+    },
+    {
+     "ym": "2025-04",
+     "spend": 780.09,
+     "clicks": 501,
+     "impressions": 4642,
+     "sessions": 481,
+     "orders": 4,
+     "revenue": 1134.06
+    },
+    {
+     "ym": "2025-05",
+     "spend": 810.17,
+     "clicks": 570,
+     "impressions": 5714,
+     "sessions": 604,
+     "orders": 6,
+     "revenue": 1256.05
+    },
+    {
+     "ym": "2025-06",
+     "spend": 750.16,
+     "clicks": 527,
+     "impressions": 5546,
+     "sessions": 557,
+     "orders": 8,
+     "revenue": 1543.05
+    },
+    {
+     "ym": "2025-07",
+     "spend": 1530.33,
+     "clicks": 1059,
+     "impressions": 12807,
+     "sessions": 1035,
+     "orders": 10,
+     "revenue": 2348.11
+    },
+    {
+     "ym": "2025-08",
+     "spend": 1590.59,
+     "clicks": 1134,
+     "impressions": 14669,
+     "sessions": 1173,
+     "orders": 16,
+     "revenue": 1861.0
+    },
+    {
+     "ym": "2025-09",
+     "spend": 1950.37,
+     "clicks": 1301,
+     "impressions": 17143,
+     "sessions": 1245,
+     "orders": 10,
+     "revenue": 1504.26
+    },
+    {
+     "ym": "2025-10",
+     "spend": 2025.32,
+     "clicks": 1350,
+     "impressions": 14381,
+     "sessions": 1230,
+     "orders": 5,
+     "revenue": 1633.23
+    },
+    {
+     "ym": "2025-11",
+     "spend": 1250.23,
+     "clicks": 809,
+     "impressions": 7795,
+     "sessions": 775,
+     "orders": 8,
+     "revenue": 881.5
+    },
+    {
+     "ym": "2025-12",
+     "spend": 1350.19,
+     "clicks": 888,
+     "impressions": 8710,
+     "sessions": 824,
+     "orders": 9,
+     "revenue": 794.66
+    },
+    {
+     "ym": "2026-01",
+     "spend": 1536.1,
+     "clicks": 1178,
+     "impressions": 11835,
+     "sessions": 1117,
+     "orders": 6,
+     "revenue": 731.57
+    },
+    {
+     "ym": "2026-02",
+     "spend": 559.97,
+     "clicks": 431,
+     "impressions": 3799,
+     "sessions": 453,
+     "orders": 4,
+     "revenue": 672.28
+    },
+    {
+     "ym": "2026-03",
+     "spend": 608.08,
+     "clicks": 440,
+     "impressions": 3766,
+     "sessions": 423,
+     "orders": 7,
+     "revenue": 1870.78
+    },
+    {
+     "ym": "2026-04",
+     "spend": 608.14,
+     "clicks": 453,
+     "impressions": 4190,
+     "sessions": 422,
+     "orders": 1,
+     "revenue": 75.56
+    },
+    {
+     "ym": "2026-05",
+     "spend": 608.19,
+     "clicks": 441,
+     "impressions": 4443,
+     "sessions": 422,
+     "orders": 3,
+     "revenue": 227.84
+    },
+    {
+     "ym": "2026-06",
+     "spend": 608.08,
+     "clicks": 435,
+     "impressions": 4077,
+     "sessions": 425,
+     "orders": 3,
+     "revenue": 336.14
+    },
+    {
+     "ym": "2026-07",
+     "spend": 608.07,
+     "clicks": 462,
+     "impressions": 5453,
+     "sessions": 424,
+     "orders": 3,
+     "revenue": 376.65
+    },
+    {
+     "ym": "2026-08",
+     "spend": 607.81,
+     "clicks": 476,
+     "impressions": 5134,
+     "sessions": 465,
+     "orders": 2,
+     "revenue": 400.79
+    },
+    {
+     "ym": "2026-09",
+     "spend": 608.02,
+     "clicks": 470,
+     "impressions": 4773,
+     "sessions": 453,
+     "orders": 1,
+     "revenue": 100.04
+    },
+    {
+     "ym": "2026-10",
+     "spend": 608.0,
+     "clicks": 477,
+     "impressions": 4598,
+     "sessions": 443,
+     "orders": 3,
+     "revenue": 238.05
+    },
+    {
+     "ym": "2026-11",
+     "spend": 608.0,
+     "clicks": 462,
+     "impressions": 4837,
+     "sessions": 407,
+     "orders": 0,
+     "revenue": 0.0
+    }
+   ]
+  },
+  {
+   "platform": "google",
+   "campaign": "Cake Pan Shopping",
+   "kind": "campaign",
+   "status": "PAUSED",
+   "channel": "SHOPPING",
+   "monthly": [
+    {
+     "ym": "2024-01",
+     "spend": 0.0,
+     "clicks": 0,
+     "impressions": 0,
+     "sessions": 0,
+     "orders": 0,
+     "revenue": 0.0
+    },
+    {
+     "ym": "2024-02",
+     "spend": 0.0,
+     "clicks": 0,
+     "impressions": 0,
+     "sessions": 0,
+     "orders": 0,
+     "revenue": 0.0
+    },
+    {
+     "ym": "2024-03",
+     "spend": 0.0,
+     "clicks": 0,
+     "impressions": 0,
+     "sessions": 0,
+     "orders": 0,
+     "revenue": 0.0
+    },
+    {
+     "ym": "2024-04",
+     "spend": 0.0,
+     "clicks": 0,
+     "impressions": 0,
+     "sessions": 0,
+     "orders": 0,
+     "revenue": 0.0
+    },
+    {
+     "ym": "2024-05",
+     "spend": 0.0,
+     "clicks": 0,
+     "impressions": 0,
+     "sessions": 0,
+     "orders": 0,
+     "revenue": 0.0
+    },
+    {
+     "ym": "2024-06",
+     "spend": 36.83,
+     "clicks": 43,
+     "impressions": 7181,
+     "sessions": 38,
+     "orders": 0,
+     "revenue": 0.0
+    },
+    {
+     "ym": "2024-07",
+     "spend": 495.29,
+     "clicks": 551,
+     "impressions": 123396,
+     "sessions": 465,
+     "orders": 0,
+     "revenue": 0.0
+    },
+    {
+     "ym": "2024-08",
+     "spend": 758.45,
+     "clicks": 832,
+     "impressions": 174046,
+     "sessions": 700,
+     "orders": 0,
+     "revenue": 0.0
+    },
+    {
+     "ym": "2024-09",
+     "spend": 880.88,
+     "clicks": 967,
+     "impressions": 175388,
+     "sessions": 791,
+     "orders": 2,
+     "revenue": 265.0
+    },
+    {
+     "ym": "2024-10",
+     "spend": 607.78,
+     "clicks": 676,
+     "impressions": 107048,
+     "sessions": 609,
+     "orders": 0,
+     "revenue": 0.0
+    },
+    {
+     "ym": "2024-11",
+     "spend": 321.89,
+     "clicks": 355,
+     "impressions": 56408,
+     "sessions": 304,
+     "orders": 0,
+     "revenue": 0.0
+    },
+    {
+     "ym": "2024-12",
+     "spend": 304.0,
+     "clicks": 339,
+     "impressions": 52013,
+     "sessions": 263,
+     "orders": 0,
+     "revenue": 0.0
+    },
+    {
+     "ym": "2025-01",
+     "spend": 303.8,
+     "clicks": 347,
+     "impressions": 53087,
+     "sessions": 295,
+     "orders": 0,
+     "revenue": 0.0
+    },
+    {
+     "ym": "2025-02",
+     "spend": 84.75,
+     "clicks": 96,
+     "impressions": 13027,
+     "sessions": 85,
+     "orders": 0,
+     "revenue": 0.0
+    },
+    {
+     "ym": "2025-03",
+     "spend": 0.0,
+     "clicks": 0,
+     "impressions": 0,
+     "sessions": 0,
+     "orders": 0,
+     "revenue": 0.0
+    },
+    {
+     "ym": "2025-04",
+     "spend": 0.0,
+     "clicks": 0,
+     "impressions": 0,
+     "sessions": 0,
+     "orders": 0,
+     "revenue": 0.0
+    },
+    {
+     "ym": "2025-05",
+     "spend": 0.0,
+     "clicks": 0,
+     "impressions": 0,
+     "sessions": 0,
+     "orders": 0,
+     "revenue": 0.0
+    },
+    {
+     "ym": "2025-06",
+     "spend": 0.0,
+     "clicks": 0,
+     "impressions": 0,
+     "sessions": 0,
+     "orders": 0,
+     "revenue": 0.0
+    },
+    {
+     "ym": "2025-07",
+     "spend": 0.0,
+     "clicks": 0,
+     "impressions": 0,
+     "sessions": 0,
+     "orders": 0,
+     "revenue": 0.0
+    },
+    {
+     "ym": "2025-08",
+     "spend": 0.0,
+     "clicks": 0,
+     "impressions": 0,
+     "sessions": 0,
+     "orders": 0,
+     "revenue": 0.0
+    },
+    {
+     "ym": "2025-09",
+     "spend": 0.0,
+     "clicks": 0,
+     "impressions": 0,
+     "sessions": 0,
+     "orders": 0,
+     "revenue": 0.0
+    },
+    {
+     "ym": "2025-10",
+     "spend": 0.0,
+     "clicks": 0,
+     "impressions": 0,
+     "sessions": 0,
+     "orders": 0,
+     "revenue": 0.0
+    },
+    {
+     "ym": "2025-11",
+     "spend": 0.0,
+     "clicks": 0,
+     "impressions": 0,
+     "sessions": 0,
+     "orders": 0,
+     "revenue": 0.0
+    },
+    {
+     "ym": "2025-12",
+     "spend": 0.0,
+     "clicks": 0,
+     "impressions": 0,
+     "sessions": 0,
+     "orders": 0,
+     "revenue": 0.0
+    },
+    {
+     "ym": "2026-01",
+     "spend": 0.0,
+     "clicks": 0,
+     "impressions": 0,
+     "sessions": 0,
+     "orders": 0,
+     "revenue": 0.0
+    },
+    {
+     "ym": "2026-02",
+     "spend": 0.0,
+     "clicks": 0,
+     "impressions": 0,
+     "sessions": 0,
+     "orders": 0,
+     "revenue": 0.0
+    },
+    {
+     "ym": "2026-03",
+     "spend": 0.0,
+     "clicks": 0,
+     "impressions": 0,
+     "sessions": 0,
+     "orders": 0,
+     "revenue": 0.0
+    },
+    {
+     "ym": "2026-04",
+     "spend": 0.0,
+     "clicks": 0,
+     "impressions": 0,
+     "sessions": 0,
+     "orders": 0,
+     "revenue": 0.0
+    },
+    {
+     "ym": "2026-05",
+     "spend": 0.0,
+     "clicks": 0,
+     "impressions": 0,
+     "sessions": 0,
+     "orders": 0,
+     "revenue": 0.0
+    },
+    {
+     "ym": "2026-06",
+     "spend": 0.0,
+     "clicks": 0,
+     "impressions": 0,
+     "sessions": 0,
+     "orders": 0,
+     "revenue": 0.0
+    },
+    {
+     "ym": "2026-07",
+     "spend": 0.0,
+     "clicks": 0,
+     "impressions": 0,
+     "sessions": 0,
+     "orders": 0,
+     "revenue": 0.0
+    },
+    {
+     "ym": "2026-08",
+     "spend": 0.0,
+     "clicks": 0,
+     "impressions": 0,
+     "sessions": 0,
+     "orders": 0,
+     "revenue": 0.0
+    },
+    {
+     "ym": "2026-09",
+     "spend": 0.0,
+     "clicks": 0,
+     "impressions": 0,
+     "sessions": 0,
+     "orders": 0,
+     "revenue": 0.0
+    },
+    {
+     "ym": "2026-10",
+     "spend": 0.0,
+     "clicks": 0,
+     "impressions": 0,
+     "sessions": 0,
+     "orders": 0,
+     "revenue": 0.0
+    },
+    {
+     "ym": "2026-11",
+     "spend": 0.0,
+     "clicks": 0,
+     "impressions": 0,
+     "sessions": 0,
+     "orders": 0,
+     "revenue": 0.0
+    }
+   ]
+  },
+  {
+   "platform": "google",
+   "campaign": "Cake Pans",
+   "kind": "campaign",
+   "status": "PAUSED",
+   "channel": "SEARCH",
+   "monthly": [
+    {
+     "ym": "2024-01",
+     "spend": 0.0,
+     "clicks": 0,
+     "impressions": 0,
+     "sessions": 0,
+     "orders": 0,
+     "revenue": 0.0
+    },
+    {
+     "ym": "2024-02",
+     "spend": 0.0,
+     "clicks": 0,
+     "impressions": 0,
+     "sessions": 0,
+     "orders": 0,
+     "revenue": 0.0
+    },
+    {
+     "ym": "2024-03",
+     "spend": 0.0,
+     "clicks": 0,
+     "impressions": 0,
+     "sessions": 0,
+     "orders": 0,
+     "revenue": 0.0
+    },
+    {
+     "ym": "2024-04",
+     "spend": 0.0,
+     "clicks": 0,
+     "impressions": 0,
+     "sessions": 0,
+     "orders": 0,
+     "revenue": 0.0
+    },
+    {
+     "ym": "2024-05",
+     "spend": 0.0,
+     "clicks": 0,
+     "impressions": 0,
+     "sessions": 0,
+     "orders": 0,
+     "revenue": 0.0
+    },
+    {
+     "ym": "2024-06",
+     "spend": 0.0,
+     "clicks": 0,
+     "impressions": 0,
+     "sessions": 0,
+     "orders": 0,
+     "revenue": 0.0
+    },
+    {
+     "ym": "2024-07",
+     "spend": 259.95,
+     "clicks": 136,
+     "impressions": 2865,
+     "sessions": 65,
+     "orders": 1,
+     "revenue": 105.25
+    },
+    {
+     "ym": "2024-08",
+     "spend": 269.99,
+     "clicks": 140,
+     "impressions": 4151,
+     "sessions": 74,
+     "orders": 0,
+     "revenue": 0.0
+    },
+    {
+     "ym": "2024-09",
+     "spend": 249.34,
+     "clicks": 130,
+     "impressions": 2995,
+     "sessions": 54,
+     "orders": 0,
+     "revenue": 0.0
+    },
+    {
+     "ym": "2024-10",
+     "spend": 269.37,
+     "clicks": 139,
+     "impressions": 2974,
+     "sessions": 77,
+     "orders": 0,
+     "revenue": 0.0
+    },
+    {
+     "ym": "2024-11",
+     "spend": 259.98,
+     "clicks": 135,
+     "impressions": 3192,
+     "sessions": 70,
+     "orders": 0,
+     "revenue": 0.0
+    },
+    {
+     "ym": "2024-12",
+     "spend": 258.86,
+     "clicks": 132,
+     "impressions": 2900,
+     "sessions": 77,
+     "orders": 1,
+     "revenue": 78.81
+    },
+    {
+     "ym": "2025-01",
+     "spend": 268.7,
+     "clicks": 138,
+     "impressions": 3149,
+     "sessions": 76,
+     "orders": 0,
+     "revenue": 0.0
+    },
+    {
+     "ym": "2025-02",
+     "spend": 43.88,
+     "clicks": 24,
+     "impressions": 549,
+     "sessions": 17,
+     "orders": 0,
+     "revenue": 0.0
+    },
+    {
+     "ym": "2025-03",
+     "spend": 0.0,
+     "clicks": 0,
+     "impressions": 0,
+     "sessions": 0,
+     "orders": 0,
+     "revenue": 0.0
+    },
+    {
+     "ym": "2025-04",
+     "spend": 0.0,
+     "clicks": 0,
+     "impressions": 0,
+     "sessions": 0,
+     "orders": 0,
+     "revenue": 0.0
+    },
+    {
+     "ym": "2025-05",
+     "spend": 0.0,
+     "clicks": 0,
+     "impressions": 0,
+     "sessions": 0,
+     "orders": 0,
+     "revenue": 0.0
+    },
+    {
+     "ym": "2025-06",
+     "spend": 0.0,
+     "clicks": 0,
+     "impressions": 0,
+     "sessions": 0,
+     "orders": 0,
+     "revenue": 0.0
+    },
+    {
+     "ym": "2025-07",
+     "spend": 0.0,
+     "clicks": 0,
+     "impressions": 0,
+     "sessions": 0,
+     "orders": 0,
+     "revenue": 0.0
+    },
+    {
+     "ym": "2025-08",
+     "spend": 0.0,
+     "clicks": 0,
+     "impressions": 0,
+     "sessions": 0,
+     "orders": 0,
+     "revenue": 0.0
+    },
+    {
+     "ym": "2025-09",
+     "spend": 0.0,
+     "clicks": 0,
+     "impressions": 0,
+     "sessions": 0,
+     "orders": 0,
+     "revenue": 0.0
+    },
+    {
+     "ym": "2025-10",
+     "spend": 0.0,
+     "clicks": 0,
+     "impressions": 0,
+     "sessions": 0,
+     "orders": 0,
+     "revenue": 0.0
+    },
+    {
+     "ym": "2025-11",
+     "spend": 0.0,
+     "clicks": 0,
+     "impressions": 0,
+     "sessions": 0,
+     "orders": 0,
+     "revenue": 0.0
+    },
+    {
+     "ym": "2025-12",
+     "spend": 0.0,
+     "clicks": 0,
+     "impressions": 0,
+     "sessions": 0,
+     "orders": 0,
+     "revenue": 0.0
+    },
+    {
+     "ym": "2026-01",
+     "spend": 0.0,
+     "clicks": 0,
+     "impressions": 0,
+     "sessions": 0,
+     "orders": 0,
+     "revenue": 0.0
+    },
+    {
+     "ym": "2026-02",
+     "spend": 0.0,
+     "clicks": 0,
+     "impressions": 0,
+     "sessions": 0,
+     "orders": 0,
+     "revenue": 0.0
+    },
+    {
+     "ym": "2026-03",
+     "spend": 0.0,
+     "clicks": 0,
+     "impressions": 0,
+     "sessions": 0,
+     "orders": 0,
+     "revenue": 0.0
+    },
+    {
+     "ym": "2026-04",
+     "spend": 0.0,
+     "clicks": 0,
+     "impressions": 0,
+     "sessions": 0,
+     "orders": 0,
+     "revenue": 0.0
+    },
+    {
+     "ym": "2026-05",
+     "spend": 0.0,
+     "clicks": 0,
+     "impressions": 0,
+     "sessions": 0,
+     "orders": 0,
+     "revenue": 0.0
+    },
+    {
+     "ym": "2026-06",
+     "spend": 0.0,
+     "clicks": 0,
+     "impressions": 0,
+     "sessions": 0,
+     "orders": 0,
+     "revenue": 0.0
+    },
+    {
+     "ym": "2026-07",
+     "spend": 0.0,
+     "clicks": 0,
+     "impressions": 0,
+     "sessions": 0,
+     "orders": 0,
+     "revenue": 0.0
+    },
+    {
+     "ym": "2026-08",
+     "spend": 0.0,
+     "clicks": 0,
+     "impressions": 0,
+     "sessions": 0,
+     "orders": 0,
+     "revenue": 0.0
+    },
+    {
+     "ym": "2026-09",
+     "spend": 0.0,
+     "clicks": 0,
+     "impressions": 0,
+     "sessions": 0,
+     "orders": 0,
+     "revenue": 0.0
+    },
+    {
+     "ym": "2026-10",
+     "spend": 0.0,
+     "clicks": 0,
+     "impressions": 0,
+     "sessions": 0,
+     "orders": 0,
+     "revenue": 0.0
+    },
+    {
+     "ym": "2026-11",
+     "spend": 0.0,
+     "clicks": 0,
+     "impressions": 0,
+     "sessions": 0,
+     "orders": 0,
+     "revenue": 0.0
+    }
+   ]
+  },
+  {
+   "platform": "google",
+   "campaign": "PMax: 2021-12-12 Shopping ads (United States)",
+   "kind": "campaign",
+   "status": "PAUSED",
+   "channel": "PERFORMANCE_MAX",
+   "monthly": [
+    {
+     "ym": "2024-01",
+     "spend": 280.8,
+     "clicks": 986,
+     "impressions": 52431,
+     "sessions": 1150,
+     "orders": 27,
+     "revenue": 10818.49
+    },
+    {
+     "ym": "2024-02",
+     "spend": 705.74,
+     "clicks": 703,
+     "impressions": 14624,
+     "sessions": 757,
+     "orders": 20,
+     "revenue": 2172.33
+    },
+    {
+     "ym": "2024-03",
+     "spend": 59.88,
+     "clicks": 219,
+     "impressions": 796,
+     "sessions": 288,
+     "orders": 6,
+     "revenue": 804.95
+    },
+    {
+     "ym": "2024-04",
+     "spend": 0.0,
+     "clicks": 0,
+     "impressions": 0,
+     "sessions": 7,
+     "orders": 1,
+     "revenue": 485.53
+    },
+    {
+     "ym": "2024-05",
+     "spend": 0.0,
+     "clicks": 0,
+     "impressions": 0,
+     "sessions": 3,
+     "orders": 0,
+     "revenue": 0.0
+    },
+    {
+     "ym": "2024-06",
+     "spend": 0.0,
+     "clicks": 0,
+     "impressions": 0,
+     "sessions": 0,
+     "orders": 0,
+     "revenue": 0.0
+    },
+    {
+     "ym": "2024-07",
+     "spend": 0.0,
+     "clicks": 0,
+     "impressions": 0,
+     "sessions": 0,
+     "orders": 0,
+     "revenue": 0.0
+    },
+    {
+     "ym": "2024-08",
+     "spend": 0.0,
+     "clicks": 0,
+     "impressions": 0,
+     "sessions": 0,
+     "orders": 0,
+     "revenue": 0.0
+    },
+    {
+     "ym": "2024-09",
+     "spend": 0.0,
+     "clicks": 0,
+     "impressions": 0,
+     "sessions": 0,
+     "orders": 0,
+     "revenue": 0.0
+    },
+    {
+     "ym": "2024-10",
+     "spend": 0.0,
+     "clicks": 0,
+     "impressions": 0,
+     "sessions": 0,
+     "orders": 0,
+     "revenue": 0.0
+    },
+    {
+     "ym": "2024-11",
+     "spend": 0.0,
+     "clicks": 0,
+     "impressions": 0,
+     "sessions": 0,
+     "orders": 0,
+     "revenue": 0.0
+    },
+    {
+     "ym": "2024-12",
+     "spend": 0.0,
+     "clicks": 0,
+     "impressions": 0,
+     "sessions": 0,
+     "orders": 0,
+     "revenue": 0.0
+    },
+    {
+     "ym": "2025-01",
+     "spend": 0.0,
+     "clicks": 0,
+     "impressions": 0,
+     "sessions": 0,
+     "orders": 0,
+     "revenue": 0.0
+    },
+    {
+     "ym": "2025-02",
+     "spend": 0.0,
+     "clicks": 0,
+     "impressions": 0,
+     "sessions": 0,
+     "orders": 0,
+     "revenue": 0.0
+    },
+    {
+     "ym": "2025-03",
+     "spend": 0.0,
+     "clicks": 0,
+     "impressions": 0,
+     "sessions": 0,
+     "orders": 0,
+     "revenue": 0.0
+    },
+    {
+     "ym": "2025-04",
+     "spend": 0.0,
+     "clicks": 0,
+     "impressions": 0,
+     "sessions": 0,
+     "orders": 0,
+     "revenue": 0.0
+    },
+    {
+     "ym": "2025-05",
+     "spend": 0.0,
+     "clicks": 0,
+     "impressions": 0,
+     "sessions": 0,
+     "orders": 0,
+     "revenue": 0.0
+    },
+    {
+     "ym": "2025-06",
+     "spend": 0.0,
+     "clicks": 0,
+     "impressions": 0,
+     "sessions": 0,
+     "orders": 0,
+     "revenue": 0.0
+    },
+    {
+     "ym": "2025-07",
+     "spend": 0.0,
+     "clicks": 0,
+     "impressions": 0,
+     "sessions": 0,
+     "orders": 0,
+     "revenue": 0.0
+    },
+    {
+     "ym": "2025-08",
+     "spend": 0.0,
+     "clicks": 0,
+     "impressions": 0,
+     "sessions": 0,
+     "orders": 0,
+     "revenue": 0.0
+    },
+    {
+     "ym": "2025-09",
+     "spend": 0.0,
+     "clicks": 0,
+     "impressions": 0,
+     "sessions": 0,
+     "orders": 0,
+     "revenue": 0.0
+    },
+    {
+     "ym": "2025-10",
+     "spend": 0.0,
+     "clicks": 0,
+     "impressions": 0,
+     "sessions": 0,
+     "orders": 0,
+     "revenue": 0.0
+    },
+    {
+     "ym": "2025-11",
+     "spend": 0.0,
+     "clicks": 0,
+     "impressions": 0,
+     "sessions": 0,
+     "orders": 0,
+     "revenue": 0.0
+    },
+    {
+     "ym": "2025-12",
+     "spend": 0.0,
+     "clicks": 0,
+     "impressions": 0,
+     "sessions": 0,
+     "orders": 0,
+     "revenue": 0.0
+    },
+    {
+     "ym": "2026-01",
+     "spend": 0.0,
+     "clicks": 0,
+     "impressions": 0,
+     "sessions": 0,
+     "orders": 0,
+     "revenue": 0.0
+    },
+    {
+     "ym": "2026-02",
+     "spend": 0.0,
+     "clicks": 0,
+     "impressions": 0,
+     "sessions": 0,
+     "orders": 0,
+     "revenue": 0.0
+    },
+    {
+     "ym": "2026-03",
+     "spend": 0.0,
+     "clicks": 0,
+     "impressions": 0,
+     "sessions": 0,
+     "orders": 0,
+     "revenue": 0.0
+    },
+    {
+     "ym": "2026-04",
+     "spend": 0.0,
+     "clicks": 0,
+     "impressions": 0,
+     "sessions": 0,
+     "orders": 0,
+     "revenue": 0.0
+    },
+    {
+     "ym": "2026-05",
+     "spend": 0.0,
+     "clicks": 0,
+     "impressions": 0,
+     "sessions": 0,
+     "orders": 0,
+     "revenue": 0.0
+    },
+    {
+     "ym": "2026-06",
+     "spend": 0.0,
+     "clicks": 0,
+     "impressions": 0,
+     "sessions": 0,
+     "orders": 0,
+     "revenue": 0.0
+    },
+    {
+     "ym": "2026-07",
+     "spend": 0.0,
+     "clicks": 0,
+     "impressions": 0,
+     "sessions": 0,
+     "orders": 0,
+     "revenue": 0.0
+    },
+    {
+     "ym": "2026-08",
+     "spend": 0.0,
+     "clicks": 0,
+     "impressions": 0,
+     "sessions": 0,
+     "orders": 0,
+     "revenue": 0.0
+    },
+    {
+     "ym": "2026-09",
+     "spend": 0.0,
+     "clicks": 0,
+     "impressions": 0,
+     "sessions": 0,
+     "orders": 0,
+     "revenue": 0.0
+    },
+    {
+     "ym": "2026-10",
+     "spend": 0.0,
+     "clicks": 0,
+     "impressions": 0,
+     "sessions": 0,
+     "orders": 0,
+     "revenue": 0.0
+    },
+    {
+     "ym": "2026-11",
+     "spend": 0.0,
+     "clicks": 0,
+     "impressions": 0,
+     "sessions": 0,
+     "orders": 0,
+     "revenue": 0.0
+    }
+   ]
+  },
+  {
+   "platform": "google",
+   "campaign": "Quik Disks Only",
+   "kind": "campaign",
+   "status": "PAUSED",
+   "channel": "SHOPPING",
+   "monthly": [
+    {
+     "ym": "2024-01",
+     "spend": 0.0,
+     "clicks": 0,
+     "impressions": 0,
+     "sessions": 0,
+     "orders": 0,
+     "revenue": 0.0
+    },
+    {
+     "ym": "2024-02",
+     "spend": 0.0,
+     "clicks": 0,
+     "impressions": 0,
+     "sessions": 0,
+     "orders": 0,
+     "revenue": 0.0
+    },
+    {
+     "ym": "2024-03",
+     "spend": 0.0,
+     "clicks": 0,
+     "impressions": 0,
+     "sessions": 0,
+     "orders": 0,
+     "revenue": 0.0
+    },
+    {
+     "ym": "2024-04",
+     "spend": 0.0,
+     "clicks": 0,
+     "impressions": 0,
+     "sessions": 0,
+     "orders": 0,
+     "revenue": 0.0
+    },
+    {
+     "ym": "2024-05",
+     "spend": 0.0,
+     "clicks": 0,
+     "impressions": 0,
+     "sessions": 0,
+     "orders": 0,
+     "revenue": 0.0
+    },
+    {
+     "ym": "2024-06",
+     "spend": 0.0,
+     "clicks": 0,
+     "impressions": 0,
+     "sessions": 0,
+     "orders": 0,
+     "revenue": 0.0
+    },
+    {
+     "ym": "2024-07",
+     "spend": 0.0,
+     "clicks": 0,
+     "impressions": 0,
+     "sessions": 0,
+     "orders": 0,
+     "revenue": 0.0
+    },
+    {
+     "ym": "2024-08",
+     "spend": 0.0,
+     "clicks": 0,
+     "impressions": 0,
+     "sessions": 0,
+     "orders": 0,
+     "revenue": 0.0
+    },
+    {
+     "ym": "2024-09",
+     "spend": 285.78,
+     "clicks": 323,
+     "impressions": 35035,
+     "sessions": 274,
+     "orders": 3,
+     "revenue": 212.9
+    },
+    {
+     "ym": "2024-10",
+     "spend": 61.26,
+     "clicks": 68,
+     "impressions": 7041,
+     "sessions": 58,
+     "orders": 0,
+     "revenue": 0.0
+    },
+    {
+     "ym": "2024-11",
+     "spend": 0.0,
+     "clicks": 0,
+     "impressions": 0,
+     "sessions": 0,
+     "orders": 0,
+     "revenue": 0.0
+    },
+    {
+     "ym": "2024-12",
+     "spend": 0.0,
+     "clicks": 0,
+     "impressions": 0,
+     "sessions": 0,
+     "orders": 0,
+     "revenue": 0.0
+    },
+    {
+     "ym": "2025-01",
+     "spend": 0.0,
+     "clicks": 0,
+     "impressions": 0,
+     "sessions": 0,
+     "orders": 0,
+     "revenue": 0.0
+    },
+    {
+     "ym": "2025-02",
+     "spend": 0.0,
+     "clicks": 0,
+     "impressions": 0,
+     "sessions": 0,
+     "orders": 0,
+     "revenue": 0.0
+    },
+    {
+     "ym": "2025-03",
+     "spend": 0.0,
+     "clicks": 0,
+     "impressions": 0,
+     "sessions": 0,
+     "orders": 0,
+     "revenue": 0.0
+    },
+    {
+     "ym": "2025-04",
+     "spend": 0.0,
+     "clicks": 0,
+     "impressions": 0,
+     "sessions": 0,
+     "orders": 0,
+     "revenue": 0.0
+    },
+    {
+     "ym": "2025-05",
+     "spend": 0.0,
+     "clicks": 0,
+     "impressions": 0,
+     "sessions": 0,
+     "orders": 0,
+     "revenue": 0.0
+    },
+    {
+     "ym": "2025-06",
+     "spend": 0.0,
+     "clicks": 0,
+     "impressions": 0,
+     "sessions": 0,
+     "orders": 0,
+     "revenue": 0.0
+    },
+    {
+     "ym": "2025-07",
+     "spend": 0.0,
+     "clicks": 0,
+     "impressions": 0,
+     "sessions": 0,
+     "orders": 0,
+     "revenue": 0.0
+    },
+    {
+     "ym": "2025-08",
+     "spend": 0.0,
+     "clicks": 0,
+     "impressions": 0,
+     "sessions": 0,
+     "orders": 0,
+     "revenue": 0.0
+    },
+    {
+     "ym": "2025-09",
+     "spend": 0.0,
+     "clicks": 0,
+     "impressions": 0,
+     "sessions": 0,
+     "orders": 0,
+     "revenue": 0.0
+    },
+    {
+     "ym": "2025-10",
+     "spend": 0.0,
+     "clicks": 0,
+     "impressions": 0,
+     "sessions": 0,
+     "orders": 0,
+     "revenue": 0.0
+    },
+    {
+     "ym": "2025-11",
+     "spend": 0.0,
+     "clicks": 0,
+     "impressions": 0,
+     "sessions": 0,
+     "orders": 0,
+     "revenue": 0.0
+    },
+    {
+     "ym": "2025-12",
+     "spend": 0.0,
+     "clicks": 0,
+     "impressions": 0,
+     "sessions": 0,
+     "orders": 0,
+     "revenue": 0.0
+    },
+    {
+     "ym": "2026-01",
+     "spend": 0.0,
+     "clicks": 0,
+     "impressions": 0,
+     "sessions": 0,
+     "orders": 0,
+     "revenue": 0.0
+    },
+    {
+     "ym": "2026-02",
+     "spend": 0.0,
+     "clicks": 0,
+     "impressions": 0,
+     "sessions": 0,
+     "orders": 0,
+     "revenue": 0.0
+    },
+    {
+     "ym": "2026-03",
+     "spend": 0.0,
+     "clicks": 0,
+     "impressions": 0,
+     "sessions": 0,
+     "orders": 0,
+     "revenue": 0.0
+    },
+    {
+     "ym": "2026-04",
+     "spend": 0.0,
+     "clicks": 0,
+     "impressions": 0,
+     "sessions": 0,
+     "orders": 0,
+     "revenue": 0.0
+    },
+    {
+     "ym": "2026-05",
+     "spend": 0.0,
+     "clicks": 0,
+     "impressions": 0,
+     "sessions": 0,
+     "orders": 0,
+     "revenue": 0.0
+    },
+    {
+     "ym": "2026-06",
+     "spend": 0.0,
+     "clicks": 0,
+     "impressions": 0,
+     "sessions": 0,
+     "orders": 0,
+     "revenue": 0.0
+    },
+    {
+     "ym": "2026-07",
+     "spend": 0.0,
+     "clicks": 0,
+     "impressions": 0,
+     "sessions": 0,
+     "orders": 0,
+     "revenue": 0.0
+    },
+    {
+     "ym": "2026-08",
+     "spend": 0.0,
+     "clicks": 0,
+     "impressions": 0,
+     "sessions": 0,
+     "orders": 0,
+     "revenue": 0.0
+    },
+    {
+     "ym": "2026-09",
+     "spend": 0.0,
+     "clicks": 0,
+     "impressions": 0,
+     "sessions": 0,
+     "orders": 0,
+     "revenue": 0.0
+    },
+    {
+     "ym": "2026-10",
+     "spend": 0.0,
+     "clicks": 0,
+     "impressions": 0,
+     "sessions": 0,
+     "orders": 0,
+     "revenue": 0.0
+    },
+    {
+     "ym": "2026-11",
+     "spend": 0.0,
+     "clicks": 0,
+     "impressions": 0,
+     "sessions": 0,
+     "orders": 0,
+     "revenue": 0.0
+    }
+   ]
+  },
+  {
+   "platform": "google",
+   "campaign": "Personal Pan Pizza",
+   "kind": "campaign",
+   "status": "PAUSED",
+   "channel": "SHOPPING",
+   "monthly": [
+    {
+     "ym": "2024-01",
+     "spend": 0.0,
+     "clicks": 0,
+     "impressions": 0,
+     "sessions": 0,
+     "orders": 0,
+     "revenue": 0.0
+    },
+    {
+     "ym": "2024-02",
+     "spend": 0.0,
+     "clicks": 0,
+     "impressions": 0,
+     "sessions": 0,
+     "orders": 0,
+     "revenue": 0.0
+    },
+    {
+     "ym": "2024-03",
+     "spend": 0.0,
+     "clicks": 0,
+     "impressions": 0,
+     "sessions": 0,
+     "orders": 0,
+     "revenue": 0.0
+    },
+    {
+     "ym": "2024-04",
+     "spend": 0.0,
+     "clicks": 0,
+     "impressions": 0,
+     "sessions": 0,
+     "orders": 0,
+     "revenue": 0.0
+    },
+    {
+     "ym": "2024-05",
+     "spend": 0.0,
+     "clicks": 0,
+     "impressions": 0,
+     "sessions": 0,
+     "orders": 0,
+     "revenue": 0.0
+    },
+    {
+     "ym": "2024-06",
+     "spend": 0.0,
+     "clicks": 0,
+     "impressions": 0,
+     "sessions": 0,
+     "orders": 0,
+     "revenue": 0.0
+    },
+    {
+     "ym": "2024-07",
+     "spend": 0.0,
+     "clicks": 0,
+     "impressions": 0,
+     "sessions": 0,
+     "orders": 0,
+     "revenue": 0.0
+    },
+    {
+     "ym": "2024-08",
+     "spend": 0.0,
+     "clicks": 0,
+     "impressions": 0,
+     "sessions": 0,
+     "orders": 0,
+     "revenue": 0.0
+    },
+    {
+     "ym": "2024-09",
+     "spend": 0.0,
+     "clicks": 0,
+     "impressions": 0,
+     "sessions": 0,
+     "orders": 0,
+     "revenue": 0.0
+    },
+    {
+     "ym": "2024-10",
+     "spend": 0.0,
+     "clicks": 0,
+     "impressions": 0,
+     "sessions": 0,
+     "orders": 0,
+     "revenue": 0.0
+    },
+    {
+     "ym": "2024-11",
+     "spend": 0.0,
+     "clicks": 0,
+     "impressions": 0,
+     "sessions": 0,
+     "orders": 0,
+     "revenue": 0.0
+    },
+    {
+     "ym": "2024-12",
+     "spend": 0.0,
+     "clicks": 0,
+     "impressions": 0,
+     "sessions": 0,
+     "orders": 0,
+     "revenue": 0.0
+    },
+    {
+     "ym": "2025-01",
+     "spend": 0.0,
+     "clicks": 0,
+     "impressions": 0,
+     "sessions": 0,
+     "orders": 0,
+     "revenue": 0.0
+    },
+    {
+     "ym": "2025-02",
+     "spend": 0.0,
+     "clicks": 0,
+     "impressions": 0,
+     "sessions": 0,
+     "orders": 0,
+     "revenue": 0.0
+    },
+    {
+     "ym": "2025-03",
+     "spend": 0.0,
+     "clicks": 0,
+     "impressions": 0,
+     "sessions": 0,
+     "orders": 0,
+     "revenue": 0.0
+    },
+    {
+     "ym": "2025-04",
+     "spend": 0.0,
+     "clicks": 0,
+     "impressions": 0,
+     "sessions": 0,
+     "orders": 0,
+     "revenue": 0.0
+    },
+    {
+     "ym": "2025-05",
+     "spend": 0.0,
+     "clicks": 0,
+     "impressions": 0,
+     "sessions": 0,
+     "orders": 0,
+     "revenue": 0.0
+    },
+    {
+     "ym": "2025-06",
+     "spend": 199.96,
+     "clicks": 255,
+     "impressions": 20723,
+     "sessions": 222,
+     "orders": 0,
+     "revenue": 0.0
+    },
+    {
+     "ym": "2025-07",
+     "spend": 73.48,
+     "clicks": 87,
+     "impressions": 8486,
+     "sessions": 88,
+     "orders": 1,
+     "revenue": 70.07
+    },
+    {
+     "ym": "2025-08",
+     "spend": 0.0,
+     "clicks": 0,
+     "impressions": 0,
+     "sessions": 1,
+     "orders": 0,
+     "revenue": 0.0
+    },
+    {
+     "ym": "2025-09",
+     "spend": 0.0,
+     "clicks": 0,
+     "impressions": 0,
+     "sessions": 0,
+     "orders": 0,
+     "revenue": 0.0
+    },
+    {
+     "ym": "2025-10",
+     "spend": 0.0,
+     "clicks": 0,
+     "impressions": 0,
+     "sessions": 0,
+     "orders": 0,
+     "revenue": 0.0
+    },
+    {
+     "ym": "2025-11",
+     "spend": 0.0,
+     "clicks": 0,
+     "impressions": 0,
+     "sessions": 0,
+     "orders": 0,
+     "revenue": 0.0
+    },
+    {
+     "ym": "2025-12",
+     "spend": 0.0,
+     "clicks": 0,
+     "impressions": 0,
+     "sessions": 0,
+     "orders": 0,
+     "revenue": 0.0
+    },
+    {
+     "ym": "2026-01",
+     "spend": 0.0,
+     "clicks": 0,
+     "impressions": 0,
+     "sessions": 0,
+     "orders": 0,
+     "revenue": 0.0
+    },
+    {
+     "ym": "2026-02",
+     "spend": 0.0,
+     "clicks": 0,
+     "impressions": 0,
+     "sessions": 0,
+     "orders": 0,
+     "revenue": 0.0
+    },
+    {
+     "ym": "2026-03",
+     "spend": 0.0,
+     "clicks": 0,
+     "impressions": 0,
+     "sessions": 0,
+     "orders": 0,
+     "revenue": 0.0
+    },
+    {
+     "ym": "2026-04",
+     "spend": 0.0,
+     "clicks": 0,
+     "impressions": 0,
+     "sessions": 0,
+     "orders": 0,
+     "revenue": 0.0
+    },
+    {
+     "ym": "2026-05",
+     "spend": 0.0,
+     "clicks": 0,
+     "impressions": 0,
+     "sessions": 0,
+     "orders": 0,
+     "revenue": 0.0
+    },
+    {
+     "ym": "2026-06",
+     "spend": 0.0,
+     "clicks": 0,
+     "impressions": 0,
+     "sessions": 0,
+     "orders": 0,
+     "revenue": 0.0
+    },
+    {
+     "ym": "2026-07",
+     "spend": 0.0,
+     "clicks": 0,
+     "impressions": 0,
+     "sessions": 0,
+     "orders": 0,
+     "revenue": 0.0
+    },
+    {
+     "ym": "2026-08",
+     "spend": 0.0,
+     "clicks": 0,
+     "impressions": 0,
+     "sessions": 0,
+     "orders": 0,
+     "revenue": 0.0
+    },
+    {
+     "ym": "2026-09",
+     "spend": 0.0,
+     "clicks": 0,
+     "impressions": 0,
+     "sessions": 0,
+     "orders": 0,
+     "revenue": 0.0
+    },
+    {
+     "ym": "2026-10",
+     "spend": 0.0,
+     "clicks": 0,
+     "impressions": 0,
+     "sessions": 0,
+     "orders": 0,
+     "revenue": 0.0
+    },
+    {
+     "ym": "2026-11",
+     "spend": 0.0,
+     "clicks": 0,
+     "impressions": 0,
+     "sessions": 0,
+     "orders": 0,
+     "revenue": 0.0
+    }
+   ]
+  },
+  {
+   "platform": "google",
+   "campaign": "Lloyd Pans Brand - Cyber Week",
+   "kind": "campaign",
+   "status": "PAUSED",
+   "channel": "SEARCH",
+   "monthly": [
+    {
+     "ym": "2024-01",
+     "spend": 0.0,
+     "clicks": 0,
+     "impressions": 0,
+     "sessions": 0,
+     "orders": 0,
+     "revenue": 0.0
+    },
+    {
+     "ym": "2024-02",
+     "spend": 0.0,
+     "clicks": 0,
+     "impressions": 0,
+     "sessions": 0,
+     "orders": 0,
+     "revenue": 0.0
+    },
+    {
+     "ym": "2024-03",
+     "spend": 0.0,
+     "clicks": 0,
+     "impressions": 0,
+     "sessions": 0,
+     "orders": 0,
+     "revenue": 0.0
+    },
+    {
+     "ym": "2024-04",
+     "spend": 0.0,
+     "clicks": 0,
+     "impressions": 0,
+     "sessions": 0,
+     "orders": 0,
+     "revenue": 0.0
+    },
+    {
+     "ym": "2024-05",
+     "spend": 0.0,
+     "clicks": 0,
+     "impressions": 0,
+     "sessions": 0,
+     "orders": 0,
+     "revenue": 0.0
+    },
+    {
+     "ym": "2024-06",
+     "spend": 0.0,
+     "clicks": 0,
+     "impressions": 0,
+     "sessions": 0,
+     "orders": 0,
+     "revenue": 0.0
+    },
+    {
+     "ym": "2024-07",
+     "spend": 0.0,
+     "clicks": 0,
+     "impressions": 0,
+     "sessions": 0,
+     "orders": 0,
+     "revenue": 0.0
+    },
+    {
+     "ym": "2024-08",
+     "spend": 0.0,
+     "clicks": 0,
+     "impressions": 0,
+     "sessions": 0,
+     "orders": 0,
+     "revenue": 0.0
+    },
+    {
+     "ym": "2024-09",
+     "spend": 0.0,
+     "clicks": 0,
+     "impressions": 0,
+     "sessions": 0,
+     "orders": 0,
+     "revenue": 0.0
+    },
+    {
+     "ym": "2024-10",
+     "spend": 0.0,
+     "clicks": 0,
+     "impressions": 0,
+     "sessions": 0,
+     "orders": 0,
+     "revenue": 0.0
+    },
+    {
+     "ym": "2024-11",
+     "spend": 0.0,
+     "clicks": 0,
+     "impressions": 0,
+     "sessions": 0,
+     "orders": 0,
+     "revenue": 0.0
+    },
+    {
+     "ym": "2024-12",
+     "spend": 45.29,
+     "clicks": 370,
+     "impressions": 1465,
+     "sessions": 434,
+     "orders": 14,
+     "revenue": 5219.91
+    },
+    {
+     "ym": "2025-01",
+     "spend": 5.39,
+     "clicks": 70,
+     "impressions": 205,
+     "sessions": 97,
+     "orders": 1,
+     "revenue": 219.03
+    },
+    {
+     "ym": "2025-02",
+     "spend": 0.0,
+     "clicks": 0,
+     "impressions": 0,
+     "sessions": 1,
+     "orders": 0,
+     "revenue": 0.0
+    },
+    {
+     "ym": "2025-03",
+     "spend": 0.0,
+     "clicks": 0,
+     "impressions": 0,
+     "sessions": 1,
+     "orders": 0,
+     "revenue": 0.0
+    },
+    {
+     "ym": "2025-04",
+     "spend": 0.0,
+     "clicks": 0,
+     "impressions": 0,
+     "sessions": 0,
+     "orders": 0,
+     "revenue": 0.0
+    },
+    {
+     "ym": "2025-05",
+     "spend": 0.0,
+     "clicks": 0,
+     "impressions": 0,
+     "sessions": 0,
+     "orders": 0,
+     "revenue": 0.0
+    },
+    {
+     "ym": "2025-06",
+     "spend": 0.0,
+     "clicks": 0,
+     "impressions": 0,
+     "sessions": 0,
+     "orders": 0,
+     "revenue": 0.0
+    },
+    {
+     "ym": "2025-07",
+     "spend": 0.0,
+     "clicks": 0,
+     "impressions": 0,
+     "sessions": 0,
+     "orders": 0,
+     "revenue": 0.0
+    },
+    {
+     "ym": "2025-08",
+     "spend": 0.0,
+     "clicks": 0,
+     "impressions": 0,
+     "sessions": 0,
+     "orders": 0,
+     "revenue": 0.0
+    },
+    {
+     "ym": "2025-09",
+     "spend": 0.0,
+     "clicks": 0,
+     "impressions": 0,
+     "sessions": 0,
+     "orders": 0,
+     "revenue": 0.0
+    },
+    {
+     "ym": "2025-10",
+     "spend": 0.0,
+     "clicks": 0,
+     "impressions": 0,
+     "sessions": 0,
+     "orders": 0,
+     "revenue": 0.0
+    },
+    {
+     "ym": "2025-11",
+     "spend": 0.0,
+     "clicks": 0,
+     "impressions": 0,
+     "sessions": 0,
+     "orders": 0,
+     "revenue": 0.0
+    },
+    {
+     "ym": "2025-12",
+     "spend": 0.0,
+     "clicks": 0,
+     "impressions": 0,
+     "sessions": 0,
+     "orders": 0,
+     "revenue": 0.0
+    },
+    {
+     "ym": "2026-01",
+     "spend": 0.0,
+     "clicks": 0,
+     "impressions": 0,
+     "sessions": 0,
+     "orders": 0,
+     "revenue": 0.0
+    },
+    {
+     "ym": "2026-02",
+     "spend": 0.0,
+     "clicks": 0,
+     "impressions": 0,
+     "sessions": 0,
+     "orders": 0,
+     "revenue": 0.0
+    },
+    {
+     "ym": "2026-03",
+     "spend": 0.0,
+     "clicks": 0,
+     "impressions": 0,
+     "sessions": 0,
+     "orders": 0,
+     "revenue": 0.0
+    },
+    {
+     "ym": "2026-04",
+     "spend": 0.0,
+     "clicks": 0,
+     "impressions": 0,
+     "sessions": 0,
+     "orders": 0,
+     "revenue": 0.0
+    },
+    {
+     "ym": "2026-05",
+     "spend": 0.0,
+     "clicks": 0,
+     "impressions": 0,
+     "sessions": 0,
+     "orders": 0,
+     "revenue": 0.0
+    },
+    {
+     "ym": "2026-06",
+     "spend": 0.0,
+     "clicks": 0,
+     "impressions": 0,
+     "sessions": 0,
+     "orders": 0,
+     "revenue": 0.0
+    },
+    {
+     "ym": "2026-07",
+     "spend": 0.0,
+     "clicks": 0,
+     "impressions": 0,
+     "sessions": 0,
+     "orders": 0,
+     "revenue": 0.0
+    },
+    {
+     "ym": "2026-08",
+     "spend": 0.0,
+     "clicks": 0,
+     "impressions": 0,
+     "sessions": 0,
+     "orders": 0,
+     "revenue": 0.0
+    },
+    {
+     "ym": "2026-09",
+     "spend": 0.0,
+     "clicks": 0,
+     "impressions": 0,
+     "sessions": 0,
+     "orders": 0,
+     "revenue": 0.0
+    },
+    {
+     "ym": "2026-10",
+     "spend": 0.0,
+     "clicks": 0,
+     "impressions": 0,
+     "sessions": 0,
+     "orders": 0,
+     "revenue": 0.0
+    },
+    {
+     "ym": "2026-11",
+     "spend": 0.0,
+     "clicks": 0,
+     "impressions": 0,
+     "sessions": 0,
+     "orders": 0,
+     "revenue": 0.0
+    }
+   ]
+  },
+  {
+   "platform": "google",
+   "campaign": "Campaign not resolved in GA4",
+   "kind": "unresolved",
+   "unresolved_tags": [
+    "(direct)",
+    "(not set)",
+    "(organic)",
+    "(referral)",
+    "18137535585+1057390131",
+    "18137535585+4798329636831280894"
+   ],
+   "monthly": [
+    {
+     "ym": "2024-01",
+     "spend": 0.0,
+     "clicks": 0,
+     "impressions": 0,
+     "sessions": 62,
+     "orders": 0,
+     "revenue": 0.0
+    },
+    {
+     "ym": "2024-02",
+     "spend": 0.0,
+     "clicks": 0,
+     "impressions": 0,
+     "sessions": 68,
+     "orders": 1,
+     "revenue": 519.31
+    },
+    {
+     "ym": "2024-03",
+     "spend": 0.0,
+     "clicks": 0,
+     "impressions": 0,
+     "sessions": 55,
+     "orders": 2,
+     "revenue": 368.6
+    },
+    {
+     "ym": "2024-04",
+     "spend": 0.0,
+     "clicks": 0,
+     "impressions": 0,
+     "sessions": 42,
+     "orders": 1,
+     "revenue": 67.1
+    },
+    {
+     "ym": "2024-05",
+     "spend": 0.0,
+     "clicks": 0,
+     "impressions": 0,
+     "sessions": 60,
+     "orders": 1,
+     "revenue": 61.99
+    },
+    {
+     "ym": "2024-06",
+     "spend": 0.0,
+     "clicks": 0,
+     "impressions": 0,
+     "sessions": 49,
+     "orders": 1,
+     "revenue": 113.64
+    },
+    {
+     "ym": "2024-07",
+     "spend": 0.0,
+     "clicks": 0,
+     "impressions": 0,
+     "sessions": 139,
+     "orders": 1,
+     "revenue": 118.25
+    },
+    {
+     "ym": "2024-08",
+     "spend": 0.0,
+     "clicks": 0,
+     "impressions": 0,
+     "sessions": 222,
+     "orders": 0,
+     "revenue": 0.0
+    },
+    {
+     "ym": "2024-09",
+     "spend": 0.0,
+     "clicks": 0,
+     "impressions": 0,
+     "sessions": 177,
+     "orders": 1,
+     "revenue": 139.36
+    },
+    {
+     "ym": "2024-10",
+     "spend": 0.0,
+     "clicks": 0,
+     "impressions": 0,
+     "sessions": 59,
+     "orders": 0,
+     "revenue": 0.0
+    },
+    {
+     "ym": "2024-11",
+     "spend": 0.0,
+     "clicks": 0,
+     "impressions": 0,
+     "sessions": 220,
+     "orders": 1,
+     "revenue": 65.52
+    },
+    {
+     "ym": "2024-12",
+     "spend": 0.0,
+     "clicks": 0,
+     "impressions": 0,
+     "sessions": 229,
+     "orders": 1,
+     "revenue": 942.0
+    },
+    {
+     "ym": "2025-01",
+     "spend": 0.0,
+     "clicks": 0,
+     "impressions": 0,
+     "sessions": 249,
+     "orders": 0,
+     "revenue": 0.0
+    },
+    {
+     "ym": "2025-02",
+     "spend": 0.0,
+     "clicks": 0,
+     "impressions": 0,
+     "sessions": 190,
+     "orders": 1,
+     "revenue": 313.22
+    },
+    {
+     "ym": "2025-03",
+     "spend": 0.0,
+     "clicks": 0,
+     "impressions": 0,
+     "sessions": 163,
+     "orders": 2,
+     "revenue": 1302.21
+    },
+    {
+     "ym": "2025-04",
+     "spend": 0.0,
+     "clicks": 0,
+     "impressions": 0,
+     "sessions": 96,
+     "orders": 1,
+     "revenue": 726.36
+    },
+    {
+     "ym": "2025-05",
+     "spend": 0.0,
+     "clicks": 0,
+     "impressions": 0,
+     "sessions": 72,
+     "orders": 0,
+     "revenue": 0.0
+    },
+    {
+     "ym": "2025-06",
+     "spend": 0.0,
+     "clicks": 0,
+     "impressions": 0,
+     "sessions": 84,
+     "orders": 0,
+     "revenue": 0.0
+    },
+    {
+     "ym": "2025-07",
+     "spend": 0.0,
+     "clicks": 0,
+     "impressions": 0,
+     "sessions": 67,
+     "orders": 1,
+     "revenue": 204.09
+    },
+    {
+     "ym": "2025-08",
+     "spend": 0.0,
+     "clicks": 0,
+     "impressions": 0,
+     "sessions": 72,
+     "orders": 2,
+     "revenue": 1270.93
+    },
+    {
+     "ym": "2025-09",
+     "spend": 0.0,
+     "clicks": 0,
+     "impressions": 0,
+     "sessions": 231,
+     "orders": 1,
+     "revenue": 100.72
+    },
+    {
+     "ym": "2025-10",
+     "spend": 0.0,
+     "clicks": 0,
+     "impressions": 0,
+     "sessions": 361,
+     "orders": 4,
+     "revenue": 344.15
+    },
+    {
+     "ym": "2025-11",
+     "spend": 0.0,
+     "clicks": 0,
+     "impressions": 0,
+     "sessions": 301,
+     "orders": 3,
+     "revenue": 480.8
+    },
+    {
+     "ym": "2025-12",
+     "spend": 0.0,
+     "clicks": 0,
+     "impressions": 0,
+     "sessions": 292,
+     "orders": 0,
+     "revenue": 0.0
+    },
+    {
+     "ym": "2026-01",
+     "spend": 0.0,
+     "clicks": 0,
+     "impressions": 0,
+     "sessions": 484,
+     "orders": 4,
+     "revenue": 1063.95
+    },
+    {
+     "ym": "2026-02",
+     "spend": 0.0,
+     "clicks": 0,
+     "impressions": 0,
+     "sessions": 316,
+     "orders": 2,
+     "revenue": 248.43
+    },
+    {
+     "ym": "2026-03",
+     "spend": 0.0,
+     "clicks": 0,
+     "impressions": 0,
+     "sessions": 207,
+     "orders": 4,
+     "revenue": 2851.94
+    },
+    {
+     "ym": "2026-04",
+     "spend": 0.0,
+     "clicks": 0,
+     "impressions": 0,
+     "sessions": 209,
+     "orders": 2,
+     "revenue": 177.0
+    },
+    {
+     "ym": "2026-05",
+     "spend": 0.0,
+     "clicks": 0,
+     "impressions": 0,
+     "sessions": 143,
+     "orders": 0,
+     "revenue": 0.0
+    },
+    {
+     "ym": "2026-06",
+     "spend": 0.0,
+     "clicks": 0,
+     "impressions": 0,
+     "sessions": 159,
+     "orders": 0,
+     "revenue": 0.0
+    },
+    {
+     "ym": "2026-07",
+     "spend": 0.0,
+     "clicks": 0,
+     "impressions": 0,
+     "sessions": 182,
+     "orders": 4,
+     "revenue": 454.67
+    },
+    {
+     "ym": "2026-08",
+     "spend": 0.0,
+     "clicks": 0,
+     "impressions": 0,
+     "sessions": 186,
+     "orders": 0,
+     "revenue": 0.0
+    },
+    {
+     "ym": "2026-09",
+     "spend": 0.0,
+     "clicks": 0,
+     "impressions": 0,
+     "sessions": 156,
+     "orders": 1,
+     "revenue": 77.81
+    },
+    {
+     "ym": "2026-10",
+     "spend": 0.0,
+     "clicks": 0,
+     "impressions": 0,
+     "sessions": 157,
+     "orders": 1,
+     "revenue": 82.24
+    },
+    {
+     "ym": "2026-11",
+     "spend": 0.0,
+     "clicks": 0,
+     "impressions": 0,
+     "sessions": 2863,
+     "orders": 3,
+     "revenue": 734.57
+    }
+   ]
+  },
+  {
+   "platform": "microsoft",
+   "campaign": "Commercial",
+   "kind": "campaign",
+   "monthly": [
+    {
+     "ym": "2024-01",
+     "spend": 264.03,
+     "clicks": 469,
+     "impressions": 22207,
+     "sessions": 400,
+     "orders": 0,
+     "revenue": 0.0
+    },
+    {
+     "ym": "2024-02",
+     "spend": 304.34,
+     "clicks": 828,
+     "impressions": 60919,
+     "sessions": 653,
+     "orders": 0,
+     "revenue": 0.0
+    },
+    {
+     "ym": "2024-03",
+     "spend": 295.32,
+     "clicks": 825,
+     "impressions": 80898,
+     "sessions": 792,
+     "orders": 0,
+     "revenue": 0.0
+    },
+    {
+     "ym": "2024-04",
+     "spend": 289.43,
+     "clicks": 904,
+     "impressions": 70479,
+     "sessions": 868,
+     "orders": 1,
+     "revenue": 856.86
+    },
+    {
+     "ym": "2024-05",
+     "spend": 280.8,
+     "clicks": 970,
+     "impressions": 59045,
+     "sessions": 894,
+     "orders": 0,
+     "revenue": 0.0
+    },
+    {
+     "ym": "2024-06",
+     "spend": 285.03,
+     "clicks": 605,
+     "impressions": 76434,
+     "sessions": 541,
+     "orders": 1,
+     "revenue": 506.82
+    },
+    {
+     "ym": "2024-07",
+     "spend": 281.99,
+     "clicks": 660,
+     "impressions": 127133,
+     "sessions": 493,
+     "orders": 1,
+     "revenue": 121.48
+    },
+    {
+     "ym": "2024-08",
+     "spend": 287.56,
+     "clicks": 707,
+     "impressions": 155915,
+     "sessions": 457,
+     "orders": 0,
+     "revenue": 0.0
+    },
+    {
+     "ym": "2024-09",
+     "spend": 292.04,
+     "clicks": 530,
+     "impressions": 110646,
+     "sessions": 408,
+     "orders": 0,
+     "revenue": 0.0
+    },
+    {
+     "ym": "2024-10",
+     "spend": 301.7,
+     "clicks": 475,
+     "impressions": 126779,
+     "sessions": 385,
+     "orders": 0,
+     "revenue": 0.0
+    },
+    {
+     "ym": "2024-11",
+     "spend": 273.76,
+     "clicks": 507,
+     "impressions": 108092,
+     "sessions": 360,
+     "orders": 3,
+     "revenue": 423.09
+    },
+    {
+     "ym": "2024-12",
+     "spend": 296.21,
+     "clicks": 680,
+     "impressions": 126180,
+     "sessions": 514,
+     "orders": 6,
+     "revenue": 563.62
+    },
+    {
+     "ym": "2025-01",
+     "spend": 303.51,
+     "clicks": 795,
+     "impressions": 183486,
+     "sessions": 641,
+     "orders": 3,
+     "revenue": 3580.46
+    },
+    {
+     "ym": "2025-02",
+     "spend": 304.07,
+     "clicks": 821,
+     "impressions": 170387,
+     "sessions": 653,
+     "orders": 1,
+     "revenue": 238.44
+    },
+    {
+     "ym": "2025-03",
+     "spend": 220.62,
+     "clicks": 569,
+     "impressions": 75665,
+     "sessions": 430,
+     "orders": 1,
+     "revenue": 128.78
+    },
+    {
+     "ym": "2025-04",
+     "spend": 302.56,
+     "clicks": 703,
+     "impressions": 115682,
+     "sessions": 543,
+     "orders": 2,
+     "revenue": 338.14
+    },
+    {
+     "ym": "2025-05",
+     "spend": 304.3,
+     "clicks": 648,
+     "impressions": 112528,
+     "sessions": 548,
+     "orders": 0,
+     "revenue": 0.0
+    },
+    {
+     "ym": "2025-06",
+     "spend": 291.9,
+     "clicks": 649,
+     "impressions": 135521,
+     "sessions": 561,
+     "orders": 1,
+     "revenue": 140.37
+    },
+    {
+     "ym": "2025-07",
+     "spend": 303.34,
+     "clicks": 676,
+     "impressions": 124394,
+     "sessions": 594,
+     "orders": 0,
+     "revenue": 0.0
+    },
+    {
+     "ym": "2025-08",
+     "spend": 293.71,
+     "clicks": 638,
+     "impressions": 109386,
+     "sessions": 548,
+     "orders": 1,
+     "revenue": 344.97
+    },
+    {
+     "ym": "2025-09",
+     "spend": 288.2,
+     "clicks": 643,
+     "impressions": 97832,
+     "sessions": 523,
+     "orders": 1,
+     "revenue": 57.14
+    },
+    {
+     "ym": "2025-10",
+     "spend": 303.53,
+     "clicks": 702,
+     "impressions": 106664,
+     "sessions": 596,
+     "orders": 1,
+     "revenue": 83.64
+    },
+    {
+     "ym": "2025-11",
+     "spend": 291.74,
+     "clicks": 688,
+     "impressions": 90763,
+     "sessions": 694,
+     "orders": 0,
+     "revenue": 0.0
+    },
+    {
+     "ym": "2025-12",
+     "spend": 304.15,
+     "clicks": 701,
+     "impressions": 83007,
+     "sessions": 733,
+     "orders": 3,
+     "revenue": 446.27
+    },
+    {
+     "ym": "2026-01",
+     "spend": 303.98,
+     "clicks": 868,
+     "impressions": 141207,
+     "sessions": 894,
+     "orders": 1,
+     "revenue": 115.21
+    },
+    {
+     "ym": "2026-02",
+     "spend": 303.34,
+     "clicks": 865,
+     "impressions": 122362,
+     "sessions": 763,
+     "orders": 0,
+     "revenue": 0.0
+    },
+    {
+     "ym": "2026-03",
+     "spend": 301.79,
+     "clicks": 778,
+     "impressions": 114146,
+     "sessions": 652,
+     "orders": 1,
+     "revenue": 99.12
+    },
+    {
+     "ym": "2026-04",
+     "spend": 303.84,
+     "clicks": 804,
+     "impressions": 101929,
+     "sessions": 672,
+     "orders": 1,
+     "revenue": 100.86
+    },
+    {
+     "ym": "2026-05",
+     "spend": 302.72,
+     "clicks": 746,
+     "impressions": 77215,
+     "sessions": 625,
+     "orders": 2,
+     "revenue": 144.66
+    },
+    {
+     "ym": "2026-06",
+     "spend": 301.85,
+     "clicks": 690,
+     "impressions": 87455,
+     "sessions": 596,
+     "orders": 2,
+     "revenue": 2813.71
+    },
+    {
+     "ym": "2026-07",
+     "spend": 303.53,
+     "clicks": 749,
+     "impressions": 112385,
+     "sessions": 694,
+     "orders": 3,
+     "revenue": 248.34
+    },
+    {
+     "ym": "2026-08",
+     "spend": 297.84,
+     "clicks": 705,
+     "impressions": 81445,
+     "sessions": 631,
+     "orders": 0,
+     "revenue": 0.0
+    },
+    {
+     "ym": "2026-09",
+     "spend": 303.51,
+     "clicks": 696,
+     "impressions": 69320,
+     "sessions": 607,
+     "orders": 0,
+     "revenue": 0.0
+    },
+    {
+     "ym": "2026-10",
+     "spend": 304.18,
+     "clicks": 735,
+     "impressions": 66747,
+     "sessions": 606,
+     "orders": 1,
+     "revenue": 104.98
+    },
+    {
+     "ym": "2026-11",
+     "spend": 303.91,
+     "clicks": 775,
+     "impressions": 73865,
+     "sessions": 657,
+     "orders": 0,
+     "revenue": 0.0
+    }
+   ]
+  },
+  {
+   "platform": "microsoft",
+   "campaign": "Lloyd Pans Brand",
+   "kind": "campaign",
+   "monthly": [
+    {
+     "ym": "2024-01",
+     "spend": 303.74,
+     "clicks": 299,
+     "impressions": 49028,
+     "sessions": 344,
+     "orders": 12,
+     "revenue": 1717.2
+    },
+    {
+     "ym": "2024-02",
+     "spend": 304.27,
+     "clicks": 287,
+     "impressions": 58126,
+     "sessions": 303,
+     "orders": 10,
+     "revenue": 1984.77
+    },
+    {
+     "ym": "2024-03",
+     "spend": 285.17,
+     "clicks": 268,
+     "impressions": 47508,
+     "sessions": 304,
+     "orders": 21,
+     "revenue": 9910.24
+    },
+    {
+     "ym": "2024-04",
+     "spend": 0.0,
+     "clicks": 0,
+     "impressions": 0,
+     "sessions": 288,
+     "orders": 15,
+     "revenue": 6100.96
+    },
+    {
+     "ym": "2024-05",
+     "spend": 275.16,
+     "clicks": 224,
+     "impressions": 34033,
+     "sessions": 246,
+     "orders": 8,
+     "revenue": 2251.49
+    },
+    {
+     "ym": "2024-06",
+     "spend": 272.09,
+     "clicks": 232,
+     "impressions": 30703,
+     "sessions": 253,
+     "orders": 13,
+     "revenue": 5180.81
+    },
+    {
+     "ym": "2024-07",
+     "spend": 246.68,
+     "clicks": 263,
+     "impressions": 44613,
+     "sessions": 290,
+     "orders": 12,
+     "revenue": 2655.02
+    },
+    {
+     "ym": "2024-08",
+     "spend": 266.17,
+     "clicks": 261,
+     "impressions": 67577,
+     "sessions": 319,
+     "orders": 13,
+     "revenue": 8941.13
+    },
+    {
+     "ym": "2024-09",
+     "spend": 301.82,
+     "clicks": 314,
+     "impressions": 56343,
+     "sessions": 320,
+     "orders": 8,
+     "revenue": 3550.98
+    },
+    {
+     "ym": "2024-10",
+     "spend": 303.99,
+     "clicks": 356,
+     "impressions": 91815,
+     "sessions": 327,
+     "orders": 15,
+     "revenue": 2697.27
+    },
+    {
+     "ym": "2024-11",
+     "spend": 304.33,
+     "clicks": 388,
+     "impressions": 81153,
+     "sessions": 375,
+     "orders": 12,
+     "revenue": 2208.27
+    },
+    {
+     "ym": "2024-12",
+     "spend": 304.02,
+     "clicks": 479,
+     "impressions": 101944,
+     "sessions": 480,
+     "orders": 8,
+     "revenue": 1383.82
+    },
+    {
+     "ym": "2025-01",
+     "spend": 304.31,
+     "clicks": 596,
+     "impressions": 145841,
+     "sessions": 519,
+     "orders": 7,
+     "revenue": 1641.79
+    },
+    {
+     "ym": "2025-02",
+     "spend": 303.81,
+     "clicks": 648,
+     "impressions": 140198,
+     "sessions": 573,
+     "orders": 10,
+     "revenue": 2219.76
+    },
+    {
+     "ym": "2025-03",
+     "spend": 304.23,
+     "clicks": 662,
+     "impressions": 76087,
+     "sessions": 633,
+     "orders": 7,
+     "revenue": 3013.03
+    },
+    {
+     "ym": "2025-04",
+     "spend": 304.06,
+     "clicks": 643,
+     "impressions": 80132,
+     "sessions": 647,
+     "orders": 12,
+     "revenue": 5157.84
+    },
+    {
+     "ym": "2025-05",
+     "spend": 303.9,
+     "clicks": 621,
+     "impressions": 87690,
+     "sessions": 636,
+     "orders": 8,
+     "revenue": 2793.03
+    },
+    {
+     "ym": "2025-06",
+     "spend": 302.97,
+     "clicks": 620,
+     "impressions": 88945,
+     "sessions": 635,
+     "orders": 12,
+     "revenue": 2213.75
+    },
+    {
+     "ym": "2025-07",
+     "spend": 302.66,
+     "clicks": 634,
+     "impressions": 85875,
+     "sessions": 596,
+     "orders": 14,
+     "revenue": 3605.52
+    },
+    {
+     "ym": "2025-08",
+     "spend": 303.43,
+     "clicks": 629,
+     "impressions": 91611,
+     "sessions": 566,
+     "orders": 9,
+     "revenue": 6188.18
+    },
+    {
+     "ym": "2025-09",
+     "spend": 302.7,
+     "clicks": 608,
+     "impressions": 96666,
+     "sessions": 560,
+     "orders": 5,
+     "revenue": 627.02
+    },
+    {
+     "ym": "2025-10",
+     "spend": 302.54,
+     "clicks": 683,
+     "impressions": 79877,
+     "sessions": 648,
+     "orders": 16,
+     "revenue": 7302.7
+    },
+    {
+     "ym": "2025-11",
+     "spend": 304.05,
+     "clicks": 715,
+     "impressions": 74546,
+     "sessions": 730,
+     "orders": 12,
+     "revenue": 2940.23
+    },
+    {
+     "ym": "2025-12",
+     "spend": 303.89,
+     "clicks": 684,
+     "impressions": 72964,
+     "sessions": 717,
+     "orders": 13,
+     "revenue": 6390.18
+    },
+    {
+     "ym": "2026-01",
+     "spend": 303.74,
+     "clicks": 798,
+     "impressions": 106413,
+     "sessions": 821,
+     "orders": 11,
+     "revenue": 6917.61
+    },
+    {
+     "ym": "2026-02",
+     "spend": 303.74,
+     "clicks": 761,
+     "impressions": 117571,
+     "sessions": 764,
+     "orders": 1,
+     "revenue": 119.6
+    },
+    {
+     "ym": "2026-03",
+     "spend": 303.63,
+     "clicks": 727,
+     "impressions": 109310,
+     "sessions": 678,
+     "orders": 7,
+     "revenue": 3586.92
+    },
+    {
+     "ym": "2026-04",
+     "spend": 303.64,
+     "clicks": 752,
+     "impressions": 96952,
+     "sessions": 747,
+     "orders": 7,
+     "revenue": 1810.56
+    },
+    {
+     "ym": "2026-05",
+     "spend": 303.61,
+     "clicks": 731,
+     "impressions": 96400,
+     "sessions": 708,
+     "orders": 14,
+     "revenue": 5504.77
+    },
+    {
+     "ym": "2026-06",
+     "spend": 303.02,
+     "clicks": 693,
+     "impressions": 86075,
+     "sessions": 657,
+     "orders": 13,
+     "revenue": 2389.24
+    },
+    {
+     "ym": "2026-07",
+     "spend": 303.16,
+     "clicks": 738,
+     "impressions": 104572,
+     "sessions": 712,
+     "orders": 8,
+     "revenue": 3901.4
+    },
+    {
+     "ym": "2026-08",
+     "spend": 303.38,
+     "clicks": 652,
+     "impressions": 80311,
+     "sessions": 617,
+     "orders": 11,
+     "revenue": 3351.99
+    },
+    {
+     "ym": "2026-09",
+     "spend": 303.6,
+     "clicks": 642,
+     "impressions": 72334,
+     "sessions": 607,
+     "orders": 9,
+     "revenue": 1993.29
+    },
+    {
+     "ym": "2026-10",
+     "spend": 303.62,
+     "clicks": 647,
+     "impressions": 69276,
+     "sessions": 646,
+     "orders": 10,
+     "revenue": 4084.16
+    },
+    {
+     "ym": "2026-11",
+     "spend": 303.91,
+     "clicks": 613,
+     "impressions": 66139,
+     "sessions": 625,
+     "orders": 16,
+     "revenue": 3399.78
+    }
+   ]
+  },
+  {
+   "platform": "microsoft",
+   "campaign": "Custom",
+   "kind": "campaign",
+   "monthly": [
+    {
+     "ym": "2024-01",
+     "spend": 0.0,
+     "clicks": 0,
+     "impressions": 0,
+     "sessions": 0,
+     "orders": 0,
+     "revenue": 0.0
+    },
+    {
+     "ym": "2024-02",
+     "spend": 0.0,
+     "clicks": 0,
+     "impressions": 0,
+     "sessions": 0,
+     "orders": 0,
+     "revenue": 0.0
+    },
+    {
+     "ym": "2024-03",
+     "spend": 0.0,
+     "clicks": 0,
+     "impressions": 0,
+     "sessions": 0,
+     "orders": 0,
+     "revenue": 0.0
+    },
+    {
+     "ym": "2024-04",
+     "spend": 282.77,
+     "clicks": 304,
+     "impressions": 36437,
+     "sessions": 0,
+     "orders": 0,
+     "revenue": 0.0
+    },
+    {
+     "ym": "2024-05",
+     "spend": 0.0,
+     "clicks": 0,
+     "impressions": 0,
+     "sessions": 0,
+     "orders": 0,
+     "revenue": 0.0
+    },
+    {
+     "ym": "2024-06",
+     "spend": 0.0,
+     "clicks": 0,
+     "impressions": 0,
+     "sessions": 0,
+     "orders": 0,
+     "revenue": 0.0
+    },
+    {
+     "ym": "2024-07",
+     "spend": 0.0,
+     "clicks": 0,
+     "impressions": 0,
+     "sessions": 0,
+     "orders": 0,
+     "revenue": 0.0
+    },
+    {
+     "ym": "2024-08",
+     "spend": 0.0,
+     "clicks": 0,
+     "impressions": 0,
+     "sessions": 0,
+     "orders": 0,
+     "revenue": 0.0
+    },
+    {
+     "ym": "2024-09",
+     "spend": 0.0,
+     "clicks": 0,
+     "impressions": 0,
+     "sessions": 0,
+     "orders": 0,
+     "revenue": 0.0
+    },
+    {
+     "ym": "2024-10",
+     "spend": 0.0,
+     "clicks": 0,
+     "impressions": 0,
+     "sessions": 0,
+     "orders": 0,
+     "revenue": 0.0
+    },
+    {
+     "ym": "2024-11",
+     "spend": 0.0,
+     "clicks": 0,
+     "impressions": 0,
+     "sessions": 0,
+     "orders": 0,
+     "revenue": 0.0
+    },
+    {
+     "ym": "2024-12",
+     "spend": 0.0,
+     "clicks": 0,
+     "impressions": 0,
+     "sessions": 0,
+     "orders": 0,
+     "revenue": 0.0
+    },
+    {
+     "ym": "2025-01",
+     "spend": 0.0,
+     "clicks": 0,
+     "impressions": 0,
+     "sessions": 0,
+     "orders": 0,
+     "revenue": 0.0
+    },
+    {
+     "ym": "2025-02",
+     "spend": 0.0,
+     "clicks": 0,
+     "impressions": 0,
+     "sessions": 0,
+     "orders": 0,
+     "revenue": 0.0
+    },
+    {
+     "ym": "2025-03",
+     "spend": 0.0,
+     "clicks": 0,
+     "impressions": 0,
+     "sessions": 0,
+     "orders": 0,
+     "revenue": 0.0
+    },
+    {
+     "ym": "2025-04",
+     "spend": 0.0,
+     "clicks": 0,
+     "impressions": 0,
+     "sessions": 0,
+     "orders": 0,
+     "revenue": 0.0
+    },
+    {
+     "ym": "2025-05",
+     "spend": 0.0,
+     "clicks": 0,
+     "impressions": 0,
+     "sessions": 0,
+     "orders": 0,
+     "revenue": 0.0
+    },
+    {
+     "ym": "2025-06",
+     "spend": 0.0,
+     "clicks": 0,
+     "impressions": 0,
+     "sessions": 0,
+     "orders": 0,
+     "revenue": 0.0
+    },
+    {
+     "ym": "2025-07",
+     "spend": 0.0,
+     "clicks": 0,
+     "impressions": 0,
+     "sessions": 0,
+     "orders": 0,
+     "revenue": 0.0
+    },
+    {
+     "ym": "2025-08",
+     "spend": 0.0,
+     "clicks": 0,
+     "impressions": 0,
+     "sessions": 0,
+     "orders": 0,
+     "revenue": 0.0
+    },
+    {
+     "ym": "2025-09",
+     "spend": 0.0,
+     "clicks": 0,
+     "impressions": 0,
+     "sessions": 0,
+     "orders": 0,
+     "revenue": 0.0
+    },
+    {
+     "ym": "2025-10",
+     "spend": 0.0,
+     "clicks": 0,
+     "impressions": 0,
+     "sessions": 0,
+     "orders": 0,
+     "revenue": 0.0
+    },
+    {
+     "ym": "2025-11",
+     "spend": 0.0,
+     "clicks": 0,
+     "impressions": 0,
+     "sessions": 0,
+     "orders": 0,
+     "revenue": 0.0
+    },
+    {
+     "ym": "2025-12",
+     "spend": 0.0,
+     "clicks": 0,
+     "impressions": 0,
+     "sessions": 0,
+     "orders": 0,
+     "revenue": 0.0
+    },
+    {
+     "ym": "2026-01",
+     "spend": 0.0,
+     "clicks": 0,
+     "impressions": 0,
+     "sessions": 0,
+     "orders": 0,
+     "revenue": 0.0
+    },
+    {
+     "ym": "2026-02",
+     "spend": 0.0,
+     "clicks": 0,
+     "impressions": 0,
+     "sessions": 0,
+     "orders": 0,
+     "revenue": 0.0
+    },
+    {
+     "ym": "2026-03",
+     "spend": 0.0,
+     "clicks": 0,
+     "impressions": 0,
+     "sessions": 0,
+     "orders": 0,
+     "revenue": 0.0
+    },
+    {
+     "ym": "2026-04",
+     "spend": 0.0,
+     "clicks": 0,
+     "impressions": 0,
+     "sessions": 0,
+     "orders": 0,
+     "revenue": 0.0
+    },
+    {
+     "ym": "2026-05",
+     "spend": 0.0,
+     "clicks": 0,
+     "impressions": 0,
+     "sessions": 0,
+     "orders": 0,
+     "revenue": 0.0
+    },
+    {
+     "ym": "2026-06",
+     "spend": 0.0,
+     "clicks": 0,
+     "impressions": 0,
+     "sessions": 0,
+     "orders": 0,
+     "revenue": 0.0
+    },
+    {
+     "ym": "2026-07",
+     "spend": 0.0,
+     "clicks": 0,
+     "impressions": 0,
+     "sessions": 0,
+     "orders": 0,
+     "revenue": 0.0
+    },
+    {
+     "ym": "2026-08",
+     "spend": 0.0,
+     "clicks": 0,
+     "impressions": 0,
+     "sessions": 0,
+     "orders": 0,
+     "revenue": 0.0
+    },
+    {
+     "ym": "2026-09",
+     "spend": 0.0,
+     "clicks": 0,
+     "impressions": 0,
+     "sessions": 0,
+     "orders": 0,
+     "revenue": 0.0
+    },
+    {
+     "ym": "2026-10",
+     "spend": 0.0,
+     "clicks": 0,
+     "impressions": 0,
+     "sessions": 0,
+     "orders": 0,
+     "revenue": 0.0
+    },
+    {
+     "ym": "2026-11",
+     "spend": 0.0,
+     "clicks": 0,
+     "impressions": 0,
+     "sessions": 0,
+     "orders": 0,
+     "revenue": 0.0
+    }
+   ]
+  },
+  {
+   "platform": "microsoft",
+   "campaign": "Campaign not resolved in GA4",
+   "kind": "unresolved",
+   "unresolved_tags": [
+    "Lloyd",
+    "Professional"
+   ],
+   "monthly": [
+    {
+     "ym": "2024-01",
+     "spend": 0.0,
+     "clicks": 0,
+     "impressions": 0,
+     "sessions": 0,
+     "orders": 0,
+     "revenue": 0.0
+    },
+    {
+     "ym": "2024-02",
+     "spend": 0.0,
+     "clicks": 0,
+     "impressions": 0,
+     "sessions": 0,
+     "orders": 0,
+     "revenue": 0.0
+    },
+    {
+     "ym": "2024-03",
+     "spend": 0.0,
+     "clicks": 0,
+     "impressions": 0,
+     "sessions": 2,
+     "orders": 0,
+     "revenue": 0.0
+    },
+    {
+     "ym": "2024-04",
+     "spend": 0.0,
+     "clicks": 0,
+     "impressions": 0,
+     "sessions": 0,
+     "orders": 0,
+     "revenue": 0.0
+    },
+    {
+     "ym": "2024-05",
+     "spend": 0.0,
+     "clicks": 0,
+     "impressions": 0,
+     "sessions": 0,
+     "orders": 0,
+     "revenue": 0.0
+    },
+    {
+     "ym": "2024-06",
+     "spend": 0.0,
+     "clicks": 0,
+     "impressions": 0,
+     "sessions": 0,
+     "orders": 0,
+     "revenue": 0.0
+    },
+    {
+     "ym": "2024-07",
+     "spend": 0.0,
+     "clicks": 0,
+     "impressions": 0,
+     "sessions": 2,
+     "orders": 0,
+     "revenue": 0.0
+    },
+    {
+     "ym": "2024-08",
+     "spend": 0.0,
+     "clicks": 0,
+     "impressions": 0,
+     "sessions": 0,
+     "orders": 0,
+     "revenue": 0.0
+    },
+    {
+     "ym": "2024-09",
+     "spend": 0.0,
+     "clicks": 0,
+     "impressions": 0,
+     "sessions": 0,
+     "orders": 0,
+     "revenue": 0.0
+    },
+    {
+     "ym": "2024-10",
+     "spend": 0.0,
+     "clicks": 0,
+     "impressions": 0,
+     "sessions": 4,
+     "orders": 0,
+     "revenue": 0.0
+    },
+    {
+     "ym": "2024-11",
+     "spend": 0.0,
+     "clicks": 0,
+     "impressions": 0,
+     "sessions": 0,
+     "orders": 0,
+     "revenue": 0.0
+    },
+    {
+     "ym": "2024-12",
+     "spend": 0.0,
+     "clicks": 0,
+     "impressions": 0,
+     "sessions": 0,
+     "orders": 0,
+     "revenue": 0.0
+    },
+    {
+     "ym": "2025-01",
+     "spend": 0.0,
+     "clicks": 0,
+     "impressions": 0,
+     "sessions": 0,
+     "orders": 0,
+     "revenue": 0.0
+    },
+    {
+     "ym": "2025-02",
+     "spend": 0.0,
+     "clicks": 0,
+     "impressions": 0,
+     "sessions": 0,
+     "orders": 0,
+     "revenue": 0.0
+    },
+    {
+     "ym": "2025-03",
+     "spend": 0.0,
+     "clicks": 0,
+     "impressions": 0,
+     "sessions": 0,
+     "orders": 0,
+     "revenue": 0.0
+    },
+    {
+     "ym": "2025-04",
+     "spend": 0.0,
+     "clicks": 0,
+     "impressions": 0,
+     "sessions": 2,
+     "orders": 0,
+     "revenue": 0.0
+    },
+    {
+     "ym": "2025-05",
+     "spend": 0.0,
+     "clicks": 0,
+     "impressions": 0,
+     "sessions": 0,
+     "orders": 0,
+     "revenue": 0.0
+    },
+    {
+     "ym": "2025-06",
+     "spend": 0.0,
+     "clicks": 0,
+     "impressions": 0,
+     "sessions": 2,
+     "orders": 0,
+     "revenue": 0.0
+    },
+    {
+     "ym": "2025-07",
+     "spend": 0.0,
+     "clicks": 0,
+     "impressions": 0,
+     "sessions": 2,
+     "orders": 0,
+     "revenue": 0.0
+    },
+    {
+     "ym": "2025-08",
+     "spend": 0.0,
+     "clicks": 0,
+     "impressions": 0,
+     "sessions": 0,
+     "orders": 0,
+     "revenue": 0.0
+    },
+    {
+     "ym": "2025-09",
+     "spend": 0.0,
+     "clicks": 0,
+     "impressions": 0,
+     "sessions": 1,
+     "orders": 0,
+     "revenue": 0.0
+    },
+    {
+     "ym": "2025-10",
+     "spend": 0.0,
+     "clicks": 0,
+     "impressions": 0,
+     "sessions": 0,
+     "orders": 0,
+     "revenue": 0.0
+    },
+    {
+     "ym": "2025-11",
+     "spend": 0.0,
+     "clicks": 0,
+     "impressions": 0,
+     "sessions": 1,
+     "orders": 0,
+     "revenue": 0.0
+    },
+    {
+     "ym": "2025-12",
+     "spend": 0.0,
+     "clicks": 0,
+     "impressions": 0,
+     "sessions": 0,
+     "orders": 0,
+     "revenue": 0.0
+    },
+    {
+     "ym": "2026-01",
+     "spend": 0.0,
+     "clicks": 0,
+     "impressions": 0,
+     "sessions": 3,
+     "orders": 0,
+     "revenue": 0.0
+    },
+    {
+     "ym": "2026-02",
+     "spend": 0.0,
+     "clicks": 0,
+     "impressions": 0,
+     "sessions": 4,
+     "orders": 0,
+     "revenue": 0.0
+    },
+    {
+     "ym": "2026-03",
+     "spend": 0.0,
+     "clicks": 0,
+     "impressions": 0,
+     "sessions": 1,
+     "orders": 0,
+     "revenue": 0.0
+    },
+    {
+     "ym": "2026-04",
+     "spend": 0.0,
+     "clicks": 0,
+     "impressions": 0,
+     "sessions": 3,
+     "orders": 0,
+     "revenue": 0.0
+    },
+    {
+     "ym": "2026-05",
+     "spend": 0.0,
+     "clicks": 0,
+     "impressions": 0,
+     "sessions": 0,
+     "orders": 0,
+     "revenue": 0.0
+    },
+    {
+     "ym": "2026-06",
+     "spend": 0.0,
+     "clicks": 0,
+     "impressions": 0,
+     "sessions": 3,
+     "orders": 0,
+     "revenue": 0.0
+    },
+    {
+     "ym": "2026-07",
+     "spend": 0.0,
+     "clicks": 0,
+     "impressions": 0,
+     "sessions": 1,
+     "orders": 0,
+     "revenue": 0.0
+    },
+    {
+     "ym": "2026-08",
+     "spend": 0.0,
+     "clicks": 0,
+     "impressions": 0,
+     "sessions": 0,
+     "orders": 0,
+     "revenue": 0.0
+    },
+    {
+     "ym": "2026-09",
+     "spend": 0.0,
+     "clicks": 0,
+     "impressions": 0,
+     "sessions": 0,
+     "orders": 0,
+     "revenue": 0.0
+    },
+    {
+     "ym": "2026-10",
+     "spend": 0.0,
+     "clicks": 0,
+     "impressions": 0,
+     "sessions": 5,
+     "orders": 0,
+     "revenue": 0.0
+    },
+    {
+     "ym": "2026-11",
+     "spend": 0.0,
+     "clicks": 0,
+     "impressions": 0,
+     "sessions": 0,
+     "orders": 0,
+     "revenue": 0.0
+    }
+   ]
+  }
+ ],
+ "qa": {
+  "google_spend_api_vs_workbook": {
+   "months_compared": 35,
+   "months_matching_within_1usd": 32,
+   "differences": [
+    {
+     "ym": "2024-10",
+     "api": 3607.4,
+     "workbook": 3546.14,
+     "diff": 61.26
+    },
+    {
+     "ym": "2025-01",
+     "api": 3828.03,
+     "workbook": 3822.64,
+     "diff": 5.39
+    },
+    {
+     "ym": "2025-07",
+     "api": 3817.06,
+     "workbook": 3743.58,
+     "diff": 73.48
+    }
+   ]
+  },
+  "microsoft_campaign_sum_vs_tab_total": [],
+  "paid_last_click_api_vs_workbook": {
+   "months_compared": 35,
+   "months_matching_within_1usd": 25,
+   "differences": [
+    {
+     "ym": "2024-02",
+     "api": 17847.43,
+     "workbook_reported": 17991.24,
+     "diff": -143.81
+    },
+    {
+     "ym": "2024-03",
+     "api": 35496.48,
+     "workbook_reported": 35448.38,
+     "diff": 48.1
+    },
+    {
+     "ym": "2024-05",
+     "api": 21734.6,
+     "workbook_reported": 22455.13,
+     "diff": -720.53
+    },
+    {
+     "ym": "2024-07",
+     "api": 27225.86,
+     "workbook_reported": 27107.61,
+     "diff": 118.25
+    },
+    {
+     "ym": "2024-09",
+     "api": 17237.56,
+     "workbook_reported": 16614.16,
+     "diff": 623.4
+    },
+    {
+     "ym": "2024-12",
+     "api": 24153.31,
+     "workbook_reported": 23211.0,
+     "diff": 942.31
+    },
+    {
+     "ym": "2025-03",
+     "api": 21289.58,
+     "workbook_reported": 21339.87,
+     "diff": -50.29
+    },
+    {
+     "ym": "2025-10",
+     "api": 40324.11,
+     "workbook_reported": 40260.0,
+     "diff": 64.11
+    },
+    {
+     "ym": "2025-12",
+     "api": 35813.87,
+     "workbook_reported": 35676.0,
+     "diff": 137.87
+    },
+    {
+     "ym": "2026-01",
+     "api": 27395.43,
+     "workbook_reported": 27394.0,
+     "diff": 1.43
+    }
+   ]
+  },
+  "paid_orders_vs_monthly_reports": [
+   {
+    "ym": "2026-03",
+    "api": 87,
+    "reported": 87
+   },
+   {
+    "ym": "2026-04",
+    "api": 74,
+    "reported": 74
+   },
+   {
+    "ym": "2026-05",
+    "api": 83,
+    "reported": 83
+   },
+   {
+    "ym": "2026-06",
+    "api": 82,
+    "reported": 82
+   },
+   {
+    "ym": "2026-07",
+    "api": 99,
+    "reported": 99
+   },
+   {
+    "ym": "2026-08",
+    "api": 54,
+    "reported": 54
+   },
+   {
+    "ym": "2026-09",
+    "api": 45,
+    "reported": 45
+   },
+   {
+    "ym": "2026-10",
+    "api": 51,
+    "reported": 51
+   },
+   {
+    "ym": "2026-11",
+    "api": 54,
+    "reported": 54
+   }
+  ],
+  "site_orders_vs_reports": [
+   {
+    "ym": "2026-10",
+    "ga4": 195,
+    "magento": 301,
+    "reported": "195 / 301"
+   },
+   {
+    "ym": "2026-11",
+    "ga4": 315,
+    "magento": 465,
+    "reported": "315 / 465"
+   }
+  ],
+  "reddit_csv_check": {
+   "csv_amount_spent_total": 919.38,
+   "expected": 919.38
+  },
+  "workbook_total_spend_vs_sources": [
+   {
+    "ym": "2024-10",
+    "workbook": 4152.0,
+    "api_google_plus_ppc_bing": 4213.09
+   },
+   {
+    "ym": "2025-01",
+    "workbook": 4431.0,
+    "api_google_plus_ppc_bing": 4435.85
+   },
+   {
+    "ym": "2025-07",
+    "workbook": 4350.0,
+    "api_google_plus_ppc_bing": 4423.06
+   },
+   {
+    "ym": "2026-04",
+    "workbook": 5981.0,
+    "api_google_plus_ppc_bing": 5471.65
+   }
+  ]
+ }
+}
