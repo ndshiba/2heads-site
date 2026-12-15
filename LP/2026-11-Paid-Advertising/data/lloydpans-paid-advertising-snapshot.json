@@ -1,6 +1,6 @@
 {
  "meta": {
-  "generated_at": "2026-12-15T06:54:27-06:00",
+  "generated_at": "2026-12-15T09:40:54-06:00",
   "period_start": "2024-01",
   "period_end": "2026-11",
   "months": 35,
@@ -1600,9 +1600,9 @@
      "revenue": 1911.42
     },
     "reddit": {
-     "spend": null,
-     "clicks": null,
-     "impressions": null,
+     "spend": 79.8,
+     "clicks": 97,
+     "impressions": 11802,
      "untagged_sessions": 0,
      "sessions": 0,
      "add_to_carts": 0,
@@ -1650,9 +1650,9 @@
      "revenue": 5649.43
     },
     "reddit": {
-     "spend": null,
-     "clicks": null,
-     "impressions": null,
+     "spend": 627.06,
+     "clicks": 831,
+     "impressions": 75850,
      "untagged_sessions": 385,
      "sessions": 0,
      "add_to_carts": 0,
