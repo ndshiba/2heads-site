@@ -59,7 +59,14 @@
       "last_crawl": null,
       "first_scanned": "2026-12-18",
       "last_checked": "2026-12-18",
-      "freshness": "not_indexed"
+      "freshness": "not_indexed",
+      "menu_locations": [
+        {
+          "section": "services",
+          "node": "m3203",
+          "kind": "service_card"
+        }
+      ]
     },
     {
       "url": "https://colaopeter.com/landscape-lighting-outdoor-entertainment/",
@@ -81,7 +88,14 @@
       "last_crawl": null,
       "first_scanned": "2026-12-18",
       "last_checked": "2026-12-18",
-      "freshness": "not_indexed"
+      "freshness": "not_indexed",
+      "menu_locations": [
+        {
+          "section": "services",
+          "node": "m3203",
+          "kind": "service_card"
+        }
+      ]
     },
     {
       "url": "https://colaopeter.com/outdoor-kitchens-bars/",
@@ -103,7 +117,14 @@
       "last_crawl": null,
       "first_scanned": "2026-12-18",
       "last_checked": "2026-12-18",
-      "freshness": "not_indexed"
+      "freshness": "not_indexed",
+      "menu_locations": [
+        {
+          "section": "services",
+          "node": "m3203",
+          "kind": "service_card"
+        }
+      ]
     },
     {
       "url": "https://colaopeter.com/pool-renovations-remodeling/",
@@ -125,7 +146,14 @@
       "last_crawl": null,
       "first_scanned": "2026-12-18",
       "last_checked": "2026-12-18",
-      "freshness": "not_indexed"
+      "freshness": "not_indexed",
+      "menu_locations": [
+        {
+          "section": "services",
+          "node": "m3203",
+          "kind": "service_card"
+        }
+      ]
     },
     {
       "url": "https://colaopeter.com/signature-care-property-maintenance/",
@@ -147,7 +175,14 @@
       "last_crawl": null,
       "first_scanned": "2026-12-18",
       "last_checked": "2026-12-18",
-      "freshness": "not_indexed"
+      "freshness": "not_indexed",
+      "menu_locations": [
+        {
+          "section": "services",
+          "node": "m3203",
+          "kind": "service_card"
+        }
+      ]
     },
     {
       "url": "https://colaopeter.com/water-features/",
@@ -169,7 +204,14 @@
       "last_crawl": null,
       "first_scanned": "2026-12-18",
       "last_checked": "2026-12-18",
-      "freshness": "not_indexed"
+      "freshness": "not_indexed",
+      "menu_locations": [
+        {
+          "section": "services",
+          "node": "m3203",
+          "kind": "service_card"
+        }
+      ]
     },
     {
       "url": "https://colaopeter.com/pool-and-outdoor-living-permits-in-northern-virginia-what-to-expect/",
@@ -191,7 +233,14 @@
       "last_crawl": null,
       "first_scanned": "2026-12-18",
       "last_checked": "2026-12-18",
-      "freshness": "not_indexed"
+      "freshness": "not_indexed",
+      "menu_locations": [
+        {
+          "section": "blog",
+          "node": "m9795",
+          "kind": "blog_listing"
+        }
+      ]
     },
     {
       "url": "https://colaopeter.com/waterford-creek-resort/",
@@ -212,7 +261,14 @@
       "last_crawl": null,
       "first_scanned": "2026-12-18",
       "last_checked": "2026-12-18",
-      "freshness": "not_indexed"
+      "freshness": "not_indexed",
+      "menu_locations": [
+        {
+          "section": "portfolio",
+          "node": "m3155",
+          "kind": "project_card"
+        }
+      ]
     },
     {
       "url": "https://colaopeter.com/5-signs-that-you-need-a-pool-remodel-in-in-aldie-arlington-great-falls-leesburg-mclean-middleburg-va-and-surrounding-areas/",
@@ -233,7 +289,14 @@
       "last_crawl": "2026-06-30T08:55:22Z",
       "first_scanned": "2026-10-09",
       "last_checked": "2026-12-18",
-      "freshness": null
+      "freshness": null,
+      "menu_locations": [
+        {
+          "section": "blog",
+          "node": "m9795",
+          "kind": "blog_listing"
+        }
+      ]
     },
     {
       "url": "https://colaopeter.com/answering-your-faqs-about-pool-design-in-leesburg-washington-d-c-mclean-va-great-falls-va-arlington-va-middleburg-va-and-surrounding-areas/",
@@ -254,7 +317,14 @@
       "last_crawl": null,
       "first_scanned": "2026-10-09",
       "last_checked": "2026-12-18",
-      "freshness": null
+      "freshness": null,
+      "menu_locations": [
+        {
+          "section": "blog",
+          "node": "m9795",
+          "kind": "blog_listing"
+        }
+      ]
     },
     {
       "url": "https://colaopeter.com/dive-into-luxury-with-custom-pool-design-in-leesburg-mclean-va-great-falls-va-washington-dc-and-surrounding-areas-exploring-the-best-pool-finishes-for-your-oasis/",
@@ -275,7 +345,14 @@
       "last_crawl": null,
       "first_scanned": "2026-10-09",
       "last_checked": "2026-12-18",
-      "freshness": null
+      "freshness": null,
+      "menu_locations": [
+        {
+          "section": "blog",
+          "node": "m9795",
+          "kind": "blog_archive"
+        }
+      ]
     },
     {
       "url": "https://colaopeter.com/from-vision-to-reality-why-fall-and-winter-are-the-ideal-seasons-to-begin-your-outdoor-transformation/",
@@ -296,7 +373,14 @@
       "last_crawl": null,
       "first_scanned": "2026-10-09",
       "last_checked": "2026-12-18",
-      "freshness": null
+      "freshness": null,
+      "menu_locations": [
+        {
+          "section": "blog",
+          "node": "m9795",
+          "kind": "blog_listing"
+        }
+      ]
     },
     {
       "url": "https://colaopeter.com/landscape-design-in-arlington-great-falls-leesburg-mclean-sterling-washington-d-c-and-the-surrounding-areas/",
@@ -317,7 +401,14 @@
       "last_crawl": null,
       "first_scanned": "2026-10-09",
       "last_checked": "2026-12-18",
-      "freshness": null
+      "freshness": null,
+      "menu_locations": [
+        {
+          "section": "blog",
+          "node": "m9795",
+          "kind": "blog_archive"
+        }
+      ]
     },
     {
       "url": "https://colaopeter.com/landscape-design-tips-in-purcellville-va-oakton-va-great-falls-va-washington-d-c-arlington-va-leesburg-and-surrounding-areas-how-to-make-spaces-stand-out-with-luxury-touches/",
@@ -338,7 +429,14 @@
       "last_crawl": null,
       "first_scanned": "2026-10-09",
       "last_checked": "2026-12-18",
-      "freshness": null
+      "freshness": null,
+      "menu_locations": [
+        {
+          "section": "blog",
+          "node": "m9795",
+          "kind": "blog_listing"
+        }
+      ]
     },
     {
       "url": "https://colaopeter.com/luxury-pool-renovations-reimagining-what-you-already-have/",
@@ -359,7 +457,14 @@
       "last_crawl": "2026-07-10T12:53:01Z",
       "first_scanned": "2026-10-09",
       "last_checked": "2026-12-18",
-      "freshness": null
+      "freshness": null,
+      "menu_locations": [
+        {
+          "section": "blog",
+          "node": "m9795",
+          "kind": "blog_listing"
+        }
+      ]
     },
     {
       "url": "https://colaopeter.com/outdoor-design-in-arlington-great-falls-leesburg-mclean-sterling-washington-d-c-and-the-surrounding-areas/",
@@ -380,7 +485,14 @@
       "last_crawl": null,
       "first_scanned": "2026-10-09",
       "last_checked": "2026-12-18",
-      "freshness": null
+      "freshness": null,
+      "menu_locations": [
+        {
+          "section": "blog",
+          "node": "m9795",
+          "kind": "blog_archive"
+        }
+      ]
     },
     {
       "url": "https://colaopeter.com/outdoor-design-in-leesburg-potomac-md-mclean-va-aldie-va-and-surrounding-areas-outdoor-fireplaces-vs-fire-pits-which-is-right-for-you/",
@@ -401,7 +513,14 @@
       "last_crawl": null,
       "first_scanned": "2026-10-09",
       "last_checked": "2026-12-18",
-      "freshness": null
+      "freshness": null,
+      "menu_locations": [
+        {
+          "section": "blog",
+          "node": "m9795",
+          "kind": "blog_listing"
+        }
+      ]
     },
     {
       "url": "https://colaopeter.com/pool-renovation-in-arlington-great-falls-leesburg-mclean-sterling-washington-d-c-and-the-surrounding-areas/",
@@ -422,7 +541,14 @@
       "last_crawl": null,
       "first_scanned": "2026-10-09",
       "last_checked": "2026-12-18",
-      "freshness": null
+      "freshness": null,
+      "menu_locations": [
+        {
+          "section": "blog",
+          "node": "m9795",
+          "kind": "blog_archive"
+        }
+      ]
     },
     {
       "url": "https://colaopeter.com/three-unique-pool-design-features-to-add-value-to-your-outdoor-space-in-leesburg-great-falls-va-arlington-va-washington-dc-mclean-va-sterling-va-and-nearby-cities/",
@@ -443,7 +569,14 @@
       "last_crawl": null,
       "first_scanned": "2026-10-09",
       "last_checked": "2026-12-18",
-      "freshness": null
+      "freshness": null,
+      "menu_locations": [
+        {
+          "section": "blog",
+          "node": "m9795",
+          "kind": "blog_archive"
+        }
+      ]
     },
     {
       "url": "https://colaopeter.com/top-4-residential-landscaping-trends-to-invest-in-for-2024-in-washington-dc-arlington-va-great-falls-va-leesburg-mclean-va-sterling-va-and-nearby-cities/",
@@ -464,7 +597,14 @@
       "last_crawl": null,
       "first_scanned": "2026-10-09",
       "last_checked": "2026-12-18",
-      "freshness": null
+      "freshness": null,
+      "menu_locations": [
+        {
+          "section": "blog",
+          "node": "m9795",
+          "kind": "blog_listing"
+        }
+      ]
     },
     {
       "url": "https://colaopeter.com/what-is-hardscape-design-why-should-you-consider-it-in-middleburg-va-washington-dc-potomac-md-arlington-va-aldie-va-leesburg-and-surrounding-areas/",
@@ -485,7 +625,14 @@
       "last_crawl": "2026-07-18T22:42:40Z",
       "first_scanned": "2026-10-09",
       "last_checked": "2026-12-18",
-      "freshness": null
+      "freshness": null,
+      "menu_locations": [
+        {
+          "section": "blog",
+          "node": "m9795",
+          "kind": "blog_listing"
+        }
+      ]
     },
     {
       "url": "https://colaopeter.com/why-choose-a-custom-deck-builder-for-pool-patios-and-decks-in-aldie-arlington-great-falls-leesburg-mclean-middleburg-va-and-nearby-cities/",
@@ -506,7 +653,14 @@
       "last_crawl": null,
       "first_scanned": "2026-10-09",
       "last_checked": "2026-12-18",
-      "freshness": null
+      "freshness": null,
+      "menu_locations": [
+        {
+          "section": "blog",
+          "node": "m9795",
+          "kind": "blog_listing"
+        }
+      ]
     },
     {
       "url": "https://colaopeter.com/custom-pool-design-renovations-sterling-washington-dc-leesburg-great-falls-mclean-arlington-va/",
@@ -529,7 +683,19 @@
       "last_crawl": "2026-12-11T21:21:22Z",
       "first_scanned": "2026-10-09",
       "last_checked": "2026-12-18",
-      "freshness": "indexed_older_crawl"
+      "freshness": "indexed_older_crawl",
+      "menu_locations": [
+        {
+          "section": "services",
+          "node": "m78",
+          "kind": "header"
+        },
+        {
+          "section": "services",
+          "node": "m3203",
+          "kind": "service_card"
+        }
+      ]
     },
     {
       "url": "https://colaopeter.com/custom-deck-builder-washington-dc-sterling-arlington-leesburg-mclean-great-falls-va/",
@@ -552,7 +718,19 @@
       "last_crawl": "2026-11-29T21:54:56Z",
       "first_scanned": "2026-10-09",
       "last_checked": "2026-12-18",
-      "freshness": "indexed_older_crawl"
+      "freshness": "indexed_older_crawl",
+      "menu_locations": [
+        {
+          "section": "services",
+          "node": "m76",
+          "kind": "header"
+        },
+        {
+          "section": "services",
+          "node": "m3203",
+          "kind": "service_card"
+        }
+      ]
     },
     {
       "url": "https://colaopeter.com/driveways-walkways/",
@@ -575,7 +753,19 @@
       "last_crawl": "2026-11-09T17:08:39Z",
       "first_scanned": "2026-10-09",
       "last_checked": "2026-12-18",
-      "freshness": "indexed_older_crawl"
+      "freshness": "indexed_older_crawl",
+      "menu_locations": [
+        {
+          "section": "services",
+          "node": "m75",
+          "kind": "header"
+        },
+        {
+          "section": "services",
+          "node": "m3203",
+          "kind": "service_card"
+        }
+      ]
     },
     {
       "url": "https://colaopeter.com/landscape-design-architecture-washington-dc-arlington-va-great-falls-va-leesburg-mclean-va-sterling-va/",
@@ -598,7 +788,19 @@
       "last_crawl": "2026-12-17T08:37:04Z",
       "first_scanned": "2026-10-09",
       "last_checked": "2026-12-18",
-      "freshness": "indexed_older_crawl"
+      "freshness": "indexed_older_crawl",
+      "menu_locations": [
+        {
+          "section": "services",
+          "node": "m7865",
+          "kind": "header"
+        },
+        {
+          "section": "services",
+          "node": "m3203",
+          "kind": "service_card"
+        }
+      ]
     },
     {
       "url": "https://colaopeter.com/residential-landscaping-washington-dc-arlington-va-great-falls-va-leesburg-mclean-va-sterling-va/",
@@ -620,7 +822,14 @@
       "last_crawl": "2026-11-23T06:48:00Z",
       "first_scanned": "2026-12-18",
       "last_checked": "2026-12-18",
-      "freshness": "indexed_older_crawl"
+      "freshness": "indexed_older_crawl",
+      "menu_locations": [
+        {
+          "section": "services",
+          "node": "m3203",
+          "kind": "service_card"
+        }
+      ]
     },
     {
       "url": "https://colaopeter.com/furniture/",
@@ -643,7 +852,19 @@
       "last_crawl": "2026-12-02T20:08:22Z",
       "first_scanned": "2026-10-09",
       "last_checked": "2026-12-18",
-      "freshness": "indexed_older_crawl"
+      "freshness": "indexed_older_crawl",
+      "menu_locations": [
+        {
+          "section": "services",
+          "node": "m72",
+          "kind": "header"
+        },
+        {
+          "section": "services",
+          "node": "m3203",
+          "kind": "service_card"
+        }
+      ]
     },
     {
       "url": "https://colaopeter.com/hardscape-design-sterling-great-falls-arlington-mclean-leesburg-va-washington-dc/",
@@ -666,7 +887,19 @@
       "last_crawl": "2026-12-17T14:03:42Z",
       "first_scanned": "2026-10-09",
       "last_checked": "2026-12-18",
-      "freshness": "indexed_older_crawl"
+      "freshness": "indexed_older_crawl",
+      "menu_locations": [
+        {
+          "section": "services",
+          "node": "m77",
+          "kind": "header"
+        },
+        {
+          "section": "services",
+          "node": "m3203",
+          "kind": "service_card"
+        }
+      ]
     },
     {
       "url": "https://colaopeter.com/pool-houses-structures/",
@@ -689,7 +922,19 @@
       "last_crawl": "2026-12-07T01:25:51Z",
       "first_scanned": "2026-10-09",
       "last_checked": "2026-12-18",
-      "freshness": "indexed_older_crawl"
+      "freshness": "indexed_older_crawl",
+      "menu_locations": [
+        {
+          "section": "services",
+          "node": "m74",
+          "kind": "header"
+        },
+        {
+          "section": "services",
+          "node": "m3203",
+          "kind": "service_card"
+        }
+      ]
     },
     {
       "url": "https://colaopeter.com/services/",
@@ -712,7 +957,14 @@
       "last_crawl": "2026-11-19T12:55:45Z",
       "first_scanned": "2026-10-09",
       "last_checked": "2026-12-18",
-      "freshness": "indexed_older_crawl"
+      "freshness": "indexed_older_crawl",
+      "menu_locations": [
+        {
+          "section": "services",
+          "node": "m3203",
+          "kind": "header"
+        }
+      ]
     },
     {
       "url": "https://colaopeter.com/sport-courts-putting-greens/",
@@ -735,7 +987,19 @@
       "last_crawl": "2026-11-22T23:02:24Z",
       "first_scanned": "2026-11-06",
       "last_checked": "2026-12-18",
-      "freshness": "indexed_older_crawl"
+      "freshness": "indexed_older_crawl",
+      "menu_locations": [
+        {
+          "section": "services",
+          "node": "m10030",
+          "kind": "header"
+        },
+        {
+          "section": "services",
+          "node": "m3203",
+          "kind": "service_card"
+        }
+      ]
     },
     {
       "url": "https://colaopeter.com/arlington-hideaway/",
@@ -756,7 +1020,14 @@
       "last_crawl": "2026-11-08T09:02:27Z",
       "first_scanned": "2026-12-18",
       "last_checked": "2026-12-18",
-      "freshness": "indexed_older_crawl"
+      "freshness": "indexed_older_crawl",
+      "menu_locations": [
+        {
+          "section": "portfolio",
+          "node": "m3155",
+          "kind": "project_card"
+        }
+      ]
     },
     {
       "url": "https://colaopeter.com/portfolio/",
@@ -778,7 +1049,14 @@
       "last_crawl": "2026-12-07T00:48:22Z",
       "first_scanned": "2026-10-09",
       "last_checked": "2026-12-18",
-      "freshness": "crawled_since_update"
+      "freshness": "crawled_since_update",
+      "menu_locations": [
+        {
+          "section": "portfolio",
+          "node": "m3155",
+          "kind": "header"
+        }
+      ]
     },
     {
       "url": "https://colaopeter.com/contact-outdoor-design-luxury-landscaping-washington-dc-sterling-mclean-leesburg-great-falls-arlington-va/",
@@ -800,7 +1078,14 @@
       "last_crawl": "2026-12-03T12:11:23Z",
       "first_scanned": "2026-10-09",
       "last_checked": "2026-12-18",
-      "freshness": "indexed_older_crawl"
+      "freshness": "indexed_older_crawl",
+      "menu_locations": [
+        {
+          "section": "contact-us",
+          "node": "m3157",
+          "kind": "header"
+        }
+      ]
     },
     {
       "url": "https://colaopeter.com/custom-deck-builder-middleburg-va/",
@@ -821,7 +1106,14 @@
       "last_crawl": "2026-10-14T21:20:54Z",
       "first_scanned": "2026-12-18",
       "last_checked": "2026-12-18",
-      "freshness": "indexed_older_crawl"
+      "freshness": "indexed_older_crawl",
+      "menu_locations": [
+        {
+          "section": "outside",
+          "node": null,
+          "kind": "unmapped"
+        }
+      ]
     },
     {
       "url": "https://colaopeter.com/pool-builders-pool-installation-renovation-custom-pool-design-ashburn-va/",
@@ -842,7 +1134,14 @@
       "last_crawl": "2026-11-22T05:45:45Z",
       "first_scanned": "2026-12-18",
       "last_checked": "2026-12-18",
-      "freshness": "indexed_older_crawl"
+      "freshness": "indexed_older_crawl",
+      "menu_locations": [
+        {
+          "section": "outside",
+          "node": null,
+          "kind": "unmapped"
+        }
+      ]
     },
     {
       "url": "https://colaopeter.com/",
@@ -864,7 +1163,14 @@
       "last_crawl": "2026-12-17T21:25:50Z",
       "first_scanned": "2026-10-09",
       "last_checked": "2026-12-18",
-      "freshness": "crawled_since_update"
+      "freshness": "crawled_since_update",
+      "menu_locations": [
+        {
+          "section": "home-logo",
+          "node": null,
+          "kind": "logo"
+        }
+      ]
     },
     {
       "url": "https://colaopeter.com/landscape-design-landscape-architect-outdoor-living-company-leesburg-va/",
@@ -885,7 +1191,14 @@
       "last_crawl": "2026-11-30T22:24:56Z",
       "first_scanned": "2026-12-18",
       "last_checked": "2026-12-18",
-      "freshness": "indexed_older_crawl"
+      "freshness": "indexed_older_crawl",
+      "menu_locations": [
+        {
+          "section": "outside",
+          "node": null,
+          "kind": "unmapped"
+        }
+      ]
     },
     {
       "url": "https://colaopeter.com/outdoor-landscape-design-landscaping-company-landscape-architect-great-falls-va/",
@@ -906,7 +1219,14 @@
       "last_crawl": "2026-12-06T22:58:46Z",
       "first_scanned": "2026-12-18",
       "last_checked": "2026-12-18",
-      "freshness": "crawled_since_update"
+      "freshness": "crawled_since_update",
+      "menu_locations": [
+        {
+          "section": "outside",
+          "node": null,
+          "kind": "unmapped"
+        }
+      ]
     },
     {
       "url": "https://colaopeter.com/landscaping-company-sterling-va/",
@@ -927,7 +1247,14 @@
       "last_crawl": "2026-12-16T11:07:00Z",
       "first_scanned": "2026-12-18",
       "last_checked": "2026-12-18",
-      "freshness": "crawled_since_update"
+      "freshness": "crawled_since_update",
+      "menu_locations": [
+        {
+          "section": "outside",
+          "node": null,
+          "kind": "unmapped"
+        }
+      ]
     },
     {
       "url": "https://colaopeter.com/luxury-custom-landscaping-landscape-design-architect-custom-deck-builder-ashburn-va/",
@@ -948,7 +1275,14 @@
       "last_crawl": "2026-11-29T04:47:16Z",
       "first_scanned": "2026-12-18",
       "last_checked": "2026-12-18",
-      "freshness": "indexed_older_crawl"
+      "freshness": "indexed_older_crawl",
+      "menu_locations": [
+        {
+          "section": "outside",
+          "node": null,
+          "kind": "unmapped"
+        }
+      ]
     },
     {
       "url": "https://colaopeter.com/outdoor-design-glossary/",
@@ -969,7 +1303,14 @@
       "last_crawl": "2026-12-09T11:48:53Z",
       "first_scanned": "2026-12-18",
       "last_checked": "2026-12-18",
-      "freshness": "crawled_since_update"
+      "freshness": "crawled_since_update",
+      "menu_locations": [
+        {
+          "section": "outside",
+          "node": null,
+          "kind": "unmapped"
+        }
+      ]
     },
     {
       "url": "https://colaopeter.com/preparing-your-outdoor-living-space-for-winter-in-northern-virginia/",
@@ -991,7 +1332,14 @@
       "last_crawl": "2026-11-24T09:37:46Z",
       "first_scanned": "2026-12-04",
       "last_checked": "2026-12-18",
-      "freshness": "indexed_older_crawl"
+      "freshness": "indexed_older_crawl",
+      "menu_locations": [
+        {
+          "section": "blog",
+          "node": "m9795",
+          "kind": "blog_listing"
+        }
+      ]
     },
     {
       "url": "https://colaopeter.com/round-hill-reflections/",
@@ -1012,7 +1360,14 @@
       "last_crawl": "2026-12-05T10:29:03Z",
       "first_scanned": "2026-12-18",
       "last_checked": "2026-12-18",
-      "freshness": "indexed_older_crawl"
+      "freshness": "indexed_older_crawl",
+      "menu_locations": [
+        {
+          "section": "portfolio",
+          "node": "m3155",
+          "kind": "project_card"
+        }
+      ]
     },
     {
       "url": "https://colaopeter.com/2025-a-year-of-thoughtful-outdoor-design/",
@@ -1033,7 +1388,14 @@
       "last_crawl": "2026-10-11T04:50:32Z",
       "first_scanned": "2026-10-09",
       "last_checked": "2026-12-18",
-      "freshness": null
+      "freshness": null,
+      "menu_locations": [
+        {
+          "section": "blog",
+          "node": "m9795",
+          "kind": "blog_listing"
+        }
+      ]
     },
     {
       "url": "https://colaopeter.com/about-outdoor-living-landscaping-company-sterling-great-falls-leesburg-arlington-mclean-va-washington-dc/",
@@ -1054,7 +1416,14 @@
       "last_crawl": "2026-12-16T01:49:27Z",
       "first_scanned": "2026-10-09",
       "last_checked": "2026-12-18",
-      "freshness": null
+      "freshness": null,
+      "menu_locations": [
+        {
+          "section": "about-us",
+          "node": "m79",
+          "kind": "header"
+        }
+      ]
     },
     {
       "url": "https://colaopeter.com/aspects-of-luxury-yard-maintenance-that-are-often-neglected-in-great-falls-va-washington-dc-leesburg-mclean-va-sterling-va-arlington-va-and-surrounding-areas/",
@@ -1075,7 +1444,14 @@
       "last_crawl": "2026-11-17T23:04:40Z",
       "first_scanned": "2026-10-09",
       "last_checked": "2026-12-18",
-      "freshness": null
+      "freshness": null,
+      "menu_locations": [
+        {
+          "section": "blog",
+          "node": "m9795",
+          "kind": "blog_archive"
+        }
+      ]
     },
     {
       "url": "https://colaopeter.com/before-and-after/",
@@ -1096,7 +1472,14 @@
       "last_crawl": "2026-12-07T03:48:11Z",
       "first_scanned": "2026-10-09",
       "last_checked": "2026-12-18",
-      "freshness": null
+      "freshness": null,
+      "menu_locations": [
+        {
+          "section": "portfolio",
+          "node": "m3156",
+          "kind": "header"
+        }
+      ]
     },
     {
       "url": "https://colaopeter.com/blog/",
@@ -1117,7 +1500,14 @@
       "last_crawl": "2026-11-21T04:49:37Z",
       "first_scanned": "2026-10-09",
       "last_checked": "2026-12-18",
-      "freshness": null
+      "freshness": null,
+      "menu_locations": [
+        {
+          "section": "blog",
+          "node": "m9795",
+          "kind": "header"
+        }
+      ]
     },
     {
       "url": "https://colaopeter.com/careers/",
@@ -1138,7 +1528,14 @@
       "last_crawl": "2026-11-29T04:41:44Z",
       "first_scanned": "2026-10-09",
       "last_checked": "2026-12-18",
-      "freshness": null
+      "freshness": null,
+      "menu_locations": [
+        {
+          "section": "about-us",
+          "node": "m80",
+          "kind": "header"
+        }
+      ]
     },
     {
       "url": "https://colaopeter.com/cold-weather-start-dreaming-of-building-your-pool-with-colao-peter-luxury-outdoor-living/",
@@ -1159,7 +1556,14 @@
       "last_crawl": "2026-09-28T21:13:10Z",
       "first_scanned": "2026-10-09",
       "last_checked": "2026-12-18",
-      "freshness": null
+      "freshness": null,
+      "menu_locations": [
+        {
+          "section": "blog",
+          "node": "m9795",
+          "kind": "blog_listing"
+        }
+      ]
     },
     {
       "url": "https://colaopeter.com/custom-deck-builder-in-arlington-great-falls-leesburg-mclean-sterling-washington-d-c-and-the-surrounding-areas/",
@@ -1180,7 +1584,14 @@
       "last_crawl": "2026-10-25T14:39:14Z",
       "first_scanned": "2026-10-09",
       "last_checked": "2026-12-18",
-      "freshness": null
+      "freshness": null,
+      "menu_locations": [
+        {
+          "section": "blog",
+          "node": "m9795",
+          "kind": "blog_archive"
+        }
+      ]
     },
     {
       "url": "https://colaopeter.com/landscape-design-custom-landscaping/",
@@ -1201,7 +1612,14 @@
       "last_crawl": "2026-12-14T18:32:08Z",
       "first_scanned": "2026-10-09",
       "last_checked": "2026-12-18",
-      "freshness": null
+      "freshness": null,
+      "menu_locations": [
+        {
+          "section": "services",
+          "node": "m8949",
+          "kind": "header"
+        }
+      ]
     },
     {
       "url": "https://colaopeter.com/custom-pools-in-arlington-va-leesburg-mclean-va-washington-dc-and-surrounding-areas/",
@@ -1222,7 +1640,14 @@
       "last_crawl": "2026-11-12T14:24:33Z",
       "first_scanned": "2026-10-09",
       "last_checked": "2026-12-18",
-      "freshness": null
+      "freshness": null,
+      "menu_locations": [
+        {
+          "section": "blog",
+          "node": "m9795",
+          "kind": "blog_archive"
+        }
+      ]
     },
     {
       "url": "https://colaopeter.com/custom-pools-in-leesburg-mclean-great-falls-va-washington-dc-and-nearby-cities-essential-pool-maintenance-tips-for-crystal-clear-waters/",
@@ -1243,7 +1668,14 @@
       "last_crawl": "2026-10-26T22:56:36Z",
       "first_scanned": "2026-10-09",
       "last_checked": "2026-12-18",
-      "freshness": null
+      "freshness": null,
+      "menu_locations": [
+        {
+          "section": "blog",
+          "node": "m9795",
+          "kind": "blog_archive"
+        }
+      ]
     },
     {
       "url": "https://colaopeter.com/custom-pools-in-leesburg-mclean-great-falls-va-washington-dc-and-surrounding-areas-free-form-vs-rectangular-pools-choosing-the-perfect-shape-for-your-oasis/",
@@ -1264,7 +1696,14 @@
       "last_crawl": "2026-10-06T04:19:13Z",
       "first_scanned": "2026-10-09",
       "last_checked": "2026-12-18",
-      "freshness": null
+      "freshness": null,
+      "menu_locations": [
+        {
+          "section": "blog",
+          "node": "m9795",
+          "kind": "blog_listing"
+        }
+      ]
     },
     {
       "url": "https://colaopeter.com/custom-pools-vs-standard-pool-plans-pool-builder-in-leesburg-mclean-va-aldie-va-great-falls-va-sterling-va-arlington-va-and-surrounding-areas/",
@@ -1285,7 +1724,14 @@
       "last_crawl": "2026-10-29T08:45:52Z",
       "first_scanned": "2026-10-09",
       "last_checked": "2026-12-18",
-      "freshness": null
+      "freshness": null,
+      "menu_locations": [
+        {
+          "section": "blog",
+          "node": "m9795",
+          "kind": "blog_listing"
+        }
+      ]
     },
     {
       "url": "https://colaopeter.com/diy-vs-hiring-a-professional-pool-deck-builder-in-leesburg-sterling-va-aldie-va-great-falls-va-arlington-va-washington-d-c-and-nearby-cities/",
@@ -1306,7 +1752,14 @@
       "last_crawl": "2026-10-26T07:31:01Z",
       "first_scanned": "2026-10-09",
       "last_checked": "2026-12-18",
-      "freshness": null
+      "freshness": null,
+      "menu_locations": [
+        {
+          "section": "blog",
+          "node": "m9795",
+          "kind": "blog_listing"
+        }
+      ]
     },
     {
       "url": "https://colaopeter.com/fire-water/",
@@ -1327,7 +1780,14 @@
       "last_crawl": "2026-12-01T03:14:27Z",
       "first_scanned": "2026-10-09",
       "last_checked": "2026-12-18",
-      "freshness": null
+      "freshness": null,
+      "menu_locations": [
+        {
+          "section": "services",
+          "node": "m73",
+          "kind": "header"
+        }
+      ]
     },
     {
       "url": "https://colaopeter.com/four-reasons-why-your-hardscape-design-is-just-as-important-as-your-landscape-design-in-arlington-va-great-falls-va-leesburg-washington-d-c-potomac-md-mclean-va-and-surrounding-areas/",
@@ -1348,7 +1808,14 @@
       "last_crawl": "2026-11-22T00:20:22Z",
       "first_scanned": "2026-10-09",
       "last_checked": "2026-12-18",
-      "freshness": null
+      "freshness": null,
+      "menu_locations": [
+        {
+          "section": "blog",
+          "node": "m9795",
+          "kind": "blog_listing"
+        }
+      ]
     },
     {
       "url": "https://colaopeter.com/how-custom-landscaping-can-complement-your-home-design-in-oakton-va-leesburg-washington-d-c-purcellville-va-arlington-va-great-falls-va-and-surrounding-areas/",
@@ -1369,7 +1836,14 @@
       "last_crawl": "2026-09-16T20:06:35Z",
       "first_scanned": "2026-10-09",
       "last_checked": "2026-12-18",
-      "freshness": null
+      "freshness": null,
+      "menu_locations": [
+        {
+          "section": "blog",
+          "node": "m9795",
+          "kind": "blog_listing"
+        }
+      ]
     },
     {
       "url": "https://colaopeter.com/landscape-architect-in-leesburg-potomac-md-washington-dc-arlington-va-the-magic-of-landscape-lighting/",
@@ -1390,7 +1864,14 @@
       "last_crawl": "2026-10-29T14:36:39Z",
       "first_scanned": "2026-10-09",
       "last_checked": "2026-12-18",
-      "freshness": null
+      "freshness": null,
+      "menu_locations": [
+        {
+          "section": "blog",
+          "node": "m9795",
+          "kind": "blog_listing"
+        }
+      ]
     },
     {
       "url": "https://colaopeter.com/landscape-design-arlington-great-falls-sterling-mclean-leesburg-va-washington-dc/",
@@ -1411,7 +1892,14 @@
       "last_crawl": "2026-11-21T18:25:26Z",
       "first_scanned": "2026-10-09",
       "last_checked": "2026-12-18",
-      "freshness": null
+      "freshness": null,
+      "menu_locations": [
+        {
+          "section": "services",
+          "node": "m4737",
+          "kind": "header"
+        }
+      ]
     },
     {
       "url": "https://colaopeter.com/landscaping-company-in-great-falls-va-mclean-sterling-washington-dc-and-nearby-cities/",
@@ -1432,7 +1920,14 @@
       "last_crawl": "2026-08-31T17:54:15Z",
       "first_scanned": "2026-10-09",
       "last_checked": "2026-12-18",
-      "freshness": null
+      "freshness": null,
+      "menu_locations": [
+        {
+          "section": "blog",
+          "node": "m9795",
+          "kind": "blog_archive"
+        }
+      ]
     },
     {
       "url": "https://colaopeter.com/landscaping-company-in-leesburg-middleburg-va-washington-dc-aldie-va-pavers-vs-asphalt-choosing-the-perfect-driveway-surface/",
@@ -1453,7 +1948,14 @@
       "last_crawl": "2026-12-05T10:31:38Z",
       "first_scanned": "2026-10-09",
       "last_checked": "2026-12-18",
-      "freshness": null
+      "freshness": null,
+      "menu_locations": [
+        {
+          "section": "blog",
+          "node": "m9795",
+          "kind": "blog_listing"
+        }
+      ]
     },
     {
       "url": "https://colaopeter.com/lawn-maintenance-great-falls-mclean-sterling-leesburg-arlington-va-washington-dc/",
@@ -1474,7 +1976,14 @@
       "last_crawl": "2026-12-01T17:42:56Z",
       "first_scanned": "2026-10-09",
       "last_checked": "2026-12-18",
-      "freshness": null
+      "freshness": null,
+      "menu_locations": [
+        {
+          "section": "maintenance",
+          "node": "m3158",
+          "kind": "header"
+        }
+      ]
     },
     {
       "url": "https://colaopeter.com/media-awards/",
@@ -1495,7 +2004,14 @@
       "last_crawl": "2026-11-26T01:40:18Z",
       "first_scanned": "2026-10-09",
       "last_checked": "2026-12-18",
-      "freshness": null
+      "freshness": null,
+      "menu_locations": [
+        {
+          "section": "about-us",
+          "node": "m81",
+          "kind": "header"
+        }
+      ]
     },
     {
       "url": "https://colaopeter.com/our-team/",
@@ -1516,7 +2032,14 @@
       "last_crawl": "2026-12-15T01:46:12Z",
       "first_scanned": "2026-10-09",
       "last_checked": "2026-12-18",
-      "freshness": null
+      "freshness": null,
+      "menu_locations": [
+        {
+          "section": "about-us",
+          "node": "m83",
+          "kind": "header"
+        }
+      ]
     },
     {
       "url": "https://colaopeter.com/pool-design-elements-that-should-not-be-ignored-in-leesburg-sterling-aldie-va-mclean-va-arlington-va-washington-d-c-and-nearby-cities/",
@@ -1537,7 +2060,14 @@
       "last_crawl": "2026-10-28T16:49:40Z",
       "first_scanned": "2026-10-09",
       "last_checked": "2026-12-18",
-      "freshness": null
+      "freshness": null,
+      "menu_locations": [
+        {
+          "section": "blog",
+          "node": "m9795",
+          "kind": "blog_listing"
+        }
+      ]
     },
     {
       "url": "https://colaopeter.com/pool-design-in-mclean-va-middleburg-va-washington-dc-leesburg-and-nearby-cities-the-many-benefits-of-a-pool-automatic-cover/",
@@ -1558,7 +2088,14 @@
       "last_crawl": "2026-11-30T13:03:07Z",
       "first_scanned": "2026-10-09",
       "last_checked": "2026-12-18",
-      "freshness": null
+      "freshness": null,
+      "menu_locations": [
+        {
+          "section": "blog",
+          "node": "m9795",
+          "kind": "blog_listing"
+        }
+      ]
     },
     {
       "url": "https://colaopeter.com/pool-remodeling-pool-resurfacing-arlington-great-falls-leesburg-mclean-sterling-va-washington-dc/",
@@ -1579,7 +2116,14 @@
       "last_crawl": "2026-11-23T02:45:23Z",
       "first_scanned": "2026-10-09",
       "last_checked": "2026-12-18",
-      "freshness": null
+      "freshness": null,
+      "menu_locations": [
+        {
+          "section": "services",
+          "node": "m8522",
+          "kind": "header"
+        }
+      ]
     },
     {
       "url": "https://colaopeter.com/review/",
@@ -1600,7 +2144,14 @@
       "last_crawl": "2026-11-21T14:42:35Z",
       "first_scanned": "2026-10-09",
       "last_checked": "2026-12-18",
-      "freshness": null
+      "freshness": null,
+      "menu_locations": [
+        {
+          "section": "about-us",
+          "node": "m82",
+          "kind": "header"
+        }
+      ]
     },
     {
       "url": "https://colaopeter.com/signature-care-property-maintenance-what-a-property-walk-reveals/",
@@ -1621,7 +2172,14 @@
       "last_crawl": "2026-09-25T13:45:08Z",
       "first_scanned": "2026-10-09",
       "last_checked": "2026-12-18",
-      "freshness": null
+      "freshness": null,
+      "menu_locations": [
+        {
+          "section": "blog",
+          "node": "m9795",
+          "kind": "blog_listing"
+        }
+      ]
     },
     {
       "url": "https://colaopeter.com/signs-you-need-pool-resurfacing-in-leesburg-sterling-va-arlington-va-mclean-va-washington-d-c-great-falls-va-and-surrounding-areas/",
@@ -1642,7 +2200,14 @@
       "last_crawl": "2026-12-07T20:45:52Z",
       "first_scanned": "2026-10-09",
       "last_checked": "2026-12-18",
-      "freshness": null
+      "freshness": null,
+      "menu_locations": [
+        {
+          "section": "blog",
+          "node": "m9795",
+          "kind": "blog_listing"
+        }
+      ]
     },
     {
       "url": "https://colaopeter.com/three-important-elements-in-pool-resurfacing-in-leesburg-sterling-aldie-va-mclean-va-potomac-md-middleburg-va-and-surrounding-areas/",
@@ -1663,7 +2228,14 @@
       "last_crawl": "2026-11-27T15:41:50Z",
       "first_scanned": "2026-10-09",
       "last_checked": "2026-12-18",
-      "freshness": null
+      "freshness": null,
+      "menu_locations": [
+        {
+          "section": "blog",
+          "node": "m9795",
+          "kind": "blog_listing"
+        }
+      ]
     },
     {
       "url": "https://colaopeter.com/three-pool-design-features-you-must-not-overlook-in-oakton-va-purcellville-va-and-surrounding-areas/",
@@ -1684,7 +2256,14 @@
       "last_crawl": "2026-11-04T01:07:22Z",
       "first_scanned": "2026-10-09",
       "last_checked": "2026-12-18",
-      "freshness": null
+      "freshness": null,
+      "menu_locations": [
+        {
+          "section": "blog",
+          "node": "m9795",
+          "kind": "blog_listing"
+        }
+      ]
     },
     {
       "url": "https://colaopeter.com/three-pool-renovation-styles-to-ditch-in-2024-in-leesburg-arlington-va-mclean-va-potomac-md-great-falls-va-washington-d-c-and-nearby-cities/",
@@ -1705,7 +2284,14 @@
       "last_crawl": "2026-11-23T07:28:10Z",
       "first_scanned": "2026-10-09",
       "last_checked": "2026-12-18",
-      "freshness": null
+      "freshness": null,
+      "menu_locations": [
+        {
+          "section": "blog",
+          "node": "m9795",
+          "kind": "blog_listing"
+        }
+      ]
     },
     {
       "url": "https://colaopeter.com/welcome-to-colao-peter-luxury-outdoor-living/",
@@ -1726,7 +2312,14 @@
       "last_crawl": "2026-12-12T17:34:10Z",
       "first_scanned": "2026-10-09",
       "last_checked": "2026-12-18",
-      "freshness": null
+      "freshness": null,
+      "menu_locations": [
+        {
+          "section": "blog",
+          "node": "m9795",
+          "kind": "blog_archive"
+        }
+      ]
     },
     {
       "url": "https://colaopeter.com/motorized-track-mounted-outdoor-screens-northern-virginia/",
@@ -1747,7 +2340,14 @@
       "last_crawl": "2026-12-17T13:20:59Z",
       "first_scanned": "2026-10-09",
       "last_checked": "2026-12-18",
-      "freshness": null
+      "freshness": null,
+      "menu_locations": [
+        {
+          "section": "blog",
+          "node": "m9795",
+          "kind": "blog_listing"
+        }
+      ]
     },
     {
       "url": "https://colaopeter.com/yard-maintenance-is-no-longer-a-luxury-it-is-a-necessity-in-leesburg-sterling-va-aldie-va-washington-d-c-great-falls-va-arlington-va-and-surrounding-areas/",
@@ -1768,7 +2368,14 @@
       "last_crawl": "2026-09-23T15:46:07Z",
       "first_scanned": "2026-10-09",
       "last_checked": "2026-12-18",
-      "freshness": null
+      "freshness": null,
+      "menu_locations": [
+        {
+          "section": "blog",
+          "node": "m9795",
+          "kind": "blog_listing"
+        }
+      ]
     },
     {
       "url": "https://colaopeter.com/your-checklist-before-building-a-custom-deck-in-washington-d-c-aldie-va-potomac-md-leesburg-arlington-va-great-falls-va-and-surrounding-areas/",
@@ -1789,7 +2396,332 @@
       "last_crawl": "2026-11-26T17:45:59Z",
       "first_scanned": "2026-10-09",
       "last_checked": "2026-12-18",
-      "freshness": null
+      "freshness": null,
+      "menu_locations": [
+        {
+          "section": "blog",
+          "node": "m9795",
+          "kind": "blog_listing"
+        }
+      ]
     }
-  ]
+  ],
+  "primary_menu": {
+    "version": 1,
+    "sections": [
+      {
+        "key": "about-us",
+        "label": "About Us",
+        "nodes": [
+          {
+            "id": "m79",
+            "trail": [
+              "m79"
+            ],
+            "labels": [
+              "About Us"
+            ],
+            "url": "https://colaopeter.com/about-outdoor-living-landscaping-company-sterling-great-falls-leesburg-arlington-mclean-va-washington-dc/"
+          },
+          {
+            "id": "m83",
+            "trail": [
+              "m79",
+              "m83"
+            ],
+            "labels": [
+              "About Us",
+              "Our Team"
+            ],
+            "url": "https://colaopeter.com/our-team/"
+          },
+          {
+            "id": "m82",
+            "trail": [
+              "m79",
+              "m82"
+            ],
+            "labels": [
+              "About Us",
+              "Reviews"
+            ],
+            "url": "https://colaopeter.com/review/"
+          },
+          {
+            "id": "m81",
+            "trail": [
+              "m79",
+              "m81"
+            ],
+            "labels": [
+              "About Us",
+              "Media & Awards"
+            ],
+            "url": "https://colaopeter.com/media-awards/"
+          },
+          {
+            "id": "m80",
+            "trail": [
+              "m79",
+              "m80"
+            ],
+            "labels": [
+              "About Us",
+              "Careers"
+            ],
+            "url": "https://colaopeter.com/careers/"
+          }
+        ]
+      },
+      {
+        "key": "services",
+        "label": "Services",
+        "nodes": [
+          {
+            "id": "m3203",
+            "trail": [
+              "m3203"
+            ],
+            "labels": [
+              "Services"
+            ],
+            "url": "https://colaopeter.com/services/"
+          },
+          {
+            "id": "m78",
+            "trail": [
+              "m3203",
+              "m78"
+            ],
+            "labels": [
+              "Services",
+              "Custom Pools & Spas"
+            ],
+            "url": "https://colaopeter.com/custom-pool-design-renovations-sterling-washington-dc-leesburg-great-falls-mclean-arlington-va/"
+          },
+          {
+            "id": "m8522",
+            "trail": [
+              "m3203",
+              "m8522"
+            ],
+            "labels": [
+              "Services",
+              "Pool Renovation and Remodeling"
+            ],
+            "url": "https://colaopeter.com/pool-remodeling-pool-resurfacing-arlington-great-falls-leesburg-mclean-sterling-va-washington-dc/"
+          },
+          {
+            "id": "m76",
+            "trail": [
+              "m3203",
+              "m76"
+            ],
+            "labels": [
+              "Services",
+              "Decks & Patios"
+            ],
+            "url": "https://colaopeter.com/custom-deck-builder-washington-dc-sterling-arlington-leesburg-mclean-great-falls-va/"
+          },
+          {
+            "id": "m77",
+            "trail": [
+              "m3203",
+              "m77"
+            ],
+            "labels": [
+              "Services",
+              "Masonry & Hardscapes"
+            ],
+            "url": "https://colaopeter.com/hardscape-design-sterling-great-falls-arlington-mclean-leesburg-va-washington-dc/"
+          },
+          {
+            "id": "m75",
+            "trail": [
+              "m3203",
+              "m75"
+            ],
+            "labels": [
+              "Services",
+              "Driveways & Walkways"
+            ],
+            "url": "https://colaopeter.com/driveways-walkways/"
+          },
+          {
+            "id": "m74",
+            "trail": [
+              "m3203",
+              "m74"
+            ],
+            "labels": [
+              "Services",
+              "Pool Houses & Structures"
+            ],
+            "url": "https://colaopeter.com/pool-houses-structures/"
+          },
+          {
+            "id": "m73",
+            "trail": [
+              "m3203",
+              "m73"
+            ],
+            "labels": [
+              "Services",
+              "Fire & Water"
+            ],
+            "url": "https://colaopeter.com/fire-water/"
+          },
+          {
+            "id": "m4737",
+            "trail": [
+              "m3203",
+              "m4737"
+            ],
+            "labels": [
+              "Services",
+              "Landscape Design"
+            ],
+            "url": "https://colaopeter.com/landscape-design-arlington-great-falls-sterling-mclean-leesburg-va-washington-dc/"
+          },
+          {
+            "id": "m7865",
+            "trail": [
+              "m3203",
+              "m7865"
+            ],
+            "labels": [
+              "Services",
+              "Landscape Architecture"
+            ],
+            "url": "https://colaopeter.com/landscape-design-architecture-washington-dc-arlington-va-great-falls-va-leesburg-mclean-va-sterling-va/"
+          },
+          {
+            "id": "m8949",
+            "trail": [
+              "m3203",
+              "m8949"
+            ],
+            "labels": [
+              "Services",
+              "Custom Landscaping"
+            ],
+            "url": "https://colaopeter.com/landscape-design-custom-landscaping/"
+          },
+          {
+            "id": "m72",
+            "trail": [
+              "m3203",
+              "m72"
+            ],
+            "labels": [
+              "Services",
+              "Outdoor Furniture"
+            ],
+            "url": "https://colaopeter.com/furniture/"
+          },
+          {
+            "id": "m10030",
+            "trail": [
+              "m3203",
+              "m10030"
+            ],
+            "labels": [
+              "Services",
+              "Sport Courts & Putting Greens"
+            ],
+            "url": "https://colaopeter.com/sport-courts-putting-greens/"
+          }
+        ]
+      },
+      {
+        "key": "maintenance",
+        "label": "Maintenance",
+        "nodes": [
+          {
+            "id": "m3158",
+            "trail": [
+              "m3158"
+            ],
+            "labels": [
+              "Maintenance"
+            ],
+            "url": "https://colaopeter.com/lawn-maintenance-great-falls-mclean-sterling-leesburg-arlington-va-washington-dc/"
+          }
+        ]
+      },
+      {
+        "key": "portfolio",
+        "label": "Portfolio",
+        "nodes": [
+          {
+            "id": "m3204",
+            "trail": [
+              "m3204"
+            ],
+            "labels": [
+              "Portfolio"
+            ],
+            "url": null
+          },
+          {
+            "id": "m3155",
+            "trail": [
+              "m3204",
+              "m3155"
+            ],
+            "labels": [
+              "Portfolio",
+              "Award Winning Projects"
+            ],
+            "url": "https://colaopeter.com/portfolio/"
+          },
+          {
+            "id": "m3156",
+            "trail": [
+              "m3204",
+              "m3156"
+            ],
+            "labels": [
+              "Portfolio",
+              "Before & After"
+            ],
+            "url": "https://colaopeter.com/before-and-after/"
+          }
+        ]
+      },
+      {
+        "key": "blog",
+        "label": "Blog",
+        "nodes": [
+          {
+            "id": "m9795",
+            "trail": [
+              "m9795"
+            ],
+            "labels": [
+              "Blog"
+            ],
+            "url": "https://colaopeter.com/blog/"
+          }
+        ]
+      },
+      {
+        "key": "contact-us",
+        "label": "Contact Us",
+        "nodes": [
+          {
+            "id": "m3157",
+            "trail": [
+              "m3157"
+            ],
+            "labels": [
+              "Contact Us"
+            ],
+            "url": "https://colaopeter.com/contact-outdoor-design-luxury-landscaping-washington-dc-sterling-mclean-leesburg-great-falls-arlington-va/"
+          }
+        ]
+      }
+    ],
+    "home_logo": true
+  }
 }
